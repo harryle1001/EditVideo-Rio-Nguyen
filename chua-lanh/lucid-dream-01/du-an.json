@@ -1,0 +1,504 @@
+{
+ "ten": "lucid-dream-01",
+ "ghi_chu": "Sửa file này rồi chạy: node dung.mjs (chỉ làm lại câu/cảnh thay đổi). --4k cho bản 4K, --cau c05 / --canh 7 để ép làm lại.",
+ "fps": 30,
+ "xfade": 0.6,
+ "dem_dau": 0.6,
+ "dem_cuoi": 1,
+ "giong": {
+  "may": "vieneu",
+  "vieneu_giong": "Thiền Tâm Đức",
+  "edge_giong": "vi-VN-NamMinhNeural",
+  "edge_rate": "-28%",
+  "edge_pitch": "-10Hz",
+  "cham": 0.84,
+  "ha_ban_cung": 1.5,
+  "vang": 0.22
+ },
+ "nhac": {
+  "file": "E:/ai-cache/nhac/pixabay-tan-so/2528_Cloud_Drifitng_Meditation_-_65Hz_Binaura.mp3",
+  "bat_dau": 30,
+  "lufs": -40,
+  "nguon": "Pixabay Music #2528 Cloud Drifting Meditation"
+ },
+ "chuong": {
+  "file": "E:/ai-cache/nhac/pixabay-tan-so/604451_Meditation_Bowls_396_Hz_444_Hz.mp3",
+  "tu": 0.1,
+  "dai": 9,
+  "lufs": -26,
+  "tai_doan": [
+   "d1",
+   "d4",
+   "d7"
+  ],
+  "nguon": "Pixabay Music #604451 Meditation Bowls"
+ },
+ "mau": {
+  "bao_hoa": 0.92,
+  "tuong_phan": 1.03,
+  "tim_toi": 0.06,
+  "am_sang": 0.04
+ },
+ "phu_de": {
+  "font": "Be Vietnam Pro Light",
+  "co": 68,
+  "tren_xuong": 0.618,
+  "mo": 420
+ },
+ "doan": [
+  {
+   "id": "d1",
+   "t0": 0,
+   "t1": 8
+  },
+  {
+   "id": "d2",
+   "t0": 8,
+   "t1": 21
+  },
+  {
+   "id": "d3",
+   "t0": 21,
+   "t1": 42
+  },
+  {
+   "id": "d4",
+   "t0": 42,
+   "t1": 63
+  },
+  {
+   "id": "d5",
+   "t0": 63,
+   "t1": 76
+  },
+  {
+   "id": "d6",
+   "t0": 76,
+   "t1": 84
+  },
+  {
+   "id": "d7",
+   "t0": 84,
+   "t1": 89
+  }
+ ],
+ "cau": [
+  {
+   "id": "c01",
+   "doan": "d1",
+   "loi": "Đêm nay…",
+   "nghi": 1.6
+  },
+  {
+   "id": "c02",
+   "doan": "d1",
+   "loi": "đừng vội ngủ quên.",
+   "nghi": 1
+  },
+  {
+   "id": "c03",
+   "doan": "d1",
+   "loi": "Hãy tỉnh thức…",
+   "nghi": 1.6
+  },
+  {
+   "id": "c04",
+   "doan": "d1",
+   "loi": "ngay bên trong giấc mơ của chính mình.",
+   "nghi": 0.8
+  },
+  {
+   "id": "c05",
+   "doan": "d2",
+   "loi": "Nhắm mắt lại.",
+   "nghi": 1
+  },
+  {
+   "id": "c06",
+   "doan": "d2",
+   "loi": "Hít vào thật sâu…",
+   "nghi": 1.6
+  },
+  {
+   "id": "c07",
+   "doan": "d2",
+   "loi": "giữ lại…",
+   "nghi": 1.6
+  },
+  {
+   "id": "c08",
+   "doan": "d2",
+   "loi": "rồi thở ra thật chậm.",
+   "nghi": 1
+  },
+  {
+   "id": "c09",
+   "doan": "d2",
+   "loi": "Để vai rơi xuống. Để mọi suy nghĩ…",
+   "nghi": 1.6
+  },
+  {
+   "id": "c10",
+   "doan": "d2",
+   "loi": "trôi đi như mây.",
+   "nghi": 0.8
+  },
+  {
+   "id": "c11",
+   "doan": "d3",
+   "loi": "Ta sẽ cùng nhau đi xuống.",
+   "nghi": 1
+  },
+  {
+   "id": "c12",
+   "doan": "d3",
+   "loi": "Tám…",
+   "nghi": 1.6
+  },
+  {
+   "id": "c13",
+   "doan": "d3",
+   "loi": "bạn nhẹ hơn.",
+   "nghi": 1
+  },
+  {
+   "id": "c14",
+   "doan": "d3",
+   "loi": "Năm…",
+   "nghi": 1.6
+  },
+  {
+   "id": "c15",
+   "doan": "d3",
+   "loi": "cơ thể chìm vào yên lặng.",
+   "nghi": 1
+  },
+  {
+   "id": "c16",
+   "doan": "d3",
+   "loi": "Ba…",
+   "nghi": 1.6
+  },
+  {
+   "id": "c17",
+   "doan": "d3",
+   "loi": "Hai…",
+   "nghi": 1.6
+  },
+  {
+   "id": "c18",
+   "doan": "d3",
+   "loi": "Một.",
+   "nghi": 1
+  },
+  {
+   "id": "c19",
+   "doan": "d3",
+   "loi": "Bạn đang ở nơi sâu nhất…",
+   "nghi": 1.6
+  },
+  {
+   "id": "c20",
+   "doan": "d3",
+   "loi": "và an toàn nhất của chính mình.",
+   "nghi": 0.8
+  },
+  {
+   "id": "c21",
+   "doan": "d4",
+   "loi": "Khi giấc mơ đến…",
+   "nghi": 1.6
+  },
+  {
+   "id": "c22",
+   "doan": "d4",
+   "loi": "hãy nhìn xuống đôi bàn tay.",
+   "nghi": 1
+  },
+  {
+   "id": "c23",
+   "doan": "d4",
+   "loi": "Đếm các ngón tay.",
+   "nghi": 1
+  },
+  {
+   "id": "c24",
+   "doan": "d4",
+   "loi": "Nếu chúng mờ đi, hay khác lạ…",
+   "nghi": 1.6
+  },
+  {
+   "id": "c25",
+   "doan": "d4",
+   "loi": "hãy nói thầm: Mình đang mơ.",
+   "nghi": 1
+  },
+  {
+   "id": "c26",
+   "doan": "d4",
+   "loi": "Đừng sợ.",
+   "nghi": 1
+  },
+  {
+   "id": "c27",
+   "doan": "d4",
+   "loi": "Hãy thở…",
+   "nghi": 1.6
+  },
+  {
+   "id": "c28",
+   "doan": "d4",
+   "loi": "và để cảnh vật rõ dần quanh bạn.",
+   "nghi": 0.8
+  },
+  {
+   "id": "c29",
+   "doan": "d5",
+   "loi": "Ở đó…",
+   "nghi": 1.6
+  },
+  {
+   "id": "c30",
+   "doan": "d5",
+   "loi": "bạn không còn là một hạt bụi lạc loài.",
+   "nghi": 1
+  },
+  {
+   "id": "c31",
+   "doan": "d5",
+   "loi": "Bạn nối với từng vì sao.",
+   "nghi": 1
+  },
+  {
+   "id": "c32",
+   "doan": "d5",
+   "loi": "Có thể bạn sẽ gặp lại…",
+   "nghi": 1.6
+  },
+  {
+   "id": "c33",
+   "doan": "d5",
+   "loi": "những phiên bản của mình…",
+   "nghi": 1.6
+  },
+  {
+   "id": "c34",
+   "doan": "d5",
+   "loi": "từ rất xa xưa.",
+   "nghi": 0.8
+  },
+  {
+   "id": "c35",
+   "doan": "d6",
+   "loi": "Mọi câu trả lời…",
+   "nghi": 1.6
+  },
+  {
+   "id": "c36",
+   "doan": "d6",
+   "loi": "chưa bao giờ ở ngoài kia.",
+   "nghi": 1
+  },
+  {
+   "id": "c37",
+   "doan": "d6",
+   "loi": "Chúng ở ngay đây…",
+   "nghi": 1.6
+  },
+  {
+   "id": "c38",
+   "doan": "d6",
+   "loi": "bên trong bạn.",
+   "nghi": 0.8
+  },
+  {
+   "id": "c39",
+   "doan": "d7",
+   "loi": "Ngủ ngon.",
+   "nghi": 1
+  },
+  {
+   "id": "c40",
+   "doan": "d7",
+   "loi": "Hẹn gặp bạn…",
+   "nghi": 1.6
+  },
+  {
+   "id": "c41",
+   "doan": "d7",
+   "loi": "ở phía bên kia giấc mơ.",
+   "nghi": 0.8
+  }
+ ],
+ "canh": [
+  {
+   "so": 1,
+   "doan": "d1",
+   "nang": 8,
+   "file": "src/c1.mp4",
+   "vao": 12,
+   "toc": 0.8,
+   "giua_x": 0.5,
+   "nguon": "https://www.pexels.com/video/aerial-view-above-the-clouds-11631252/",
+   "tac_gia": "Alireza-Akhlaghi-Official",
+   "pexels_id": 11631252,
+   "goc": "2160x3840"
+  },
+  {
+   "so": 2,
+   "doan": "d2",
+   "nang": 8,
+   "file": "src/c2.mp4",
+   "vao": 0.5,
+   "toc": 0.8,
+   "giua_x": 0.5,
+   "nguon": "https://www.pexels.com/video/fitz-roy-el-chalten-santa-cruz-argentina-19906163/",
+   "tac_gia": "LucasLeonelSuarez",
+   "pexels_id": 19906163,
+   "goc": "1080x1920"
+  },
+  {
+   "so": 3,
+   "doan": "d2",
+   "nang": 5,
+   "file": "src/c3.mp4",
+   "vao": 1,
+   "toc": 0.8,
+   "giua_x": 0.5,
+   "nguon": "https://www.pexels.com/video/thick-fogs-building-up-in-he-mountain-valley-4527570/",
+   "tac_gia": "ArtHouseStudio",
+   "pexels_id": 4527570,
+   "goc": "3840x2160"
+  },
+  {
+   "so": 4,
+   "doan": "d3",
+   "nang": 8,
+   "file": "src/c4.mp4",
+   "vao": 6,
+   "toc": 0.8,
+   "giua_x": 0.5,
+   "nguon": "https://www.pexels.com/video/a-sunrise-over-a-foggy-valley-with-hills-and-trees-17839317/",
+   "tac_gia": "tomfisk",
+   "pexels_id": 17839317,
+   "goc": "3840x2160"
+  },
+  {
+   "so": 5,
+   "doan": "d3",
+   "nang": 5,
+   "file": "src/c5.mp4",
+   "vao": 2,
+   "toc": 0.8,
+   "giua_x": 0.5,
+   "nguon": "https://www.pexels.com/video/lake-and-trees-11979776/",
+   "tac_gia": "chudin-alexey",
+   "pexels_id": 11979776,
+   "goc": "2160x3840"
+  },
+  {
+   "so": 6,
+   "doan": "d3",
+   "nang": 8,
+   "file": "src/c6.mp4",
+   "vao": 3,
+   "toc": 0.8,
+   "giua_x": 0.5,
+   "nguon": "https://www.pexels.com/video/video-of-moving-clouds-beside-mountains-4763030/",
+   "tac_gia": "yaroslav-shuraev",
+   "pexels_id": 4763030,
+   "goc": "2160x4096"
+  },
+  {
+   "so": 7,
+   "doan": "d4",
+   "nang": 8,
+   "file": "src/c7.mp4",
+   "vao": 0.5,
+   "toc": 0.8,
+   "giua_x": 0.5,
+   "nguon": "https://www.pexels.com/video/lake-in-forest-11187863/",
+   "tac_gia": "Dronepilot",
+   "pexels_id": 11187863,
+   "goc": "1080x1920"
+  },
+  {
+   "so": 8,
+   "doan": "d4",
+   "nang": 5,
+   "file": "src/c8.mp4",
+   "vao": 0.5,
+   "toc": 0.8,
+   "giua_x": 0.5,
+   "nguon": "https://www.pexels.com/video/vertical-video-of-a-waterfalls-8859850/",
+   "tac_gia": "pavel-danilyuk",
+   "pexels_id": 8859850,
+   "goc": "2160x3840"
+  },
+  {
+   "so": 9,
+   "doan": "d4",
+   "nang": 8,
+   "file": "src/c9.mp4",
+   "vao": 0.5,
+   "toc": 0.8,
+   "giua_x": 0.5,
+   "nguon": "https://www.pexels.com/video/clear-sky-over-clouds-from-drone-footage-12163849/",
+   "tac_gia": "Altaf",
+   "pexels_id": 12163849,
+   "goc": "1080x1920"
+  },
+  {
+   "so": 10,
+   "doan": "d5",
+   "nang": 8,
+   "file": "src/c10.mp4",
+   "vao": 0.5,
+   "toc": 0.8,
+   "giua_x": 0.5,
+   "nguon": "https://www.pexels.com/video/time-lapse-of-the-night-sky-9245420/",
+   "tac_gia": "Nando",
+   "pexels_id": 9245420,
+   "goc": "1440x2068"
+  },
+  {
+   "so": 11,
+   "doan": "d5",
+   "nang": 5,
+   "file": "src/c11.mp4",
+   "vao": 0.5,
+   "toc": 0.8,
+   "giua_x": 0.5,
+   "nguon": "https://www.pexels.com/video/time-lapse-video-of-aurora-borealis-852435/",
+   "tac_gia": "distill",
+   "pexels_id": 852435,
+   "goc": "1920x1080"
+  },
+  {
+   "so": 12,
+   "doan": "d6",
+   "nang": 8,
+   "file": "src/c12.mp4",
+   "vao": 0.5,
+   "toc": 0.8,
+   "giua_x": 0.5,
+   "nguon": "https://www.pexels.com/video/sun-over-clouds-12139623/",
+   "tac_gia": "Altaf",
+   "pexels_id": 12139623,
+   "goc": "1080x1920"
+  },
+  {
+   "so": 13,
+   "doan": "d7",
+   "nang": 5,
+   "file": "src/c13.mp4",
+   "vao": 0.5,
+   "toc": 0.8,
+   "giua_x": 0.5,
+   "nguon": "https://www.pexels.com/video/mist-of-white-clouds-disappearing-in-the-sky-3294478/",
+   "tac_gia": "Baraa",
+   "pexels_id": 3294478,
+   "goc": "1920x1080"
+  }
+ ]
+}
