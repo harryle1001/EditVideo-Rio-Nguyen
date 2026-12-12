@@ -63,8 +63,8 @@ for (const d of D.doan) { const arr = cs.filter((c) => c.doan === d.id), sw = ar
 cs.forEach((c, i) => {
   c.L = c.D + (i < cs.length - 1 ? X : 0);
   const src = dur(c.file) - c.vao - 0.1, sp = Math.min(c.toc, src / c.L);
-  const [gw, gh] = c.goc.split('x').map(Number);
-  const crop = gw / gh > 9 / 16 ? `crop=ih*9/16:ih:(iw-ih*9/16)*${c.giua_x}:0` : `crop=iw:iw*16/9:0:(ih-iw*16/9)/2`;
+  const v = c.vien || 0; let [gw, gh] = c.goc.split('x').map(Number); gh *= 1 - 2 * v;
+  const crop = (v ? `crop=iw:ih*${1 - 2 * v}:0:ih*${v},` : '') + (gw / gh > 9 / 16 ? `crop=ih*9/16:ih:(iw-ih*9/16)*${c.giua_x}:0` : `crop=iw:iw*16/9:0:(ih-iw*16/9)/2`);
   const k = hash({ c: { ...c, D: 0 }, L: c.L.toFixed(3), sp: sp.toFixed(4), W, H, FPS, grade, v: 3 }), f = `canh/${RES}/s${String(c.so).padStart(2, '0')}.mp4`, kf = f + '.key';
   c.out = f; c.sp = sp;
   if (existsSync(f) && existsSync(kf) && readFileSync(kf, 'utf8') === k && !ep.canh.has(c.so)) return;
