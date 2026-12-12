@@ -1,0 +1,444 @@
+{
+ "ten": "binh-an-05",
+ "ghi_chu": "Sửa file này rồi chạy: node dung.mjs (chỉ làm lại câu/cảnh thay đổi). --4k cho bản 4K, --cau c05 / --canh 7 để ép làm lại.",
+ "fps": 30,
+ "xfade": 0.6,
+ "dem_dau": 0.6,
+ "dem_cuoi": 1,
+ "giong": {
+  "may": "vieneu",
+  "vieneu_giong": "Thiện Minh",
+  "edge_giong": "vi-VN-NamMinhNeural",
+  "edge_rate": "-28%",
+  "edge_pitch": "-10Hz",
+  "cham": 0.95,
+  "ha_ban_cung": 0.5,
+  "vang": 0.14
+ },
+ "nhac": {
+  "file": "E:/ai-cache/nhac/pixabay-tan-so/314732_Relaxing_Piano_on_528_Hz.mp3",
+  "bat_dau": 10,
+  "lufs": -33,
+  "nguon": "Pixabay Music #314732 Relaxing Piano on 528 Hz"
+ },
+ "chuong": {
+  "file": "E:/ai-cache/nhac/pixabay-tan-so/604451_Meditation_Bowls_396_Hz_444_Hz.mp3",
+  "tu": 0.1,
+  "dai": 9,
+  "lufs": -26,
+  "tai_doan": [
+   "d1",
+   "d4",
+   "d7"
+  ],
+  "nguon": "Pixabay Music #604451 Meditation Bowls"
+ },
+ "mau": {
+  "bao_hoa": 1.05,
+  "tuong_phan": 1.03,
+  "tim_toi": 0,
+  "am_sang": 0.05
+ },
+ "phu_de": {
+  "font": "Be Vietnam Pro Medium",
+  "co": 84,
+  "tren_xuong": 0.618,
+  "mo": 340,
+  "vien": 2.2,
+  "bong": 2.4,
+  "vien_mau": "40",
+  "bong_mau": "30",
+  "mo_vien": 2
+ },
+ "doan": [
+  {
+   "id": "d1",
+   "t0": 0,
+   "t1": 8
+  },
+  {
+   "id": "d2",
+   "t0": 8,
+   "t1": 21
+  },
+  {
+   "id": "d3",
+   "t0": 21,
+   "t1": 42
+  },
+  {
+   "id": "d4",
+   "t0": 42,
+   "t1": 63
+  },
+  {
+   "id": "d5",
+   "t0": 63,
+   "t1": 76
+  },
+  {
+   "id": "d6",
+   "t0": 76,
+   "t1": 84
+  },
+  {
+   "id": "d7",
+   "t0": 84,
+   "t1": 89
+  }
+ ],
+ "cau": [
+  {
+   "doan": "d1",
+   "loi": "Ngay lúc này…",
+   "nghi": 1.2,
+   "id": "c01"
+  },
+  {
+   "doan": "d1",
+   "loi": "tôi đang bình an.",
+   "nghi": 0.7,
+   "id": "c02"
+  },
+  {
+   "doan": "d1",
+   "loi": "Tôi cho phép mình…",
+   "nghi": 1.2,
+   "id": "c03"
+  },
+  {
+   "doan": "d1",
+   "loi": "dừng lại.",
+   "nghi": 0.6,
+   "id": "c04"
+  },
+  {
+   "doan": "d2",
+   "loi": "Tôi biết ơn hơi thở vào.",
+   "nghi": 0.7,
+   "id": "c05"
+  },
+  {
+   "doan": "d2",
+   "loi": "Tôi biết ơn hơi thở ra.",
+   "nghi": 0.7,
+   "id": "c06"
+  },
+  {
+   "doan": "d2",
+   "loi": "Mỗi hơi thở…",
+   "nghi": 1.2,
+   "id": "c07"
+  },
+  {
+   "doan": "d2",
+   "loi": "là một món quà.",
+   "nghi": 0.6,
+   "id": "c08"
+  },
+  {
+   "doan": "d3",
+   "loi": "Tôi biết ơn cơ thể này.",
+   "nghi": 0.7,
+   "id": "c09"
+  },
+  {
+   "doan": "d3",
+   "loi": "Đôi chân đã đưa tôi đi rất xa.",
+   "nghi": 0.7,
+   "id": "c10"
+  },
+  {
+   "doan": "d3",
+   "loi": "Đôi tay đã làm bao điều.",
+   "nghi": 0.7,
+   "id": "c11"
+  },
+  {
+   "doan": "d3",
+   "loi": "Trái tim chưa từng nghỉ ngơi…",
+   "nghi": 1.2,
+   "id": "c12"
+  },
+  {
+   "doan": "d3",
+   "loi": "dù chỉ một giây.",
+   "nghi": 0.7,
+   "id": "c13"
+  },
+  {
+   "doan": "d3",
+   "loi": "Cảm ơn…",
+   "nghi": 1.2,
+   "id": "c14"
+  },
+  {
+   "doan": "d3",
+   "loi": "cơ thể của tôi.",
+   "nghi": 0.6,
+   "id": "c15"
+  },
+  {
+   "doan": "d4",
+   "loi": "Những lo âu…",
+   "nghi": 1.2,
+   "id": "c16"
+  },
+  {
+   "doan": "d4",
+   "loi": "tôi xin đặt xuống.",
+   "nghi": 0.7,
+   "id": "c17"
+  },
+  {
+   "doan": "d4",
+   "loi": "Như sóng đặt lại bọt trắng trên bờ.",
+   "nghi": 0.7,
+   "id": "c18"
+  },
+  {
+   "doan": "d4",
+   "loi": "Tôi không cần vội.",
+   "nghi": 0.7,
+   "id": "c19"
+  },
+  {
+   "doan": "d4",
+   "loi": "Không cần trở thành ai khác.",
+   "nghi": 0.7,
+   "id": "c20"
+  },
+  {
+   "doan": "d4",
+   "loi": "Tôi đã đủ…",
+   "nghi": 1.2,
+   "id": "c21"
+  },
+  {
+   "doan": "d4",
+   "loi": "ngay khi là chính mình.",
+   "nghi": 0.6,
+   "id": "c22"
+  },
+  {
+   "doan": "d5",
+   "loi": "Bình an không ở đâu xa.",
+   "nghi": 0.7,
+   "id": "c23"
+  },
+  {
+   "doan": "d5",
+   "loi": "Bình an…",
+   "nghi": 1.2,
+   "id": "c24"
+  },
+  {
+   "doan": "d5",
+   "loi": "là ngôi nhà bên trong tôi.",
+   "nghi": 0.6,
+   "id": "c25"
+  },
+  {
+   "doan": "d6",
+   "loi": "Tôi trở về nhà.",
+   "nghi": 0.7,
+   "id": "c26"
+  },
+  {
+   "doan": "d6",
+   "loi": "Tôi đã về đến nơi.",
+   "nghi": 0.6,
+   "id": "c27"
+  },
+  {
+   "doan": "d7",
+   "loi": "Tôi biết ơn.",
+   "nghi": 0.7,
+   "id": "c28"
+  },
+  {
+   "doan": "d7",
+   "loi": "Tôi bình an.",
+   "nghi": 0.6,
+   "id": "c29"
+  }
+ ],
+ "canh": [
+  {
+   "so": 1,
+   "doan": "d1",
+   "nang": 8,
+   "file": "src/c1.mp4",
+   "vao": 0.5,
+   "toc": 0.8,
+   "giua_x": 0.5,
+   "nguon": "https://www.pexels.com/video/ethereal-mist-over-serene-lake-at-sunrise-34159262/",
+   "tac_gia": "MatthiasGroeneveld",
+   "pexels_id": 34159262,
+   "goc": "1080x1920"
+  },
+  {
+   "so": 2,
+   "doan": "d2",
+   "nang": 8,
+   "file": "src/c2.mp4",
+   "vao": 0.5,
+   "toc": 0.8,
+   "giua_x": 0.5,
+   "nguon": "https://www.pexels.com/video/a-plant-with-leaves-and-water-droplets-on-it-16016782/",
+   "tac_gia": "DeeanaCreates",
+   "pexels_id": 16016782,
+   "goc": "2160x3840"
+  },
+  {
+   "so": 3,
+   "doan": "d2",
+   "nang": 5,
+   "file": "src/c3.mp4",
+   "vao": 0.5,
+   "toc": 0.8,
+   "giua_x": 0.5,
+   "nguon": "https://www.pexels.com/video/autumn-leaf-floating-on-rippling-water-34815137/",
+   "tac_gia": "Vaaridat",
+   "pexels_id": 34815137,
+   "goc": "1080x1920"
+  },
+  {
+   "so": 4,
+   "doan": "d3",
+   "nang": 8,
+   "file": "src/c4.mp4",
+   "vao": 0.5,
+   "toc": 0.8,
+   "giua_x": 0.5,
+   "nguon": "https://www.pexels.com/video/serene-bamboo-forest-with-sunlight-streaming-36980298/",
+   "tac_gia": "vasilis-karkalas-155349971",
+   "pexels_id": 36980298,
+   "goc": "1080x1920"
+  },
+  {
+   "so": 5,
+   "doan": "d3",
+   "nang": 5,
+   "file": "src/c5.mp4",
+   "vao": 0.5,
+   "toc": 0.8,
+   "giua_x": 0.5,
+   "nguon": "https://www.pexels.com/video/a-forest-with-trees-and-sun-shining-through-17820965/",
+   "tac_gia": "electrotrack",
+   "pexels_id": 17820965,
+   "goc": "1080x1920"
+  },
+  {
+   "so": 6,
+   "doan": "d3",
+   "nang": 8,
+   "file": "src/c6.mp4",
+   "vao": 0.5,
+   "toc": 0.8,
+   "giua_x": 0.5,
+   "nguon": "https://www.pexels.com/video/serene-mountain-landscape-with-rolling-clouds-38542184/",
+   "tac_gia": "ahmetmert",
+   "pexels_id": 38542184,
+   "goc": "1080x1920"
+  },
+  {
+   "so": 7,
+   "doan": "d4",
+   "nang": 8,
+   "file": "src/c7.mp4",
+   "vao": 0.5,
+   "toc": 0.8,
+   "giua_x": 0.5,
+   "nguon": "https://www.pexels.com/video/serene-ocean-sunrise-with-gentle-waves-37136879/",
+   "tac_gia": "rachel-roy-2160968900",
+   "pexels_id": 37136879,
+   "goc": "1080x1920"
+  },
+  {
+   "so": 8,
+   "doan": "d4",
+   "nang": 5,
+   "file": "src/c8.mp4",
+   "vao": 0.5,
+   "toc": 0.8,
+   "giua_x": 0.5,
+   "nguon": "https://www.pexels.com/video/tranquil-lotus-blossom-in-peaceful-pond-38816567/",
+   "tac_gia": "dongling-huang-2147814100",
+   "pexels_id": 38816567,
+   "goc": "2160x3840"
+  },
+  {
+   "so": 9,
+   "doan": "d4",
+   "nang": 8,
+   "file": "src/c9.mp4",
+   "vao": 0.5,
+   "toc": 0.8,
+   "giua_x": 0.5,
+   "nguon": "https://www.pexels.com/video/serene-green-field-under-cloudy-sky-34727415/",
+   "tac_gia": "karography-438592595",
+   "pexels_id": 34727415,
+   "goc": "1080x1920"
+  },
+  {
+   "so": 10,
+   "doan": "d5",
+   "nang": 8,
+   "file": "src/c10.mp4",
+   "vao": 0.5,
+   "toc": 0.8,
+   "giua_x": 0.5,
+   "nguon": "https://www.pexels.com/video/a-sunrise-over-a-field-with-trees-and-fog-15499822/",
+   "tac_gia": "MatthiasGroeneveld",
+   "pexels_id": 15499822,
+   "goc": "1080x1920"
+  },
+  {
+   "so": 11,
+   "doan": "d5",
+   "nang": 5,
+   "file": "src/c11.mp4",
+   "vao": 0.5,
+   "toc": 0.8,
+   "giua_x": 0.5,
+   "nguon": "https://www.pexels.com/video/birds-flying-in-the-sky-9126818/",
+   "tac_gia": "ReiseFREIHEIT",
+   "pexels_id": 9126818,
+   "goc": "1080x1920"
+  },
+  {
+   "so": 12,
+   "doan": "d6",
+   "nang": 8,
+   "file": "src/c12.mp4",
+   "vao": 0.5,
+   "toc": 0.8,
+   "giua_x": 0.5,
+   "nguon": "https://www.pexels.com/video/breathtaking-sunset-over-autumn-mountain-clouds-32194310/",
+   "tac_gia": "Riedelmax",
+   "pexels_id": 32194310,
+   "goc": "1080x1920"
+  },
+  {
+   "so": 13,
+   "doan": "d7",
+   "nang": 5,
+   "file": "src/c13.mp4",
+   "vao": 0.5,
+   "toc": 0.8,
+   "giua_x": 0.5,
+   "nguon": "https://www.pexels.com/video/a-lake-and-a-forest-under-a-blue-sky-14237966/",
+   "tac_gia": "dc-s-photography-94103740",
+   "pexels_id": 14237966,
+   "goc": "1080x1920"
+  }
+ ],
+ "tieu_de": "Tôi bình an",
+ "nen_ep": true,
+ "hau_to": "",
+ "tan_so": {
+  "hz": 528,
+  "lufs": -31
+ }
+}

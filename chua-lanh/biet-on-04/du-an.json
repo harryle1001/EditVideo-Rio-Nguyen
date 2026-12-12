@@ -388,10 +388,10 @@
    "vao": 0.5,
    "toc": 0.8,
    "giua_x": 0.5,
-   "nguon": "https://www.pexels.com/video/kumcagiz-18939675/",
-   "tac_gia": "Yusuf",
-   "pexels_id": 18939675,
-   "goc": "2160x3840"
+   "nguon": "https://www.pexels.com/video/drone-footage-of-green-water-at-the-beach-7108794/",
+   "tac_gia": "taryn-elliott",
+   "pexels_id": 7108794,
+   "goc": "1080x1920"
   },
   {
    "so": 10,
@@ -447,5 +447,7 @@
   }
  ],
  "tieu_de": "Tôi biết ơn, tôi giàu có",
- "nen_ep": true
+ "nen_ep": true,
+ "hau_to": "-tan-so",
+ "tan_so": { "hz": 528, "lufs": -31 }
 }
