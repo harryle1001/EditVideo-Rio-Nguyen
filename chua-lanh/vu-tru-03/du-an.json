@@ -18,7 +18,7 @@
  "nhac": {
   "file": "E:/ai-cache/nhac/pixabay-tan-so/294576_Theta_Sleep_Meditation_-_Dreamy_Stars.mp3",
   "bat_dau": 30,
-  "lufs": -40,
+  "lufs": -33,
   "nguon": "Pixabay Music #294576 Theta Sleep Meditation - Dreamy Stars"
  },
  "chuong": {
@@ -471,5 +471,11 @@
    "goc": "1080x1920"
   }
  ],
- "tieu_de": "Bạn là bụi sao"
+ "tieu_de": "Bạn là bụi sao",
+ "tan_so": {
+  "hz": 963,
+  "lufs": -38
+ },
+ "nen_ep": true,
+ "hau_to": "-tan-so"
 }

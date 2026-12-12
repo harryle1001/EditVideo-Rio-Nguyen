@@ -1,0 +1,451 @@
+{
+ "ten": "biet-on-04",
+ "ghi_chu": "Sửa file này rồi chạy: node dung.mjs (chỉ làm lại câu/cảnh thay đổi). --4k cho bản 4K, --cau c05 / --canh 7 để ép làm lại.",
+ "fps": 30,
+ "xfade": 0.6,
+ "dem_dau": 0.6,
+ "dem_cuoi": 1,
+ "giong": {
+  "may": "vieneu",
+  "vieneu_giong": "Thiện Minh",
+  "edge_giong": "vi-VN-NamMinhNeural",
+  "edge_rate": "-28%",
+  "edge_pitch": "-10Hz",
+  "cham": 0.95,
+  "ha_ban_cung": 0.5,
+  "vang": 0.14
+ },
+ "nhac": {
+  "file": "E:/ai-cache/nhac/pixabay-tan-so/396253_Calm_Piano_528_Hz.mp3",
+  "bat_dau": 20,
+  "lufs": -33,
+  "nguon": "Pixabay Music #396253 Calm Piano 528 Hz"
+ },
+ "chuong": {
+  "file": "E:/ai-cache/nhac/pixabay-tan-so/604451_Meditation_Bowls_396_Hz_444_Hz.mp3",
+  "tu": 0.1,
+  "dai": 9,
+  "lufs": -26,
+  "tai_doan": [
+   "d1",
+   "d4",
+   "d7"
+  ],
+  "nguon": "Pixabay Music #604451 Meditation Bowls"
+ },
+ "mau": {
+  "bao_hoa": 1.05,
+  "tuong_phan": 1.03,
+  "tim_toi": 0,
+  "am_sang": 0.05
+ },
+ "phu_de": {
+  "font": "Be Vietnam Pro Medium",
+  "co": 84,
+  "tren_xuong": 0.618,
+  "mo": 340,
+  "vien": 2.2,
+  "bong": 2.4,
+  "vien_mau": "40",
+  "bong_mau": "30",
+  "mo_vien": 2
+ },
+ "doan": [
+  {
+   "id": "d1",
+   "t0": 0,
+   "t1": 8
+  },
+  {
+   "id": "d2",
+   "t0": 8,
+   "t1": 21
+  },
+  {
+   "id": "d3",
+   "t0": 21,
+   "t1": 42
+  },
+  {
+   "id": "d4",
+   "t0": 42,
+   "t1": 63
+  },
+  {
+   "id": "d5",
+   "t0": 63,
+   "t1": 76
+  },
+  {
+   "id": "d6",
+   "t0": 76,
+   "t1": 84
+  },
+  {
+   "id": "d7",
+   "t0": 84,
+   "t1": 89
+  }
+ ],
+ "cau": [
+  {
+   "doan": "d1",
+   "loi": "Hôm nay…",
+   "nghi": 1.2,
+   "id": "c01"
+  },
+  {
+   "doan": "d1",
+   "loi": "tôi thức dậy trong biết ơn.",
+   "nghi": 0.7,
+   "id": "c02"
+  },
+  {
+   "doan": "d1",
+   "loi": "Và tôi biết: tôi đang giàu có.",
+   "nghi": 0.6,
+   "id": "c03"
+  },
+  {
+   "doan": "d2",
+   "loi": "Tôi biết ơn hơi thở này.",
+   "nghi": 0.7,
+   "id": "c04"
+  },
+  {
+   "doan": "d2",
+   "loi": "Biết ơn trái tim vẫn đập đều.",
+   "nghi": 0.7,
+   "id": "c05"
+  },
+  {
+   "doan": "d2",
+   "loi": "Biết ơn đôi mắt…",
+   "nghi": 1.2,
+   "id": "c06"
+  },
+  {
+   "doan": "d2",
+   "loi": "được nhìn thấy một ngày mới.",
+   "nghi": 0.6,
+   "id": "c07"
+  },
+  {
+   "doan": "d3",
+   "loi": "Sự giàu có…",
+   "nghi": 1.2,
+   "id": "c08"
+  },
+  {
+   "doan": "d3",
+   "loi": "bắt đầu từ bên trong.",
+   "nghi": 0.7,
+   "id": "c09"
+  },
+  {
+   "doan": "d3",
+   "loi": "Tôi giàu sức khoẻ.",
+   "nghi": 0.7,
+   "id": "c10"
+  },
+  {
+   "doan": "d3",
+   "loi": "Tôi giàu tình thương.",
+   "nghi": 0.7,
+   "id": "c11"
+  },
+  {
+   "doan": "d3",
+   "loi": "Tôi giàu những người luôn ở bên tôi.",
+   "nghi": 0.7,
+   "id": "c12"
+  },
+  {
+   "doan": "d3",
+   "loi": "Mỗi điều tôi biết ơn…",
+   "nghi": 1.2,
+   "id": "c13"
+  },
+  {
+   "doan": "d3",
+   "loi": "lại nở ra gấp bội.",
+   "nghi": 0.6,
+   "id": "c14"
+  },
+  {
+   "doan": "d4",
+   "loi": "Tiền bạc đến với tôi…",
+   "nghi": 1.2,
+   "id": "c15"
+  },
+  {
+   "doan": "d4",
+   "loi": "dễ dàng và tự nhiên.",
+   "nghi": 0.7,
+   "id": "c16"
+  },
+  {
+   "doan": "d4",
+   "loi": "Như dòng sông tìm về biển.",
+   "nghi": 0.7,
+   "id": "c17"
+  },
+  {
+   "doan": "d4",
+   "loi": "Tôi đón nhận nó với lòng biết ơn.",
+   "nghi": 0.7,
+   "id": "c18"
+  },
+  {
+   "doan": "d4",
+   "loi": "Tôi dùng nó để lo cho gia đình…",
+   "nghi": 1.2,
+   "id": "c19"
+  },
+  {
+   "doan": "d4",
+   "loi": "và giúp đỡ người khác.",
+   "nghi": 0.7,
+   "id": "c20"
+  },
+  {
+   "doan": "d4",
+   "loi": "Càng cho đi…",
+   "nghi": 1.2,
+   "id": "c21"
+  },
+  {
+   "doan": "d4",
+   "loi": "tôi càng nhận lại.",
+   "nghi": 0.6,
+   "id": "c22"
+  },
+  {
+   "doan": "d5",
+   "loi": "Tôi xứng đáng với sự đủ đầy.",
+   "nghi": 0.7,
+   "id": "c23"
+  },
+  {
+   "doan": "d5",
+   "loi": "Tôi mở lòng…",
+   "nghi": 1.2,
+   "id": "c24"
+  },
+  {
+   "doan": "d5",
+   "loi": "đón mọi điều tốt đẹp.",
+   "nghi": 0.6,
+   "id": "c25"
+  },
+  {
+   "doan": "d6",
+   "loi": "Cảm ơn cuộc sống.",
+   "nghi": 0.7,
+   "id": "c26"
+  },
+  {
+   "doan": "d6",
+   "loi": "Cảm ơn chính tôi.",
+   "nghi": 0.6,
+   "id": "c27"
+  },
+  {
+   "doan": "d7",
+   "loi": "Tôi biết ơn.",
+   "nghi": 0.7,
+   "id": "c28"
+  },
+  {
+   "doan": "d7",
+   "loi": "Tôi giàu có.",
+   "nghi": 0.7,
+   "id": "c29"
+  },
+  {
+   "doan": "d7",
+   "loi": "Và mọi thứ…",
+   "nghi": 1.2,
+   "id": "c30"
+  },
+  {
+   "doan": "d7",
+   "loi": "đều đang đến.",
+   "nghi": 0.6,
+   "id": "c31"
+  }
+ ],
+ "canh": [
+  {
+   "so": 1,
+   "doan": "d1",
+   "nang": 8,
+   "file": "src/c1.mp4",
+   "vao": 0.5,
+   "toc": 0.8,
+   "giua_x": 0.5,
+   "nguon": "https://www.pexels.com/video/sun-over-cloud-formation-12279909/",
+   "tac_gia": "Altaf",
+   "pexels_id": 12279909,
+   "goc": "1080x1920"
+  },
+  {
+   "so": 2,
+   "doan": "d2",
+   "nang": 8,
+   "file": "src/c2.mp4",
+   "vao": 0.5,
+   "toc": 0.8,
+   "giua_x": 0.5,
+   "nguon": "https://www.pexels.com/video/a-drone-footage-of-beautiful-plains-3945820/",
+   "tac_gia": "Midtrack",
+   "pexels_id": 3945820,
+   "goc": "2560x1440"
+  },
+  {
+   "so": 3,
+   "doan": "d2",
+   "nang": 5,
+   "file": "src/c3.mp4",
+   "vao": 0.5,
+   "toc": 0.8,
+   "giua_x": 0.5,
+   "nguon": "https://www.pexels.com/video/close-up-on-stream-11404455/",
+   "tac_gia": "IAmSorin",
+   "pexels_id": 11404455,
+   "goc": "1440x2560"
+  },
+  {
+   "so": 4,
+   "doan": "d3",
+   "nang": 8,
+   "file": "src/c4.mp4",
+   "vao": 0.5,
+   "toc": 0.8,
+   "giua_x": 0.5,
+   "nguon": "https://www.pexels.com/video/drone-footage-of-a-rice-field-6252566/",
+   "tac_gia": "tomfisk",
+   "pexels_id": 6252566,
+   "goc": "3840x2160"
+  },
+  {
+   "so": 5,
+   "doan": "d3",
+   "nang": 5,
+   "file": "src/c5.mp4",
+   "vao": 0.5,
+   "toc": 0.8,
+   "giua_x": 0.5,
+   "nguon": "https://www.pexels.com/video/blooming-white-flowers-8090085/",
+   "tac_gia": "bo",
+   "pexels_id": 8090085,
+   "goc": "2160x3840"
+  },
+  {
+   "so": 6,
+   "doan": "d3",
+   "nang": 8,
+   "file": "src/c6.mp4",
+   "vao": 0.5,
+   "toc": 0.8,
+   "giua_x": 0.5,
+   "nguon": "https://www.pexels.com/video/the-sun-sets-over-a-field-with-trees-in-the-backgr-18209687/",
+   "tac_gia": "MatthiasGroeneveld",
+   "pexels_id": 18209687,
+   "goc": "1080x1920"
+  },
+  {
+   "so": 7,
+   "doan": "d4",
+   "nang": 8,
+   "file": "src/c7.mp4",
+   "vao": 0.5,
+   "toc": 0.8,
+   "giua_x": 0.5,
+   "nguon": "https://www.pexels.com/video/time-lapse-of-sunset-over-the-river-4434366/",
+   "tac_gia": "yaroslav-shuraev",
+   "pexels_id": 4434366,
+   "goc": "720x1280"
+  },
+  {
+   "so": 8,
+   "doan": "d4",
+   "nang": 5,
+   "file": "src/c8.mp4",
+   "vao": 0.5,
+   "toc": 0.8,
+   "giua_x": 0.5,
+   "nguon": "https://www.pexels.com/video/a-rainbow-and-a-waterfall-7365597/",
+   "tac_gia": "Achraf210",
+   "pexels_id": 7365597,
+   "goc": "1080x1920"
+  },
+  {
+   "so": 9,
+   "doan": "d4",
+   "nang": 8,
+   "file": "src/c9.mp4",
+   "vao": 0.5,
+   "toc": 0.8,
+   "giua_x": 0.5,
+   "nguon": "https://www.pexels.com/video/kumcagiz-18939675/",
+   "tac_gia": "Yusuf",
+   "pexels_id": 18939675,
+   "goc": "2160x3840"
+  },
+  {
+   "so": 10,
+   "doan": "d5",
+   "nang": 8,
+   "file": "src/c10.mp4",
+   "vao": 0.5,
+   "toc": 0.8,
+   "giua_x": 0.5,
+   "nguon": "https://www.pexels.com/video/grasses-on-wind-13443135/",
+   "tac_gia": "Denis",
+   "pexels_id": 13443135,
+   "goc": "2160x3840"
+  },
+  {
+   "so": 11,
+   "doan": "d5",
+   "nang": 5,
+   "file": "src/c11.mp4",
+   "vao": 0.5,
+   "toc": 0.8,
+   "giua_x": 0.5,
+   "nguon": "https://www.pexels.com/video/birds-flying-over-water-in-sunny-day-10464162/",
+   "tac_gia": "tomfisk",
+   "pexels_id": 10464162,
+   "goc": "3840x2160"
+  },
+  {
+   "so": 12,
+   "doan": "d6",
+   "nang": 8,
+   "file": "src/c12.mp4",
+   "vao": 0.5,
+   "toc": 0.8,
+   "giua_x": 0.5,
+   "nguon": "https://www.pexels.com/video/sun-and-clouds-12279773/",
+   "tac_gia": "Altaf",
+   "pexels_id": 12279773,
+   "goc": "1080x1920"
+  },
+  {
+   "so": 13,
+   "doan": "d7",
+   "nang": 5,
+   "file": "src/c13.mp4",
+   "vao": 0.5,
+   "toc": 0.8,
+   "giua_x": 0.5,
+   "nguon": "https://www.pexels.com/video/drone-shot-of-sea-and-moody-sky-at-sunset-9831984/",
+   "tac_gia": "Glenn",
+   "pexels_id": 9831984,
+   "goc": "2160x3840"
+  }
+ ],
+ "tieu_de": "Tôi biết ơn, tôi giàu có",
+ "nen_ep": true
+}

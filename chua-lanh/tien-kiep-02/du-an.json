@@ -18,7 +18,7 @@
  "nhac": {
   "file": "E:/ai-cache/nhac/pixabay-tan-so/373820_Soft_Piano_Healing_Ambient_-_Reincarnati.mp3",
   "bat_dau": 30,
-  "lufs": -40,
+  "lufs": -33,
   "nguon": "Pixabay Music #373820 Soft Piano Healing Ambient - Reincarnation"
  },
  "chuong": {
@@ -508,5 +508,11 @@
    "goc": "3840x2160"
   }
  ],
- "tieu_de": "Cánh cửa tiền kiếp"
+ "tieu_de": "Cánh cửa tiền kiếp",
+ "tan_so": {
+  "hz": 417,
+  "lufs": -38
+ },
+ "nen_ep": true,
+ "hau_to": "-tan-so"
 }

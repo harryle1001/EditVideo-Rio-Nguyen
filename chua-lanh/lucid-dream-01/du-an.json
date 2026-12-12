@@ -18,7 +18,7 @@
  "nhac": {
   "file": "E:/ai-cache/nhac/pixabay-tan-so/2528_Cloud_Drifitng_Meditation_-_65Hz_Binaura.mp3",
   "bat_dau": 30,
-  "lufs": -40,
+  "lufs": -33,
   "nguon": "Pixabay Music #2528 Cloud Drifting Meditation"
  },
  "chuong": {
@@ -500,5 +500,12 @@
    "pexels_id": 3294478,
    "goc": "1920x1080"
   }
- ]
+ ],
+ "tan_so": {
+  "hz": 432,
+  "nhip": 6,
+  "lufs": -38
+ },
+ "nen_ep": true,
+ "hau_to": "-tan-so"
 }
