@@ -1,0 +1,432 @@
+{
+ "ten": "bam-re-k10",
+ "ghi_chu": "Sửa file này rồi chạy: node dung.mjs (chỉ làm lại câu/cảnh thay đổi). --4k cho bản 4K, --cau c05 / --canh 7 để ép làm lại.",
+ "fps": 30,
+ "xfade": 0.6,
+ "dem_dau": 0.6,
+ "dem_cuoi": 1,
+ "giong": {
+  "may": "vieneu",
+  "vieneu_giong": "Thiện Minh",
+  "edge_giong": "vi-VN-NamMinhNeural",
+  "edge_rate": "-28%",
+  "edge_pitch": "-10Hz",
+  "cham": 0.95,
+  "ha_ban_cung": 0.5,
+  "vang": 0.14
+ },
+ "nhac": {
+  "file": "E:/ai-cache/nhac/pixabay-tan-so/350170_Time_for_Meditate_396_Hz_(Pixabay).mp3",
+  "bat_dau": 10,
+  "lufs": -33,
+  "nguon": "Pixabay Music #350170 Time for Meditate 396 Hz (Pixabay)"
+ },
+ "chuong": {
+  "file": "E:/ai-cache/nhac/pixabay-tan-so/604451_Meditation_Bowls_396_Hz_444_Hz.mp3",
+  "tu": 0.1,
+  "dai": 9,
+  "lufs": -26,
+  "tai_doan": [
+   "d1",
+   "d4",
+   "d7"
+  ],
+  "nguon": "Pixabay Music #604451 Meditation Bowls"
+ },
+ "mau": {
+  "bao_hoa": 1.05,
+  "tuong_phan": 1.03,
+  "tim_toi": 0,
+  "am_sang": 0.05
+ },
+ "phu_de": {
+  "font": "Be Vietnam Pro Medium",
+  "co": 84,
+  "tren_xuong": 0.618,
+  "mo": 340,
+  "vien": 2.2,
+  "bong": 2.4,
+  "vien_mau": "40",
+  "bong_mau": "30",
+  "mo_vien": 2
+ },
+ "doan": [
+  {
+   "id": "d1",
+   "t0": 0,
+   "t1": 8
+  },
+  {
+   "id": "d2",
+   "t0": 8,
+   "t1": 21
+  },
+  {
+   "id": "d3",
+   "t0": 21,
+   "t1": 42
+  },
+  {
+   "id": "d4",
+   "t0": 42,
+   "t1": 63
+  },
+  {
+   "id": "d5",
+   "t0": 63,
+   "t1": 76
+  },
+  {
+   "id": "d6",
+   "t0": 76,
+   "t1": 84
+  },
+  {
+   "id": "d7",
+   "t0": 84,
+   "t1": 89
+  }
+ ],
+ "cau": [
+  {
+   "doan": "d1",
+   "loi": "Khi lòng chao đảo…",
+   "nghi": 1.2,
+   "id": "c01"
+  },
+  {
+   "doan": "d1",
+   "loi": "hãy nhớ mình có rễ.",
+   "nghi": 0.6,
+   "id": "c02"
+  },
+  {
+   "doan": "d2",
+   "loi": "Đặt hai bàn chân…",
+   "nghi": 1.2,
+   "id": "c03"
+  },
+  {
+   "doan": "d2",
+   "loi": "lên mặt đất.",
+   "nghi": 0.7,
+   "id": "c04"
+  },
+  {
+   "doan": "d2",
+   "loi": "Mặt đất đang đỡ lấy bạn.",
+   "nghi": 0.6,
+   "id": "c05"
+  },
+  {
+   "doan": "d3",
+   "loi": "Từ lòng bàn chân…",
+   "nghi": 1.2,
+   "id": "c06"
+  },
+  {
+   "doan": "d3",
+   "loi": "những chiếc rễ mọc ra.",
+   "nghi": 0.7,
+   "id": "c07"
+  },
+  {
+   "doan": "d3",
+   "loi": "Rễ đi xuống…",
+   "nghi": 1.2,
+   "id": "c08"
+  },
+  {
+   "doan": "d3",
+   "loi": "qua lớp đất mềm.",
+   "nghi": 0.7,
+   "id": "c09"
+  },
+  {
+   "doan": "d3",
+   "loi": "Qua đá…",
+   "nghi": 1.2,
+   "id": "c10"
+  },
+  {
+   "doan": "d3",
+   "loi": "qua mạch nước ngầm.",
+   "nghi": 0.7,
+   "id": "c11"
+  },
+  {
+   "doan": "d3",
+   "loi": "Bạn đứng vững…",
+   "nghi": 1.2,
+   "id": "c12"
+  },
+  {
+   "doan": "d3",
+   "loi": "như một cây cổ thụ.",
+   "nghi": 0.6,
+   "id": "c13"
+  },
+  {
+   "doan": "d4",
+   "loi": "Gió có thể thổi.",
+   "nghi": 0.7,
+   "id": "c14"
+  },
+  {
+   "doan": "d4",
+   "loi": "Cành có thể lay.",
+   "nghi": 0.7,
+   "id": "c15"
+  },
+  {
+   "doan": "d4",
+   "loi": "Nhưng rễ…",
+   "nghi": 1.2,
+   "id": "c16"
+  },
+  {
+   "doan": "d4",
+   "loi": "vẫn nằm yên dưới đất.",
+   "nghi": 0.7,
+   "id": "c17"
+  },
+  {
+   "doan": "d4",
+   "loi": "Hít vào…",
+   "nghi": 1.2,
+   "id": "c18"
+  },
+  {
+   "doan": "d4",
+   "loi": "sức mạnh từ lòng đất.",
+   "nghi": 0.7,
+   "id": "c19"
+  },
+  {
+   "doan": "d4",
+   "loi": "Thở ra…",
+   "nghi": 1.2,
+   "id": "c20"
+  },
+  {
+   "doan": "d4",
+   "loi": "những gì nặng nề.",
+   "nghi": 0.6,
+   "id": "c21"
+  },
+  {
+   "doan": "d5",
+   "loi": "Bạn thuộc về nơi này.",
+   "nghi": 0.7,
+   "id": "c22"
+  },
+  {
+   "doan": "d5",
+   "loi": "Bạn an toàn.",
+   "nghi": 0.6,
+   "id": "c23"
+  },
+  {
+   "doan": "d6",
+   "loi": "Mang sự vững chãi ấy…",
+   "nghi": 1.2,
+   "id": "c24"
+  },
+  {
+   "doan": "d6",
+   "loi": "vào ngày mới.",
+   "nghi": 0.6,
+   "id": "c25"
+  },
+  {
+   "doan": "d7",
+   "loi": "Đứng vững…",
+   "nghi": 1.2,
+   "id": "c26"
+  },
+  {
+   "doan": "d7",
+   "loi": "như cây.",
+   "nghi": 0.6,
+   "id": "c27"
+  }
+ ],
+ "canh": [
+  {
+   "so": 1,
+   "doan": "d1",
+   "nang": 8,
+   "file": "src/c1.mp4",
+   "vao": 0.5,
+   "toc": 0.8,
+   "giua_x": 0.5,
+   "nguon": "https://www.pexels.com/video/majestic-banyan-tree-with-entwined-roots-in-park-35012538/",
+   "tac_gia": "ro82man",
+   "pexels_id": 35012538,
+   "goc": "1080x1920"
+  },
+  {
+   "so": 2,
+   "doan": "d2",
+   "nang": 8,
+   "file": "src/c2.mp4",
+   "vao": 0.5,
+   "toc": 0.8,
+   "giua_x": 0.5,
+   "nguon": "https://www.pexels.com/video/serene-forest-floor-with-lush-green-moss-38945197/",
+   "tac_gia": "sylmora1-2163279515",
+   "pexels_id": 38945197,
+   "goc": "2160x3840"
+  },
+  {
+   "so": 3,
+   "doan": "d2",
+   "nang": 5,
+   "file": "src/c3.mp4",
+   "vao": 0.5,
+   "toc": 0.8,
+   "giua_x": 0.5,
+   "nguon": "https://www.pexels.com/video/close-up-on-worms-on-ground-10111943/",
+   "tac_gia": "dabatepatvideos-19938937",
+   "pexels_id": 10111943,
+   "goc": "2160x3840"
+  },
+  {
+   "so": 4,
+   "doan": "d3",
+   "nang": 8,
+   "file": "src/c4.mp4",
+   "vao": 0.5,
+   "toc": 0.8,
+   "giua_x": 0.5,
+   "nguon": "https://www.pexels.com/video/sprawling-oak-tree-in-sunlit-forest-setting-29803797/",
+   "tac_gia": "Annakal",
+   "pexels_id": 29803797,
+   "goc": "1080x1920"
+  },
+  {
+   "so": 5,
+   "doan": "d3",
+   "nang": 5,
+   "file": "src/c5.mp4",
+   "vao": 0.5,
+   "toc": 0.8,
+   "giua_x": 0.5,
+   "nguon": "https://www.pexels.com/video/a-dead-tree-in-the-desert-with-rocks-28344361/",
+   "tac_gia": "APVibes",
+   "pexels_id": 28344361,
+   "goc": "2160x3840"
+  },
+  {
+   "so": 6,
+   "doan": "d3",
+   "nang": 8,
+   "file": "src/c6.mp4",
+   "vao": 0.5,
+   "toc": 0.8,
+   "giua_x": 0.5,
+   "nguon": "https://www.pexels.com/video/serene-hidden-cave-pool-with-lush-vegetation-38053791/",
+   "tac_gia": "enginakyurt",
+   "pexels_id": 38053791,
+   "goc": "2160x3840"
+  },
+  {
+   "so": 7,
+   "doan": "d4",
+   "nang": 8,
+   "file": "src/c7.mp4",
+   "vao": 0.5,
+   "toc": 0.8,
+   "giua_x": 0.5,
+   "nguon": "https://www.pexels.com/video/serene-sky-through-rustling-tree-leaves-35617493/",
+   "tac_gia": "snilufer-140434359",
+   "pexels_id": 35617493,
+   "goc": "1080x1920"
+  },
+  {
+   "so": 8,
+   "doan": "d4",
+   "nang": 5,
+   "file": "src/c8.mp4",
+   "vao": 0.5,
+   "toc": 0.8,
+   "giua_x": 0.5,
+   "nguon": "https://www.pexels.com/video/tranquil-tree-swaying-against-blue-sky-38613698/",
+   "tac_gia": "anastasiia-klochko-2131279587",
+   "pexels_id": 38613698,
+   "goc": "2160x3840"
+  },
+  {
+   "so": 9,
+   "doan": "d4",
+   "nang": 8,
+   "file": "src/c9.mp4",
+   "vao": 0.5,
+   "toc": 0.8,
+   "giua_x": 0.5,
+   "nguon": "https://www.pexels.com/video/tranquil-forest-hike-in-spring-nature-36901869/",
+   "tac_gia": "alexmoliski",
+   "pexels_id": 36901869,
+   "goc": "2160x3840"
+  },
+  {
+   "so": 10,
+   "doan": "d5",
+   "nang": 8,
+   "file": "src/c10.mp4",
+   "vao": 0.5,
+   "toc": 0.8,
+   "giua_x": 0.5,
+   "nguon": "https://www.pexels.com/video/lush-green-forest-aerial-view-at-daytime-38857413/",
+   "tac_gia": "volkan-yilmaz-796614740",
+   "pexels_id": 38857413,
+   "goc": "2160x3840"
+  },
+  {
+   "so": 11,
+   "doan": "d5",
+   "nang": 5,
+   "file": "src/c11.mp4",
+   "vao": 0.5,
+   "toc": 0.8,
+   "giua_x": 0.5,
+   "nguon": "https://www.pexels.com/video/nature-s-beauty-sunlight-through-trees-40334426/",
+   "tac_gia": "C1superstar",
+   "pexels_id": 40334426,
+   "goc": "1080x1920"
+  },
+  {
+   "so": 12,
+   "doan": "d6",
+   "nang": 8,
+   "file": "src/c12.mp4",
+   "vao": 0.5,
+   "toc": 0.8,
+   "giua_x": 0.5,
+   "nguon": "https://www.pexels.com/video/a-lone-tree-in-a-green-field-with-a-sunset-24796936/",
+   "tac_gia": "Skylake",
+   "pexels_id": 24796936,
+   "goc": "2160x3840"
+  },
+  {
+   "so": 13,
+   "doan": "d7",
+   "nang": 5,
+   "file": "src/c13.mp4",
+   "vao": 0.5,
+   "toc": 0.8,
+   "giua_x": 0.5,
+   "nguon": "https://www.pexels.com/video/lone-tree-in-vast-agricultural-field-landscape-29135140/",
+   "tac_gia": "davidpickup",
+   "pexels_id": 29135140,
+   "goc": "2160x3840"
+  }
+ ],
+ "tieu_de": "Bám rễ",
+ "nen_ep": true,
+ "hau_to": "",
+ "tan_so": {
+  "hz": 396,
+  "lufs": -31
+ }
+}

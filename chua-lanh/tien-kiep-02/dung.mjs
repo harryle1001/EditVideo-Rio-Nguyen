@@ -6,7 +6,8 @@ import { readFileSync, writeFileSync, existsSync, mkdirSync, copyFileSync } from
 import { execFileSync } from 'node:child_process';
 import { createHash } from 'node:crypto';
 const A = process.argv.slice(2), arg = (k) => { const i = A.indexOf(k); return i < 0 ? null : A[i + 1]; };
-const K4 = A.includes('--4k'), W = K4 ? 2160 : 720, H = K4 ? 3840 : 1280, RES = K4 ? '4k' : '720p';
+const K4 = A.includes('--4k'), K1 = A.includes('--1080'), W = K4 ? 2160 : K1 ? 1080 : 720, H = K4 ? 3840 : K1 ? 1920 : 1280, RES = K4 ? '4k' : K1 ? '1080' : '720p';
+const WM = K1 ? (arg('--wm') || 'Sống Khoẻ Mỗi Ngày') : null; // bản 1080 đăng kênh: gắn chữ mờ tên kênh ở đỉnh khung
 const ep = { cau: new Set((arg('--cau') || '').split(',').filter(Boolean)), canh: new Set((arg('--canh') || '').split(',').filter(Boolean).map(Number)) };
 const D = JSON.parse(readFileSync('du-an.json', 'utf8')), G = D.giong, FPS = D.fps, X = D.xfade;
 const hash = (o) => createHash('sha1').update(JSON.stringify(o)).digest('hex').slice(0, 12);
@@ -69,7 +70,7 @@ cs.forEach((c, i) => {
   c.out = f; c.sp = sp;
   if (existsSync(f) && existsSync(kf) && readFileSync(kf, 'utf8') === k && !ep.canh.has(c.so)) return;
   ff(['-ss', String(c.vao), '-i', c.file, '-an', '-vf', `setpts=PTS/${sp.toFixed(4)},fps=${FPS},${crop},scale=${W}:${H}:flags=lanczos,${grade},format=yuv420p,trim=duration=${c.L.toFixed(3)}`,
-    '-c:v', 'h264_nvenc', '-gpu', K4 ? '0' : '1', '-preset', 'p6', '-cq', K4 ? '18' : '20', '-b:v', '0', '-g', String(FPS), f]);
+    '-c:v', 'h264_nvenc', '-gpu', K4 ? '0' : '1', '-preset', 'p6', '-cq', K4 ? '18' : K1 ? '19' : '20', '-b:v', '0', '-g', String(FPS), f]);
   writeFileSync(kf, k); log('cảnh', c.so, c.L.toFixed(2) + 's', 'tốc', sp.toFixed(2));
 });
 // ---------- 5. PHỤ ĐỀ .ass ----------
@@ -77,6 +78,7 @@ const P = D.phu_de, fs = Math.round(P.co * W / 1080), y = Math.round(H * P.tren_
 const ts = (s) => { const h = Math.floor(s / 3600), m = Math.floor(s / 60) % 60, x = (s % 60).toFixed(2).padStart(5, '0'); return `${h}:${String(m).padStart(2, '0')}:${x}`; };
 let ass = `[Script Info]\nScriptType: v4.00+\nPlayResX: ${W}\nPlayResY: ${H}\nWrapStyle: 0\n\n[V4+ Styles]\nFormat: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding\n` +
   `Style: L,${P.font},${fs},&H00FFFFFF,&H00FFFFFF,&H${P.vien_mau || '70'}000000,&H${P.bong_mau || '50'}000000,0,0,0,0,100,100,${(fs * 0.04).toFixed(1)},0,1,${(fs / 16 * (P.vien || 1)).toFixed(1)},${Math.max(2, Math.round(fs / 16 * (P.bong || 1)))},5,${mg},${mg},0,1\n\n[Events]\nFormat: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text\n`;
+if (WM) ass = ass.replace('\n\n[Events]', `\nStyle: Kenh,${P.font},${Math.round(34 * W / 1080)},&H9EFFFFFF,&H9EFFFFFF,&H80000000,&H00000000,-1,0,0,0,100,100,${(34 * W / 1080 * 0.06).toFixed(1)},0,1,1,0,8,0,0,0,1\n\n[Events]`) + `Dialogue: 1,0:00:00.00,${ts(TONG + 5)},Kenh,,0,0,0,,{\\an8\\pos(${W / 2},${Math.round(115 * W / 1080)})}${WM}\n`;
 for (const c of D.cau) ass += `Dialogue: 0,${ts(c.bd - 0.15)},${ts(c.bd + c.len + Math.min(c.nghi, 0.9))},L,,0,0,0,,{\\an5\\pos(${W / 2},${y})\\fad(${P.mo},${P.mo})\\blur${P.mo_vien ?? 4}}${c.loi}\n`;
 writeFileSync(`build/phude-${RES}.ass`, ass);
 // ---------- 6. ÂM THANH: giọng + vang + nhạc + chuông ----------
@@ -104,7 +106,7 @@ const vin = cs.flatMap((c) => ['-i', c.out]);
 let fc = '', last = '[0:v]', off = 0;
 cs.slice(1).forEach((c, i) => { off += cs[i].D; fc += `${last}[${i + 1}:v]xfade=transition=fade:duration=${X}:offset=${off.toFixed(3)}[x${i}];`; last = `[x${i}]`; });
 fc += `${last}fade=t=in:d=1.2,fade=t=out:st=${(TONG - 2.6).toFixed(2)}:d=2.6,ass=build/phude-${RES}.ass:fontsdir=fonts,format=yuv420p[v]`;
-const out = `xuat/${D.ten}-${RES}${D.hau_to || ''}.mp4`;
-ff([...vin, '-i', 'build/am.wav', '-filter_complex', fc, '-map', '[v]', '-map', `${cs.length}:a`, '-c:v', K4 ? 'hevc_nvenc' : 'h264_nvenc', '-gpu', '0', '-preset', 'p6', '-cq', K4 ? '19' : '25', '-b:v', '0', ...(K4 ? ['-tag:v', 'hvc1'] : ['-maxrate', '1.9M', '-bufsize', '4M']), '-c:a', 'aac', '-b:a', K4 ? '256k' : '128k', '-t', TONG.toFixed(2), '-movflags', '+faststart', out]);
+const out = `xuat/${D.ten}-${RES}${D.hau_to || ''}${WM ? '-songkhoe' : ''}.mp4`;
+ff([...vin, '-i', 'build/am.wav', '-filter_complex', fc, '-map', '[v]', '-map', `${cs.length}:a`, '-c:v', K4 ? 'hevc_nvenc' : 'h264_nvenc', '-gpu', '0', '-preset', 'p6', '-cq', K4 ? '19' : K1 ? '20' : '25', '-b:v', '0', ...(K4 ? ['-tag:v', 'hvc1'] : K1 ? ['-maxrate', '14M', '-bufsize', '28M', '-profile:v', 'high'] : ['-maxrate', '1.9M', '-bufsize', '4M']), '-c:a', 'aac', '-b:a', K4 ? '256k' : K1 ? '192k' : '128k', '-t', TONG.toFixed(2), '-movflags', '+faststart', out]);
 writeFileSync(`build/moc-${RES}.json`, JSON.stringify({ tong: TONG, doan: D.doan.map((d) => ({ id: d.id, bd: +d.bd.toFixed(2), dai: +d.dai.toFixed(2) })), cau: D.cau.map((c) => ({ id: c.id, bd: +c.bd.toFixed(2), dai: +c.len.toFixed(2), loi: c.loi })), canh: cs.map((c) => ({ so: c.so, dai: +c.D.toFixed(2), toc: +c.sp.toFixed(2) })) }, null, 1));
 log('XONG', out, TONG.toFixed(1) + 's');

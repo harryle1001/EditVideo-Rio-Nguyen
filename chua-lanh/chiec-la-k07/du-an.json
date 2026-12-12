@@ -1,0 +1,402 @@
+{
+ "ten": "chiec-la-k07",
+ "ghi_chu": "Sửa file này rồi chạy: node dung.mjs (chỉ làm lại câu/cảnh thay đổi). --4k cho bản 4K, --cau c05 / --canh 7 để ép làm lại.",
+ "fps": 30,
+ "xfade": 0.6,
+ "dem_dau": 0.6,
+ "dem_cuoi": 1,
+ "giong": {
+  "may": "vieneu",
+  "vieneu_giong": "Thiền Tâm Đức",
+  "edge_giong": "vi-VN-NamMinhNeural",
+  "edge_rate": "-28%",
+  "edge_pitch": "-10Hz",
+  "cham": 0.84,
+  "ha_ban_cung": 1.5,
+  "vang": 0.22
+ },
+ "nhac": {
+  "file": "E:/ai-cache/nhac/pixabay-tan-so/633085_Sleep_417_Hz.mp3",
+  "bat_dau": 10,
+  "lufs": -33,
+  "nguon": "Pixabay Music #633085 Sleep 417 Hz"
+ },
+ "chuong": {
+  "file": "E:/ai-cache/nhac/pixabay-tan-so/604451_Meditation_Bowls_396_Hz_444_Hz.mp3",
+  "tu": 0.1,
+  "dai": 9,
+  "lufs": -26,
+  "tai_doan": [
+   "d1",
+   "d4",
+   "d7"
+  ],
+  "nguon": "Pixabay Music #604451 Meditation Bowls"
+ },
+ "mau": {
+  "bao_hoa": 0.95,
+  "tuong_phan": 1.03,
+  "tim_toi": 0.04,
+  "am_sang": 0.04
+ },
+ "phu_de": {
+  "font": "Be Vietnam Pro Medium",
+  "co": 84,
+  "tren_xuong": 0.618,
+  "mo": 340,
+  "vien": 2.2,
+  "bong": 2.4,
+  "vien_mau": "40",
+  "bong_mau": "30",
+  "mo_vien": 2
+ },
+ "doan": [
+  {
+   "id": "d1",
+   "t0": 0,
+   "t1": 8
+  },
+  {
+   "id": "d2",
+   "t0": 8,
+   "t1": 21
+  },
+  {
+   "id": "d3",
+   "t0": 21,
+   "t1": 42
+  },
+  {
+   "id": "d4",
+   "t0": 42,
+   "t1": 63
+  },
+  {
+   "id": "d5",
+   "t0": 63,
+   "t1": 76
+  },
+  {
+   "id": "d6",
+   "t0": 76,
+   "t1": 84
+  },
+  {
+   "id": "d7",
+   "t0": 84,
+   "t1": 89
+  }
+ ],
+ "cau": [
+  {
+   "doan": "d1",
+   "loi": "Mỗi suy nghĩ…",
+   "nghi": 1.2,
+   "id": "c01"
+  },
+  {
+   "doan": "d1",
+   "loi": "chỉ là một chiếc lá trôi qua.",
+   "nghi": 0.6,
+   "id": "c02"
+  },
+  {
+   "doan": "d2",
+   "loi": "Bạn ngồi bên bờ suối.",
+   "nghi": 0.7,
+   "id": "c03"
+  },
+  {
+   "doan": "d2",
+   "loi": "Nước trong…",
+   "nghi": 1.2,
+   "id": "c04"
+  },
+  {
+   "doan": "d2",
+   "loi": "chảy chậm.",
+   "nghi": 0.6,
+   "id": "c05"
+  },
+  {
+   "doan": "d3",
+   "loi": "Khi một nỗi lo hiện lên…",
+   "nghi": 1.2,
+   "id": "c06"
+  },
+  {
+   "doan": "d3",
+   "loi": "đặt nó lên một chiếc lá.",
+   "nghi": 0.7,
+   "id": "c07"
+  },
+  {
+   "doan": "d3",
+   "loi": "Nhìn nó…",
+   "nghi": 1.2,
+   "id": "c08"
+  },
+  {
+   "doan": "d3",
+   "loi": "trôi đi.",
+   "nghi": 0.7,
+   "id": "c09"
+  },
+  {
+   "doan": "d3",
+   "loi": "Không giữ lại…",
+   "nghi": 1.2,
+   "id": "c10"
+  },
+  {
+   "doan": "d3",
+   "loi": "không đuổi theo.",
+   "nghi": 0.6,
+   "id": "c11"
+  },
+  {
+   "doan": "d4",
+   "loi": "Có những chiếc lá…",
+   "nghi": 1.2,
+   "id": "c12"
+  },
+  {
+   "doan": "d4",
+   "loi": "quay lại nhiều lần.",
+   "nghi": 0.7,
+   "id": "c13"
+  },
+  {
+   "doan": "d4",
+   "loi": "Không sao cả.",
+   "nghi": 0.7,
+   "id": "c14"
+  },
+  {
+   "doan": "d4",
+   "loi": "Bạn lại thả nó đi.",
+   "nghi": 0.7,
+   "id": "c15"
+  },
+  {
+   "doan": "d4",
+   "loi": "Dòng suối không bao giờ mệt.",
+   "nghi": 0.6,
+   "id": "c16"
+  },
+  {
+   "doan": "d5",
+   "loi": "Chỉ còn tiếng nước chảy…",
+   "nghi": 1.2,
+   "id": "c17"
+  },
+  {
+   "doan": "d5",
+   "loi": "và bạn, bình yên.",
+   "nghi": 0.6,
+   "id": "c18"
+  },
+  {
+   "doan": "d6",
+   "loi": "Bạn không phải là suy nghĩ.",
+   "nghi": 0.7,
+   "id": "c19"
+  },
+  {
+   "doan": "d6",
+   "loi": "Bạn là người ngồi bên bờ suối.",
+   "nghi": 0.6,
+   "id": "c20"
+  },
+  {
+   "doan": "d7",
+   "loi": "Thở…",
+   "nghi": 1.2,
+   "id": "c21"
+  },
+  {
+   "doan": "d7",
+   "loi": "và để dòng chảy tiếp tục.",
+   "nghi": 0.6,
+   "id": "c22"
+  }
+ ],
+ "canh": [
+  {
+   "so": 1,
+   "doan": "d1",
+   "nang": 8,
+   "file": "src/c1.mp4",
+   "vao": 0.5,
+   "toc": 0.8,
+   "giua_x": 0.5,
+   "nguon": "https://www.pexels.com/video/autumn-maple-leaf-floating-on-water-35428125/",
+   "tac_gia": "f-2154796291",
+   "pexels_id": 35428125,
+   "goc": "1080x1920"
+  },
+  {
+   "so": 2,
+   "doan": "d2",
+   "nang": 8,
+   "file": "src/c2.mp4",
+   "vao": 0.5,
+   "toc": 0.8,
+   "giua_x": 0.5,
+   "nguon": "https://www.pexels.com/video/tranquil-forest-stream-in-springtime-39526751/",
+   "tac_gia": "ninetysevenyears",
+   "pexels_id": 39526751,
+   "goc": "1080x1920"
+  },
+  {
+   "so": 3,
+   "doan": "d2",
+   "nang": 5,
+   "file": "src/c3.mp4",
+   "vao": 0.5,
+   "toc": 0.8,
+   "giua_x": 0.5,
+   "nguon": "https://www.pexels.com/video/calm-underwater-rocks-with-sunlight-reflections-33598052/",
+   "tac_gia": "kate-r-754624990",
+   "pexels_id": 33598052,
+   "goc": "1080x1920"
+  },
+  {
+   "so": 4,
+   "doan": "d3",
+   "nang": 8,
+   "file": "src/c4.mp4",
+   "vao": 0.5,
+   "toc": 0.8,
+   "giua_x": 0.5,
+   "nguon": "https://www.pexels.com/video/colorful-autumn-leaves-reflected-in-water-35017600/",
+   "tac_gia": "teju-215592370",
+   "pexels_id": 35017600,
+   "goc": "2160x3840"
+  },
+  {
+   "so": 5,
+   "doan": "d3",
+   "nang": 5,
+   "file": "src/c5.mp4",
+   "vao": 0.5,
+   "toc": 0.8,
+   "giua_x": 0.5,
+   "nguon": "https://www.pexels.com/video/stream-and-autumn-leaves-in-tranquil-nature-scene-40936469/",
+   "tac_gia": "Vaaridat",
+   "pexels_id": 40936469,
+   "goc": "1080x1920"
+  },
+  {
+   "so": 6,
+   "doan": "d3",
+   "nang": 8,
+   "file": "src/c6.mp4",
+   "vao": 0.5,
+   "toc": 0.8,
+   "giua_x": 0.5,
+   "nguon": "https://www.pexels.com/video/potsdam-im-herbst-no2-18753492/",
+   "tac_gia": "stefaniejockschat",
+   "pexels_id": 18753492,
+   "goc": "1080x1920"
+  },
+  {
+   "so": 7,
+   "doan": "d4",
+   "nang": 8,
+   "file": "src/c7.mp4",
+   "vao": 0.5,
+   "toc": 0.8,
+   "giua_x": 0.5,
+   "nguon": "https://www.pexels.com/video/vibrant-autumn-foliage-in-lush-forest-38430902/",
+   "tac_gia": "manishratnabuddha",
+   "pexels_id": 38430902,
+   "goc": "2160x3840"
+  },
+  {
+   "so": 8,
+   "doan": "d4",
+   "nang": 5,
+   "file": "src/c8.mp4",
+   "vao": 0.5,
+   "toc": 0.8,
+   "giua_x": 0.5,
+   "nguon": "https://www.pexels.com/video/majestic-mossy-waterfalls-in-nature-36839664/",
+   "tac_gia": "yura-radochin-250459878",
+   "pexels_id": 36839664,
+   "goc": "2160x3840"
+  },
+  {
+   "so": 9,
+   "doan": "d4",
+   "nang": 8,
+   "file": "src/c9.mp4",
+   "vao": 0.5,
+   "toc": 0.8,
+   "giua_x": 0.5,
+   "nguon": "https://www.pexels.com/video/majestic-waterfall-cascading-over-rocks-39381289/",
+   "tac_gia": "justinas-926248479",
+   "pexels_id": 39381289,
+   "goc": "1440x1920"
+  },
+  {
+   "so": 10,
+   "doan": "d5",
+   "nang": 8,
+   "file": "src/c10.mp4",
+   "vao": 0.5,
+   "toc": 0.8,
+   "giua_x": 0.5,
+   "nguon": "https://www.pexels.com/video/rushing-mountain-stream-with-rocky-surroundings-39840268/",
+   "tac_gia": "gizem-erim-2160092211",
+   "pexels_id": 39840268,
+   "goc": "2160x3840"
+  },
+  {
+   "so": 11,
+   "doan": "d5",
+   "nang": 5,
+   "file": "src/c11.mp4",
+   "vao": 0.5,
+   "toc": 0.8,
+   "giua_x": 0.5,
+   "nguon": "https://www.pexels.com/video/serene-forest-lake-reflection-and-pines-39031807/",
+   "tac_gia": "hilal-diken-2153971208",
+   "pexels_id": 39031807,
+   "goc": "1080x1920"
+  },
+  {
+   "so": 12,
+   "doan": "d6",
+   "nang": 8,
+   "file": "src/c12.mp4",
+   "vao": 0.5,
+   "toc": 0.8,
+   "giua_x": 0.5,
+   "nguon": "https://www.pexels.com/video/a-stream-running-through-the-woods-with-sunlight-shining-through-27664297/",
+   "tac_gia": "crono-viento-18390784",
+   "pexels_id": 27664297,
+   "goc": "2160x3840"
+  },
+  {
+   "so": 13,
+   "doan": "d7",
+   "nang": 5,
+   "file": "src/c13.mp4",
+   "vao": 0.5,
+   "toc": 0.8,
+   "giua_x": 0.5,
+   "nguon": "https://www.pexels.com/video/tranquil-morning-mist-over-serene-lake-34689939/",
+   "tac_gia": "olha-maltseva-2156976676",
+   "pexels_id": 34689939,
+   "goc": "1080x1920"
+  }
+ ],
+ "tieu_de": "Chiếc lá",
+ "nen_ep": true,
+ "hau_to": "",
+ "tan_so": {
+  "hz": 417,
+  "lufs": -31
+ }
+}

@@ -1,0 +1,432 @@
+{
+ "ten": "dai-duong-k13",
+ "ghi_chu": "Sửa file này rồi chạy: node dung.mjs (chỉ làm lại câu/cảnh thay đổi). --4k cho bản 4K, --cau c05 / --canh 7 để ép làm lại.",
+ "fps": 30,
+ "xfade": 0.6,
+ "dem_dau": 0.6,
+ "dem_cuoi": 1,
+ "giong": {
+  "may": "vieneu",
+  "vieneu_giong": "Thiền Tâm Đức",
+  "edge_giong": "vi-VN-NamMinhNeural",
+  "edge_rate": "-28%",
+  "edge_pitch": "-10Hz",
+  "cham": 0.84,
+  "ha_ban_cung": 1.5,
+  "vang": 0.22
+ },
+ "nhac": {
+  "file": "E:/ai-cache/nhac/pixabay-tan-so/374077_Meditative_Night_396_Hz.mp3",
+  "bat_dau": 10,
+  "lufs": -33,
+  "nguon": "Pixabay Music #374077 Meditative Night 396 Hz"
+ },
+ "chuong": {
+  "file": "E:/ai-cache/nhac/pixabay-tan-so/604451_Meditation_Bowls_396_Hz_444_Hz.mp3",
+  "tu": 0.1,
+  "dai": 9,
+  "lufs": -26,
+  "tai_doan": [
+   "d1",
+   "d4",
+   "d7"
+  ],
+  "nguon": "Pixabay Music #604451 Meditation Bowls"
+ },
+ "mau": {
+  "bao_hoa": 0.95,
+  "tuong_phan": 1.03,
+  "tim_toi": 0.04,
+  "am_sang": 0.04
+ },
+ "phu_de": {
+  "font": "Be Vietnam Pro Medium",
+  "co": 84,
+  "tren_xuong": 0.618,
+  "mo": 340,
+  "vien": 2.2,
+  "bong": 2.4,
+  "vien_mau": "40",
+  "bong_mau": "30",
+  "mo_vien": 2
+ },
+ "doan": [
+  {
+   "id": "d1",
+   "t0": 0,
+   "t1": 8
+  },
+  {
+   "id": "d2",
+   "t0": 8,
+   "t1": 21
+  },
+  {
+   "id": "d3",
+   "t0": 21,
+   "t1": 42
+  },
+  {
+   "id": "d4",
+   "t0": 42,
+   "t1": 63
+  },
+  {
+   "id": "d5",
+   "t0": 63,
+   "t1": 76
+  },
+  {
+   "id": "d6",
+   "t0": 76,
+   "t1": 84
+  },
+  {
+   "id": "d7",
+   "t0": 84,
+   "t1": 89
+  }
+ ],
+ "cau": [
+  {
+   "doan": "d1",
+   "loi": "Cảm xúc…",
+   "nghi": 1.2,
+   "id": "c01"
+  },
+  {
+   "doan": "d1",
+   "loi": "như sóng.",
+   "nghi": 0.7,
+   "id": "c02"
+  },
+  {
+   "doan": "d1",
+   "loi": "Và bạn…",
+   "nghi": 1.2,
+   "id": "c03"
+  },
+  {
+   "doan": "d1",
+   "loi": "là đại dương.",
+   "nghi": 0.6,
+   "id": "c04"
+  },
+  {
+   "doan": "d2",
+   "loi": "Thở vào…",
+   "nghi": 1.2,
+   "id": "c05"
+  },
+  {
+   "doan": "d2",
+   "loi": "như sóng dâng.",
+   "nghi": 0.7,
+   "id": "c06"
+  },
+  {
+   "doan": "d2",
+   "loi": "Thở ra…",
+   "nghi": 1.2,
+   "id": "c07"
+  },
+  {
+   "doan": "d2",
+   "loi": "như sóng rút.",
+   "nghi": 0.6,
+   "id": "c08"
+  },
+  {
+   "doan": "d3",
+   "loi": "Trên mặt nước…",
+   "nghi": 1.2,
+   "id": "c09"
+  },
+  {
+   "doan": "d3",
+   "loi": "có thể có bão.",
+   "nghi": 0.7,
+   "id": "c10"
+  },
+  {
+   "doan": "d3",
+   "loi": "Nhưng hãy lặn xuống…",
+   "nghi": 1.2,
+   "id": "c11"
+  },
+  {
+   "doan": "d3",
+   "loi": "sâu hơn.",
+   "nghi": 0.7,
+   "id": "c12"
+  },
+  {
+   "doan": "d3",
+   "loi": "Ở dưới sâu…",
+   "nghi": 1.2,
+   "id": "c13"
+  },
+  {
+   "doan": "d3",
+   "loi": "nước luôn yên lặng.",
+   "nghi": 0.6,
+   "id": "c14"
+  },
+  {
+   "doan": "d4",
+   "loi": "Cơn giận…",
+   "nghi": 1.2,
+   "id": "c15"
+  },
+  {
+   "doan": "d4",
+   "loi": "chỉ là một con sóng.",
+   "nghi": 0.7,
+   "id": "c16"
+  },
+  {
+   "doan": "d4",
+   "loi": "Nỗi buồn…",
+   "nghi": 1.2,
+   "id": "c17"
+  },
+  {
+   "doan": "d4",
+   "loi": "cũng là một con sóng.",
+   "nghi": 0.7,
+   "id": "c18"
+  },
+  {
+   "doan": "d4",
+   "loi": "Chúng đến…",
+   "nghi": 1.2,
+   "id": "c19"
+  },
+  {
+   "doan": "d4",
+   "loi": "chúng đi.",
+   "nghi": 0.7,
+   "id": "c20"
+  },
+  {
+   "doan": "d4",
+   "loi": "Còn đại dương…",
+   "nghi": 1.2,
+   "id": "c21"
+  },
+  {
+   "doan": "d4",
+   "loi": "vẫn bình an.",
+   "nghi": 0.6,
+   "id": "c22"
+  },
+  {
+   "doan": "d5",
+   "loi": "Bạn sâu hơn…",
+   "nghi": 1.2,
+   "id": "c23"
+  },
+  {
+   "doan": "d5",
+   "loi": "con sóng ấy.",
+   "nghi": 0.6,
+   "id": "c24"
+  },
+  {
+   "doan": "d6",
+   "loi": "Trở lên mặt nước…",
+   "nghi": 1.2,
+   "id": "c25"
+  },
+  {
+   "doan": "d6",
+   "loi": "thật chậm.",
+   "nghi": 0.6,
+   "id": "c26"
+  },
+  {
+   "doan": "d7",
+   "loi": "Bạn là đại dương.",
+   "nghi": 0.6,
+   "id": "c27"
+  }
+ ],
+ "canh": [
+  {
+   "so": 1,
+   "doan": "d1",
+   "nang": 8,
+   "file": "src/c1.mp4",
+   "vao": 0.5,
+   "toc": 0.8,
+   "giua_x": 0.5,
+   "nguon": "https://www.pexels.com/video/dynamic-ocean-waves-captured-from-above-29285421/",
+   "tac_gia": "nehayaldesin",
+   "pexels_id": 29285421,
+   "goc": "2160x3840"
+  },
+  {
+   "so": 2,
+   "doan": "d2",
+   "nang": 8,
+   "file": "src/c2.mp4",
+   "vao": 0.5,
+   "toc": 0.8,
+   "giua_x": 0.5,
+   "nguon": "https://www.pexels.com/video/tranquil-ocean-waves-crashing-on-shoreline-36133287/",
+   "tac_gia": "nguy-n-trung-phuc-1772580055",
+   "pexels_id": 36133287,
+   "goc": "2160x3840"
+  },
+  {
+   "so": 3,
+   "doan": "d2",
+   "nang": 5,
+   "file": "src/c3.mp4",
+   "vao": 0.5,
+   "toc": 0.8,
+   "giua_x": 0.5,
+   "nguon": "https://www.pexels.com/video/waves-of-the-ocean-9620654/",
+   "tac_gia": "Mutecevvil",
+   "pexels_id": 9620654,
+   "goc": "1080x1920"
+  },
+  {
+   "so": 4,
+   "doan": "d3",
+   "nang": 8,
+   "file": "src/c4.mp4",
+   "vao": 0.5,
+   "toc": 0.8,
+   "giua_x": 0.5,
+   "nguon": "https://www.pexels.com/video/a-bird-s-eye-view-of-the-ocean-and-beach-20752411/",
+   "tac_gia": "Skylake",
+   "pexels_id": 20752411,
+   "goc": "2160x3840"
+  },
+  {
+   "so": 5,
+   "doan": "d3",
+   "nang": 5,
+   "file": "src/c5.mp4",
+   "vao": 0.5,
+   "toc": 0.8,
+   "giua_x": 0.5,
+   "nguon": "https://www.pexels.com/video/waves-crashing-on-rocky-shoreline-39213808/",
+   "tac_gia": "freestockpro",
+   "pexels_id": 39213808,
+   "goc": "2160x3840"
+  },
+  {
+   "so": 6,
+   "doan": "d3",
+   "nang": 8,
+   "file": "src/c6.mp4",
+   "vao": 0.5,
+   "toc": 0.8,
+   "giua_x": 0.5,
+   "nguon": "https://www.pexels.com/video/sea-28265398/",
+   "tac_gia": "gokhan-yildiz-384721722",
+   "pexels_id": 28265398,
+   "goc": "1080x1920"
+  },
+  {
+   "so": 7,
+   "doan": "d4",
+   "nang": 8,
+   "file": "src/c7.mp4",
+   "vao": 0.5,
+   "toc": 0.8,
+   "giua_x": 0.5,
+   "nguon": "https://www.pexels.com/video/live-27130384/",
+   "tac_gia": "Planka",
+   "pexels_id": 27130384,
+   "goc": "1080x1920"
+  },
+  {
+   "so": 8,
+   "doan": "d4",
+   "nang": 5,
+   "file": "src/c8.mp4",
+   "vao": 0.5,
+   "toc": 0.8,
+   "giua_x": 0.5,
+   "nguon": "https://www.pexels.com/video/majestic-ocean-waves-crashing-on-shore-30474577/",
+   "tac_gia": "cagrikanmaz",
+   "pexels_id": 30474577,
+   "goc": "1080x1920"
+  },
+  {
+   "so": 9,
+   "doan": "d4",
+   "nang": 8,
+   "file": "src/c9.mp4",
+   "vao": 0.5,
+   "toc": 0.8,
+   "giua_x": 0.5,
+   "nguon": "https://www.pexels.com/video/serene-ocean-waves-aerial-view-36852907/",
+   "tac_gia": "siarhei-nester-318033361",
+   "pexels_id": 36852907,
+   "goc": "2160x3840"
+  },
+  {
+   "so": 10,
+   "doan": "d5",
+   "nang": 8,
+   "file": "src/c10.mp4",
+   "vao": 0.5,
+   "toc": 0.8,
+   "giua_x": 0.5,
+   "nguon": "https://www.pexels.com/video/beautiful-sunset-sky-in-the-caribbean-sea-11426171/",
+   "tac_gia": "tellezerik",
+   "pexels_id": 11426171,
+   "goc": "2160x3840"
+  },
+  {
+   "so": 11,
+   "doan": "d5",
+   "nang": 5,
+   "file": "src/c11.mp4",
+   "vao": 0.5,
+   "toc": 0.8,
+   "giua_x": 0.5,
+   "nguon": "https://www.pexels.com/video/calm-ocean-waves-on-a-sunny-day-31675600/",
+   "tac_gia": "sofia-brook-2151447240",
+   "pexels_id": 31675600,
+   "goc": "1080x1920"
+  },
+  {
+   "so": 12,
+   "doan": "d6",
+   "nang": 8,
+   "file": "src/c12.mp4",
+   "vao": 0.5,
+   "toc": 0.8,
+   "giua_x": 0.5,
+   "nguon": "https://www.pexels.com/video/sunset-reflections-on-gentle-ocean-waves-39321129/",
+   "tac_gia": "Mutecevvil",
+   "pexels_id": 39321129,
+   "goc": "2160x3840"
+  },
+  {
+   "so": 13,
+   "doan": "d7",
+   "nang": 5,
+   "file": "src/c13.mp4",
+   "vao": 0.5,
+   "toc": 0.8,
+   "giua_x": 0.5,
+   "nguon": "https://www.pexels.com/video/the-sun-sets-over-the-ocean-in-this-photo-14119049/",
+   "tac_gia": "yusufsinan",
+   "pexels_id": 14119049,
+   "goc": "1080x1920"
+  }
+ ],
+ "tieu_de": "Đại dương",
+ "nen_ep": true,
+ "hau_to": "",
+ "tan_so": {
+  "hz": 396,
+  "lufs": -31
+ }
+}

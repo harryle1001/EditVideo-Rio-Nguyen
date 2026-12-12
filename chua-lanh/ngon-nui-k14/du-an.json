@@ -1,0 +1,438 @@
+{
+ "ten": "ngon-nui-k14",
+ "ghi_chu": "Sửa file này rồi chạy: node dung.mjs (chỉ làm lại câu/cảnh thay đổi). --4k cho bản 4K, --cau c05 / --canh 7 để ép làm lại.",
+ "fps": 30,
+ "xfade": 0.6,
+ "dem_dau": 0.6,
+ "dem_cuoi": 1,
+ "giong": {
+  "may": "vieneu",
+  "vieneu_giong": "Thiện Minh",
+  "edge_giong": "vi-VN-NamMinhNeural",
+  "edge_rate": "-28%",
+  "edge_pitch": "-10Hz",
+  "cham": 0.95,
+  "ha_ban_cung": 0.5,
+  "vang": 0.14
+ },
+ "nhac": {
+  "file": "E:/ai-cache/nhac/pixabay-tan-so/386115_Meditation_432_Hz.mp3",
+  "bat_dau": 10,
+  "lufs": -33,
+  "nguon": "Pixabay Music #386115 Meditation 432 Hz"
+ },
+ "chuong": {
+  "file": "E:/ai-cache/nhac/pixabay-tan-so/604451_Meditation_Bowls_396_Hz_444_Hz.mp3",
+  "tu": 0.1,
+  "dai": 9,
+  "lufs": -26,
+  "tai_doan": [
+   "d1",
+   "d4",
+   "d7"
+  ],
+  "nguon": "Pixabay Music #604451 Meditation Bowls"
+ },
+ "mau": {
+  "bao_hoa": 1.05,
+  "tuong_phan": 1.03,
+  "tim_toi": 0,
+  "am_sang": 0.05
+ },
+ "phu_de": {
+  "font": "Be Vietnam Pro Medium",
+  "co": 84,
+  "tren_xuong": 0.618,
+  "mo": 340,
+  "vien": 2.2,
+  "bong": 2.4,
+  "vien_mau": "40",
+  "bong_mau": "30",
+  "mo_vien": 2
+ },
+ "doan": [
+  {
+   "id": "d1",
+   "t0": 0,
+   "t1": 8
+  },
+  {
+   "id": "d2",
+   "t0": 8,
+   "t1": 21
+  },
+  {
+   "id": "d3",
+   "t0": 21,
+   "t1": 42
+  },
+  {
+   "id": "d4",
+   "t0": 42,
+   "t1": 63
+  },
+  {
+   "id": "d5",
+   "t0": 63,
+   "t1": 76
+  },
+  {
+   "id": "d6",
+   "t0": 76,
+   "t1": 84
+  },
+  {
+   "id": "d7",
+   "t0": 84,
+   "t1": 89
+  }
+ ],
+ "cau": [
+  {
+   "doan": "d1",
+   "loi": "Hãy ngồi…",
+   "nghi": 1.2,
+   "id": "c01"
+  },
+  {
+   "doan": "d1",
+   "loi": "vững vàng như một ngọn núi.",
+   "nghi": 0.6,
+   "id": "c02"
+  },
+  {
+   "doan": "d2",
+   "loi": "Lưng thẳng…",
+   "nghi": 1.2,
+   "id": "c03"
+  },
+  {
+   "doan": "d2",
+   "loi": "vai buông.",
+   "nghi": 0.7,
+   "id": "c04"
+  },
+  {
+   "doan": "d2",
+   "loi": "Bạn là ngọn núi.",
+   "nghi": 0.6,
+   "id": "c05"
+  },
+  {
+   "doan": "d3",
+   "loi": "Mặt trời mọc…",
+   "nghi": 1.2,
+   "id": "c06"
+  },
+  {
+   "doan": "d3",
+   "loi": "rồi lặn.",
+   "nghi": 0.7,
+   "id": "c07"
+  },
+  {
+   "doan": "d3",
+   "loi": "Mây trôi qua đỉnh…",
+   "nghi": 1.2,
+   "id": "c08"
+  },
+  {
+   "doan": "d3",
+   "loi": "rồi tan.",
+   "nghi": 0.7,
+   "id": "c09"
+  },
+  {
+   "doan": "d3",
+   "loi": "Mưa đến…",
+   "nghi": 1.2,
+   "id": "c10"
+  },
+  {
+   "doan": "d3",
+   "loi": "tuyết đến…",
+   "nghi": 1.2,
+   "id": "c11"
+  },
+  {
+   "doan": "d3",
+   "loi": "rồi xuân về.",
+   "nghi": 0.7,
+   "id": "c12"
+  },
+  {
+   "doan": "d3",
+   "loi": "Núi vẫn ngồi đó.",
+   "nghi": 0.6,
+   "id": "c13"
+  },
+  {
+   "doan": "d4",
+   "loi": "Những ngày khó khăn…",
+   "nghi": 1.2,
+   "id": "c14"
+  },
+  {
+   "doan": "d4",
+   "loi": "là bão qua núi.",
+   "nghi": 0.7,
+   "id": "c15"
+  },
+  {
+   "doan": "d4",
+   "loi": "Những lo âu…",
+   "nghi": 1.2,
+   "id": "c16"
+  },
+  {
+   "doan": "d4",
+   "loi": "là mây trên đỉnh.",
+   "nghi": 0.7,
+   "id": "c17"
+  },
+  {
+   "doan": "d4",
+   "loi": "Chúng đều sẽ đi qua.",
+   "nghi": 0.7,
+   "id": "c18"
+  },
+  {
+   "doan": "d4",
+   "loi": "Còn bạn…",
+   "nghi": 1.2,
+   "id": "c19"
+  },
+  {
+   "doan": "d4",
+   "loi": "vẫn ở đây.",
+   "nghi": 0.6,
+   "id": "c20"
+  },
+  {
+   "doan": "d5",
+   "loi": "Hít vào…",
+   "nghi": 1.2,
+   "id": "c21"
+  },
+  {
+   "doan": "d5",
+   "loi": "tôi là núi.",
+   "nghi": 0.7,
+   "id": "c22"
+  },
+  {
+   "doan": "d5",
+   "loi": "Thở ra…",
+   "nghi": 1.2,
+   "id": "c23"
+  },
+  {
+   "doan": "d5",
+   "loi": "tôi vững vàng.",
+   "nghi": 0.6,
+   "id": "c24"
+  },
+  {
+   "doan": "d6",
+   "loi": "Mang dáng ngồi này…",
+   "nghi": 1.2,
+   "id": "c25"
+  },
+  {
+   "doan": "d6",
+   "loi": "vào ngày mới.",
+   "nghi": 0.6,
+   "id": "c26"
+  },
+  {
+   "doan": "d7",
+   "loi": "Vững như núi…",
+   "nghi": 1.2,
+   "id": "c27"
+  },
+  {
+   "doan": "d7",
+   "loi": "nhẹ như mây.",
+   "nghi": 0.6,
+   "id": "c28"
+  }
+ ],
+ "canh": [
+  {
+   "so": 1,
+   "doan": "d1",
+   "nang": 8,
+   "file": "src/c1.mp4",
+   "vao": 0.5,
+   "toc": 0.8,
+   "giua_x": 0.5,
+   "nguon": "https://www.pexels.com/video/majestic-snowy-mountain-at-sunrise-35656064/",
+   "tac_gia": "aperture",
+   "pexels_id": 35656064,
+   "goc": "1080x1920"
+  },
+  {
+   "so": 2,
+   "doan": "d2",
+   "nang": 8,
+   "file": "src/c2.mp4",
+   "vao": 0.5,
+   "toc": 0.8,
+   "giua_x": 0.5,
+   "nguon": "https://www.pexels.com/video/serene-mountain-lake-with-majestic-reflection-40874118/",
+   "tac_gia": "jedrzej-koralewski-14125120",
+   "pexels_id": 40874118,
+   "goc": "1080x1920"
+  },
+  {
+   "so": 3,
+   "doan": "d2",
+   "nang": 5,
+   "file": "src/c3.mp4",
+   "vao": 0.5,
+   "toc": 0.8,
+   "giua_x": 0.5,
+   "nguon": "https://www.pexels.com/video/breathtaking-aerial-view-of-snow-capped-mountains-34209566/",
+   "tac_gia": "kengiro-jhonatan-vargas-flores-1784023437",
+   "pexels_id": 34209566,
+   "goc": "2160x3840"
+  },
+  {
+   "so": 4,
+   "doan": "d3",
+   "nang": 8,
+   "file": "src/c4.mp4",
+   "vao": 0.5,
+   "toc": 0.8,
+   "giua_x": 0.5,
+   "nguon": "https://www.pexels.com/video/serene-sunset-over-forest-horizon-38723528/",
+   "tac_gia": "gowri-manoj-2063246685",
+   "pexels_id": 38723528,
+   "goc": "1080x1920"
+  },
+  {
+   "so": 5,
+   "doan": "d3",
+   "nang": 5,
+   "file": "src/c5.mp4",
+   "vao": 0.5,
+   "toc": 0.8,
+   "giua_x": 0.5,
+   "nguon": "https://www.pexels.com/video/snowy-mountain-peaks-shrouded-in-clouds-38377260/",
+   "tac_gia": "dilip-singh-rathore-2153364837",
+   "pexels_id": 38377260,
+   "goc": "1080x1920"
+  },
+  {
+   "so": 6,
+   "doan": "d3",
+   "nang": 8,
+   "file": "src/c6.mp4",
+   "vao": 0.5,
+   "toc": 0.8,
+   "giua_x": 0.5,
+   "nguon": "https://www.pexels.com/video/mystic-mountain-in-north-cascades-mist-28903727/",
+   "tac_gia": "alexmoliski",
+   "pexels_id": 28903727,
+   "goc": "2160x3840"
+  },
+  {
+   "so": 7,
+   "doan": "d4",
+   "nang": 8,
+   "file": "src/c7.mp4",
+   "vao": 0.5,
+   "toc": 0.8,
+   "giua_x": 0.5,
+   "nguon": "https://www.pexels.com/video/snowy-mountain-under-dramatic-cloudy-sky-41590583/",
+   "tac_gia": "nui-malama-169330637",
+   "pexels_id": 41590583,
+   "goc": "2160x3840"
+  },
+  {
+   "so": 8,
+   "doan": "d4",
+   "nang": 5,
+   "file": "src/c8.mp4",
+   "vao": 0.5,
+   "toc": 0.8,
+   "giua_x": 0.5,
+   "nguon": "https://www.pexels.com/video/breathtaking-mountain-landscape-with-rolling-clouds-30719906/",
+   "tac_gia": "virus-boss-2149643594",
+   "pexels_id": 30719906,
+   "goc": "1080x1920"
+  },
+  {
+   "so": 9,
+   "doan": "d4",
+   "nang": 8,
+   "file": "src/c9.mp4",
+   "vao": 0.5,
+   "toc": 0.8,
+   "giua_x": 0.5,
+   "nguon": "https://www.pexels.com/video/peaceful-lake-reflection-in-alpine-mountains-38162924/",
+   "tac_gia": "neha-u-2162251025",
+   "pexels_id": 38162924,
+   "goc": "2160x3840"
+  },
+  {
+   "so": 10,
+   "doan": "d5",
+   "nang": 8,
+   "file": "src/c10.mp4",
+   "vao": 0.5,
+   "toc": 0.8,
+   "giua_x": 0.5,
+   "nguon": "https://www.pexels.com/video/a-forest-covered-with-clouds-and-fog-26727948/",
+   "tac_gia": "ahmetmert",
+   "pexels_id": 26727948,
+   "goc": "1080x1920"
+  },
+  {
+   "so": 11,
+   "doan": "d5",
+   "nang": 5,
+   "file": "src/c11.mp4",
+   "vao": 0.5,
+   "toc": 0.8,
+   "giua_x": 0.5,
+   "nguon": "https://www.pexels.com/video/scenic-mountain-hike-in-albion-basin-utah-39352895/",
+   "tac_gia": "alexmoliski",
+   "pexels_id": 39352895,
+   "goc": "2160x3840"
+  },
+  {
+   "so": 12,
+   "doan": "d6",
+   "nang": 8,
+   "file": "src/c12.mp4",
+   "vao": 0.5,
+   "toc": 0.8,
+   "giua_x": 0.5,
+   "nguon": "https://www.pexels.com/video/clouds-over-mountains-10357188/",
+   "tac_gia": "vera-silkina-85579813",
+   "pexels_id": 10357188,
+   "goc": "2160x3840"
+  },
+  {
+   "so": 13,
+   "doan": "d7",
+   "nang": 5,
+   "file": "src/c13.mp4",
+   "vao": 0.5,
+   "toc": 0.8,
+   "giua_x": 0.5,
+   "nguon": "https://www.pexels.com/video/stunning-timelapse-of-cumulus-clouds-in-blue-sky-33703839/",
+   "tac_gia": "larkkid-dung-363901731",
+   "pexels_id": 33703839,
+   "goc": "2160x3838"
+  }
+ ],
+ "tieu_de": "Ngọn núi",
+ "nen_ep": true,
+ "hau_to": "",
+ "tan_so": {
+  "hz": 432,
+  "lufs": -31
+ }
+}

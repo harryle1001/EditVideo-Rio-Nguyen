@@ -1,0 +1,426 @@
+{
+ "ten": "la-thu-k15",
+ "ghi_chu": "Sửa file này rồi chạy: node dung.mjs (chỉ làm lại câu/cảnh thay đổi). --4k cho bản 4K, --cau c05 / --canh 7 để ép làm lại.",
+ "fps": 30,
+ "xfade": 0.6,
+ "dem_dau": 0.6,
+ "dem_cuoi": 1,
+ "giong": {
+  "may": "vieneu",
+  "vieneu_giong": "Thiện Minh",
+  "edge_giong": "vi-VN-NamMinhNeural",
+  "edge_rate": "-28%",
+  "edge_pitch": "-10Hz",
+  "cham": 0.95,
+  "ha_ban_cung": 0.5,
+  "vang": 0.14
+ },
+ "nhac": {
+  "file": "E:/ai-cache/nhac/pixabay-tan-so/392669_Peaceful_852_Hz.mp3",
+  "bat_dau": 10,
+  "lufs": -33,
+  "nguon": "Pixabay Music #392669 Peaceful 852 Hz"
+ },
+ "chuong": {
+  "file": "E:/ai-cache/nhac/pixabay-tan-so/604451_Meditation_Bowls_396_Hz_444_Hz.mp3",
+  "tu": 0.1,
+  "dai": 9,
+  "lufs": -26,
+  "tai_doan": [
+   "d1",
+   "d4",
+   "d7"
+  ],
+  "nguon": "Pixabay Music #604451 Meditation Bowls"
+ },
+ "mau": {
+  "bao_hoa": 1.05,
+  "tuong_phan": 1.03,
+  "tim_toi": 0,
+  "am_sang": 0.05
+ },
+ "phu_de": {
+  "font": "Be Vietnam Pro Medium",
+  "co": 84,
+  "tren_xuong": 0.618,
+  "mo": 340,
+  "vien": 2.2,
+  "bong": 2.4,
+  "vien_mau": "40",
+  "bong_mau": "30",
+  "mo_vien": 2
+ },
+ "doan": [
+  {
+   "id": "d1",
+   "t0": 0,
+   "t1": 8
+  },
+  {
+   "id": "d2",
+   "t0": 8,
+   "t1": 21
+  },
+  {
+   "id": "d3",
+   "t0": 21,
+   "t1": 42
+  },
+  {
+   "id": "d4",
+   "t0": 42,
+   "t1": 63
+  },
+  {
+   "id": "d5",
+   "t0": 63,
+   "t1": 76
+  },
+  {
+   "id": "d6",
+   "t0": 76,
+   "t1": 84
+  },
+  {
+   "id": "d7",
+   "t0": 84,
+   "t1": 89
+  }
+ ],
+ "cau": [
+  {
+   "doan": "d1",
+   "loi": "Có một phiên bản của bạn…",
+   "nghi": 1.2,
+   "id": "c01"
+  },
+  {
+   "doan": "d1",
+   "loi": "đang chờ ở phía trước.",
+   "nghi": 0.6,
+   "id": "c02"
+  },
+  {
+   "doan": "d2",
+   "loi": "Thở sâu.",
+   "nghi": 0.7,
+   "id": "c03"
+  },
+  {
+   "doan": "d2",
+   "loi": "Bước lên con đường mòn…",
+   "nghi": 1.2,
+   "id": "c04"
+  },
+  {
+   "doan": "d2",
+   "loi": "về phía mặt trời mọc.",
+   "nghi": 0.6,
+   "id": "c05"
+  },
+  {
+   "doan": "d3",
+   "loi": "Năm năm…",
+   "nghi": 1.2,
+   "id": "c06"
+  },
+  {
+   "doan": "d3",
+   "loi": "mười năm.",
+   "nghi": 0.7,
+   "id": "c07"
+  },
+  {
+   "doan": "d3",
+   "loi": "Ở cuối con đường…",
+   "nghi": 1.2,
+   "id": "c08"
+  },
+  {
+   "doan": "d3",
+   "loi": "có một ngôi nhà nhỏ.",
+   "nghi": 0.7,
+   "id": "c09"
+  },
+  {
+   "doan": "d3",
+   "loi": "Người mở cửa…",
+   "nghi": 1.2,
+   "id": "c10"
+  },
+  {
+   "doan": "d3",
+   "loi": "chính là bạn.",
+   "nghi": 0.7,
+   "id": "c11"
+  },
+  {
+   "doan": "d3",
+   "loi": "Bình thản hơn…",
+   "nghi": 1.2,
+   "id": "c12"
+  },
+  {
+   "doan": "d3",
+   "loi": "dịu dàng hơn.",
+   "nghi": 0.6,
+   "id": "c13"
+  },
+  {
+   "doan": "d4",
+   "loi": "Bạn ấy trao bạn…",
+   "nghi": 1.2,
+   "id": "c14"
+  },
+  {
+   "doan": "d4",
+   "loi": "một lá thư.",
+   "nghi": 0.7,
+   "id": "c15"
+  },
+  {
+   "doan": "d4",
+   "loi": "Mở ra…",
+   "nghi": 1.2,
+   "id": "c16"
+  },
+  {
+   "doan": "d4",
+   "loi": "đọc thật chậm.",
+   "nghi": 0.7,
+   "id": "c17"
+  },
+  {
+   "doan": "d4",
+   "loi": "Cứ tiếp tục.",
+   "nghi": 0.7,
+   "id": "c18"
+  },
+  {
+   "doan": "d4",
+   "loi": "Mọi thứ rồi sẽ ổn.",
+   "nghi": 0.6,
+   "id": "c19"
+  },
+  {
+   "doan": "d5",
+   "loi": "Gấp lá thư lại.",
+   "nghi": 0.7,
+   "id": "c20"
+  },
+  {
+   "doan": "d5",
+   "loi": "Đặt nó…",
+   "nghi": 1.2,
+   "id": "c21"
+  },
+  {
+   "doan": "d5",
+   "loi": "gần trái tim.",
+   "nghi": 0.6,
+   "id": "c22"
+  },
+  {
+   "doan": "d6",
+   "loi": "Mỗi bước nhỏ hôm nay…",
+   "nghi": 1.2,
+   "id": "c23"
+  },
+  {
+   "doan": "d6",
+   "loi": "đưa bạn đến ngôi nhà ấy.",
+   "nghi": 0.6,
+   "id": "c24"
+  },
+  {
+   "doan": "d7",
+   "loi": "Hẹn gặp lại…",
+   "nghi": 1.2,
+   "id": "c25"
+  },
+  {
+   "doan": "d7",
+   "loi": "chính mình.",
+   "nghi": 0.6,
+   "id": "c26"
+  }
+ ],
+ "canh": [
+  {
+   "so": 1,
+   "doan": "d1",
+   "nang": 8,
+   "file": "src/c1.mp4",
+   "vao": 0.5,
+   "toc": 0.8,
+   "giua_x": 0.5,
+   "nguon": "https://www.pexels.com/video/the-sun-shines-through-the-trees-in-this-photo-15461514/",
+   "tac_gia": "MatthiasGroeneveld",
+   "pexels_id": 15461514,
+   "goc": "1080x1920"
+  },
+  {
+   "so": 2,
+   "doan": "d2",
+   "nang": 8,
+   "file": "src/c2.mp4",
+   "vao": 0.5,
+   "toc": 0.8,
+   "giua_x": 0.5,
+   "nguon": "https://www.pexels.com/video/a-sunset-over-the-ocean-with-clouds-28079363/",
+   "tac_gia": "WanderlustImages",
+   "pexels_id": 28079363,
+   "goc": "2160x3840"
+  },
+  {
+   "so": 3,
+   "doan": "d2",
+   "nang": 5,
+   "file": "src/c3.mp4",
+   "vao": 0.5,
+   "toc": 0.8,
+   "giua_x": 0.5,
+   "nguon": "https://www.pexels.com/video/a-mountain-with-grass-and-rocks-on-it-27166897/",
+   "tac_gia": "petra-nesti-1766376",
+   "pexels_id": 27166897,
+   "goc": "1080x1920"
+  },
+  {
+   "so": 4,
+   "doan": "d3",
+   "nang": 8,
+   "file": "src/c4.mp4",
+   "vao": 0.5,
+   "toc": 0.8,
+   "giua_x": 0.5,
+   "nguon": "https://www.pexels.com/video/autumn-leaves-falling-against-blue-sky-34568922/",
+   "tac_gia": "poppy-gitsham-2150777280",
+   "pexels_id": 34568922,
+   "goc": "2160x3840"
+  },
+  {
+   "so": 5,
+   "doan": "d3",
+   "nang": 5,
+   "file": "src/c5.mp4",
+   "vao": 0.5,
+   "toc": 0.8,
+   "giua_x": 0.5,
+   "nguon": "https://www.pexels.com/video/breathtaking-mountain-valley-landscape-40204848/",
+   "tac_gia": "ahmetmert",
+   "pexels_id": 40204848,
+   "goc": "1080x1920"
+  },
+  {
+   "so": 6,
+   "doan": "d3",
+   "nang": 8,
+   "file": "src/c6.mp4",
+   "vao": 0.5,
+   "toc": 0.8,
+   "giua_x": 0.5,
+   "nguon": "https://www.pexels.com/video/springtime-blossoms-in-full-bloom-31773511/",
+   "tac_gia": "hajni-133428291",
+   "pexels_id": 31773511,
+   "goc": "1080x1920"
+  },
+  {
+   "so": 7,
+   "doan": "d4",
+   "nang": 8,
+   "file": "src/c7.mp4",
+   "vao": 0.5,
+   "toc": 0.8,
+   "giua_x": 0.5,
+   "nguon": "https://www.pexels.com/video/close-up-timelapse-of-blooming-white-flower-31145885/",
+   "tac_gia": "kelly",
+   "pexels_id": 31145885,
+   "goc": "3840x2160"
+  },
+  {
+   "so": 8,
+   "doan": "d4",
+   "nang": 5,
+   "file": "src/c8.mp4",
+   "vao": 0.5,
+   "toc": 0.8,
+   "giua_x": 0.5,
+   "nguon": "https://www.pexels.com/video/close-up-view-of-butterfly-on-a-plant-7204909/",
+   "tac_gia": "LinaKanaan",
+   "pexels_id": 7204909,
+   "goc": "1080x1920"
+  },
+  {
+   "so": 9,
+   "doan": "d4",
+   "nang": 8,
+   "file": "src/c9.mp4",
+   "vao": 0.5,
+   "toc": 0.8,
+   "giua_x": 0.5,
+   "nguon": "https://www.pexels.com/video/lush-green-rice-field-close-up-39917386/",
+   "tac_gia": "ian-panelo",
+   "pexels_id": 39917386,
+   "goc": "1080x1920"
+  },
+  {
+   "so": 10,
+   "doan": "d5",
+   "nang": 8,
+   "file": "src/c10.mp4",
+   "vao": 0.5,
+   "toc": 0.8,
+   "giua_x": 0.5,
+   "nguon": "https://www.pexels.com/video/sunrise-timelapse-17363614/",
+   "tac_gia": "jyoti-pur-1340574",
+   "pexels_id": 17363614,
+   "goc": "1080x1920"
+  },
+  {
+   "so": 11,
+   "doan": "d5",
+   "nang": 5,
+   "file": "src/c11.mp4",
+   "vao": 0.5,
+   "toc": 0.8,
+   "giua_x": 0.5,
+   "nguon": "https://www.pexels.com/video/peaceful-hilltop-scene-with-scenic-views-34723054/",
+   "tac_gia": "khanh-hoang-minh-2-77752098",
+   "pexels_id": 34723054,
+   "goc": "2160x3840"
+  },
+  {
+   "so": 12,
+   "doan": "d6",
+   "nang": 8,
+   "file": "src/c12.mp4",
+   "vao": 0.5,
+   "toc": 0.8,
+   "giua_x": 0.5,
+   "nguon": "https://www.pexels.com/video/serene-forest-path-during-overcast-day-35349719/",
+   "tac_gia": "siarhei-nester-318033361",
+   "pexels_id": 35349719,
+   "goc": "2160x3840"
+  },
+  {
+   "so": 13,
+   "doan": "d7",
+   "nang": 5,
+   "file": "src/c13.mp4",
+   "vao": 0.5,
+   "toc": 0.8,
+   "giua_x": 0.5,
+   "nguon": "https://www.pexels.com/video/scenic-aerial-view-of-scottsdale-sunrise-34982879/",
+   "tac_gia": "logan",
+   "pexels_id": 34982879,
+   "goc": "2160x3840"
+  }
+ ],
+ "tieu_de": "Lá thư tương lai",
+ "nen_ep": true,
+ "hau_to": "",
+ "tan_so": {
+  "hz": 852,
+  "lufs": -31
+ }
+}

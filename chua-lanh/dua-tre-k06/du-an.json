@@ -1,0 +1,414 @@
+{
+ "ten": "dua-tre-k06",
+ "ghi_chu": "Sửa file này rồi chạy: node dung.mjs (chỉ làm lại câu/cảnh thay đổi). --4k cho bản 4K, --cau c05 / --canh 7 để ép làm lại.",
+ "fps": 30,
+ "xfade": 0.6,
+ "dem_dau": 0.6,
+ "dem_cuoi": 1,
+ "giong": {
+  "may": "vieneu",
+  "vieneu_giong": "Thiện Minh",
+  "edge_giong": "vi-VN-NamMinhNeural",
+  "edge_rate": "-28%",
+  "edge_pitch": "-10Hz",
+  "cham": 0.95,
+  "ha_ban_cung": 0.5,
+  "vang": 0.14
+ },
+ "nhac": {
+  "file": "E:/ai-cache/nhac/pixabay-tan-so/463046_639_Hz_-_Earthiness.mp3",
+  "bat_dau": 10,
+  "lufs": -33,
+  "nguon": "Pixabay Music #463046 639 Hz - Earthiness"
+ },
+ "chuong": {
+  "file": "E:/ai-cache/nhac/pixabay-tan-so/604451_Meditation_Bowls_396_Hz_444_Hz.mp3",
+  "tu": 0.1,
+  "dai": 9,
+  "lufs": -26,
+  "tai_doan": [
+   "d1",
+   "d4",
+   "d7"
+  ],
+  "nguon": "Pixabay Music #604451 Meditation Bowls"
+ },
+ "mau": {
+  "bao_hoa": 1.05,
+  "tuong_phan": 1.03,
+  "tim_toi": 0,
+  "am_sang": 0.05
+ },
+ "phu_de": {
+  "font": "Be Vietnam Pro Medium",
+  "co": 84,
+  "tren_xuong": 0.618,
+  "mo": 340,
+  "vien": 2.2,
+  "bong": 2.4,
+  "vien_mau": "40",
+  "bong_mau": "30",
+  "mo_vien": 2
+ },
+ "doan": [
+  {
+   "id": "d1",
+   "t0": 0,
+   "t1": 8
+  },
+  {
+   "id": "d2",
+   "t0": 8,
+   "t1": 21
+  },
+  {
+   "id": "d3",
+   "t0": 21,
+   "t1": 42
+  },
+  {
+   "id": "d4",
+   "t0": 42,
+   "t1": 63
+  },
+  {
+   "id": "d5",
+   "t0": 63,
+   "t1": 76
+  },
+  {
+   "id": "d6",
+   "t0": 76,
+   "t1": 84
+  },
+  {
+   "id": "d7",
+   "t0": 84,
+   "t1": 89
+  }
+ ],
+ "cau": [
+  {
+   "doan": "d1",
+   "loi": "Có một đứa trẻ…",
+   "nghi": 1.2,
+   "id": "c01"
+  },
+  {
+   "doan": "d1",
+   "loi": "vẫn đang chờ bạn quay về.",
+   "nghi": 0.6,
+   "id": "c02"
+  },
+  {
+   "doan": "d2",
+   "loi": "Thở chậm.",
+   "nghi": 0.7,
+   "id": "c03"
+  },
+  {
+   "doan": "d2",
+   "loi": "Mùi cỏ…",
+   "nghi": 1.2,
+   "id": "c04"
+  },
+  {
+   "doan": "d2",
+   "loi": "tiếng ve…",
+   "nghi": 1.2,
+   "id": "c05"
+  },
+  {
+   "doan": "d2",
+   "loi": "nắng trên vai.",
+   "nghi": 0.6,
+   "id": "c06"
+  },
+  {
+   "doan": "d3",
+   "loi": "Ở cuối cánh đồng…",
+   "nghi": 1.2,
+   "id": "c07"
+  },
+  {
+   "doan": "d3",
+   "loi": "có một gốc cây lớn.",
+   "nghi": 0.7,
+   "id": "c08"
+  },
+  {
+   "doan": "d3",
+   "loi": "Dưới gốc cây…",
+   "nghi": 1.2,
+   "id": "c09"
+  },
+  {
+   "doan": "d3",
+   "loi": "là bạn của ngày bé.",
+   "nghi": 0.7,
+   "id": "c10"
+  },
+  {
+   "doan": "d3",
+   "loi": "Hãy ngồi xuống…",
+   "nghi": 1.2,
+   "id": "c11"
+  },
+  {
+   "doan": "d3",
+   "loi": "ngang tầm mắt em.",
+   "nghi": 0.6,
+   "id": "c12"
+  },
+  {
+   "doan": "d4",
+   "loi": "Nói với em…",
+   "nghi": 1.2,
+   "id": "c13"
+  },
+  {
+   "doan": "d4",
+   "loi": "điều em cần nghe nhất.",
+   "nghi": 0.7,
+   "id": "c14"
+  },
+  {
+   "doan": "d4",
+   "loi": "Em không có lỗi.",
+   "nghi": 0.7,
+   "id": "c15"
+  },
+  {
+   "doan": "d4",
+   "loi": "Em đủ đầy…",
+   "nghi": 1.2,
+   "id": "c16"
+  },
+  {
+   "doan": "d4",
+   "loi": "như em đang là.",
+   "nghi": 0.6,
+   "id": "c17"
+  },
+  {
+   "doan": "d5",
+   "loi": "Ôm em vào lòng.",
+   "nghi": 0.7,
+   "id": "c18"
+  },
+  {
+   "doan": "d5",
+   "loi": "Hơi ấm ấy…",
+   "nghi": 1.2,
+   "id": "c19"
+  },
+  {
+   "doan": "d5",
+   "loi": "lan khắp ngực.",
+   "nghi": 0.6,
+   "id": "c20"
+  },
+  {
+   "doan": "d6",
+   "loi": "Từ nay…",
+   "nghi": 1.2,
+   "id": "c21"
+  },
+  {
+   "doan": "d6",
+   "loi": "bạn sẽ chăm sóc em.",
+   "nghi": 0.6,
+   "id": "c22"
+  },
+  {
+   "doan": "d7",
+   "loi": "Nắm tay em…",
+   "nghi": 1.2,
+   "id": "c23"
+  },
+  {
+   "doan": "d7",
+   "loi": "cùng trở về.",
+   "nghi": 0.6,
+   "id": "c24"
+  }
+ ],
+ "canh": [
+  {
+   "so": 1,
+   "doan": "d1",
+   "nang": 8,
+   "file": "src/c1.mp4",
+   "vao": 0.5,
+   "toc": 0.8,
+   "giua_x": 0.5,
+   "nguon": "https://www.pexels.com/video/beautiful-close-up-of-daisies-in-a-field-32146679/",
+   "tac_gia": "ebahir",
+   "pexels_id": 32146679,
+   "goc": "2160x3840"
+  },
+  {
+   "so": 2,
+   "doan": "d2",
+   "nang": 8,
+   "file": "src/c2.mp4",
+   "vao": 0.5,
+   "toc": 0.8,
+   "giua_x": 0.5,
+   "nguon": "https://www.pexels.com/video/grass-in-meadow-and-green-tree-9965755/",
+   "tac_gia": "dan-voican-2624103",
+   "pexels_id": 9965755,
+   "goc": "2160x3840"
+  },
+  {
+   "so": 3,
+   "doan": "d2",
+   "nang": 5,
+   "file": "src/c3.mp4",
+   "vao": 0.5,
+   "toc": 0.8,
+   "giua_x": 0.5,
+   "nguon": "https://www.pexels.com/video/lone-tree-on-golden-field-under-clear-sky-38674429/",
+   "tac_gia": "alpere",
+   "pexels_id": 38674429,
+   "goc": "2160x3840"
+  },
+  {
+   "so": 4,
+   "doan": "d3",
+   "nang": 8,
+   "file": "src/c4.mp4",
+   "vao": 0.5,
+   "toc": 0.8,
+   "giua_x": 0.5,
+   "nguon": "https://www.pexels.com/video/a-view-of-trees-from-above-looking-up-27303168/",
+   "tac_gia": "RustemMuratov",
+   "pexels_id": 27303168,
+   "goc": "2160x3840"
+  },
+  {
+   "so": 5,
+   "doan": "d3",
+   "nang": 5,
+   "file": "src/c5.mp4",
+   "vao": 0.5,
+   "toc": 0.8,
+   "giua_x": 0.5,
+   "nguon": "https://www.pexels.com/video/vibrant-butterfly-on-yellow-flowers-in-summer-34809278/",
+   "tac_gia": "tuongchopper",
+   "pexels_id": 34809278,
+   "goc": "2160x3840"
+  },
+  {
+   "so": 6,
+   "doan": "d3",
+   "nang": 8,
+   "file": "src/c6.mp4",
+   "vao": 0.5,
+   "toc": 0.8,
+   "giua_x": 0.5,
+   "nguon": "https://www.pexels.com/video/close-up-of-daisies-in-a-summer-meadow-32623596/",
+   "tac_gia": "Damir",
+   "pexels_id": 32623596,
+   "goc": "1080x1920"
+  },
+  {
+   "so": 7,
+   "doan": "d4",
+   "nang": 8,
+   "file": "src/c7.mp4",
+   "vao": 0.5,
+   "toc": 0.8,
+   "giua_x": 0.5,
+   "nguon": "https://www.pexels.com/video/dandelion-seed-head-in-summer-breeze-36964457/",
+   "tac_gia": "canan-i-ldeniz-2158600658",
+   "pexels_id": 36964457,
+   "goc": "2160x3840"
+  },
+  {
+   "so": 8,
+   "doan": "d4",
+   "nang": 5,
+   "file": "src/c8.mp4",
+   "vao": 0.5,
+   "toc": 0.8,
+   "giua_x": 0.5,
+   "nguon": "https://www.pexels.com/video/vibrant-sunflower-field-under-clear-sky-36419827/",
+   "tac_gia": "sofia",
+   "pexels_id": 36419827,
+   "goc": "2160x3840"
+  },
+  {
+   "so": 9,
+   "doan": "d4",
+   "nang": 8,
+   "file": "src/c9.mp4",
+   "vao": 0.5,
+   "toc": 0.8,
+   "giua_x": 0.5,
+   "nguon": "https://www.pexels.com/video/golden-sunset-over-serene-wheat-field-33757852/",
+   "tac_gia": "RebornFilmes",
+   "pexels_id": 33757852,
+   "goc": "3840x2160"
+  },
+  {
+   "so": 10,
+   "doan": "d5",
+   "nang": 8,
+   "file": "src/c10.mp4",
+   "vao": 0.5,
+   "toc": 0.8,
+   "giua_x": 0.5,
+   "nguon": "https://www.pexels.com/video/breathtaking-pink-sunset-over-ocean-horizon-35434997/",
+   "tac_gia": "numangilgil",
+   "pexels_id": 35434997,
+   "goc": "1080x1920"
+  },
+  {
+   "so": 11,
+   "doan": "d5",
+   "nang": 5,
+   "file": "src/c11.mp4",
+   "vao": 0.5,
+   "toc": 0.8,
+   "giua_x": 0.5,
+   "nguon": "https://www.pexels.com/video/vibrant-purple-wildflowers-in-bloom-39964682/",
+   "tac_gia": "merve-taver-549197924",
+   "pexels_id": 39964682,
+   "goc": "1080x1920"
+  },
+  {
+   "so": 12,
+   "doan": "d6",
+   "nang": 8,
+   "file": "src/c12.mp4",
+   "vao": 0.5,
+   "toc": 0.8,
+   "giua_x": 0.5,
+   "nguon": "https://www.pexels.com/video/a-view-of-a-beautiful-rainbow-on-a-deserted-place-9136180/",
+   "tac_gia": "bayraktarserkan",
+   "pexels_id": 9136180,
+   "goc": "1080x1920"
+  },
+  {
+   "so": 13,
+   "doan": "d7",
+   "nang": 5,
+   "file": "src/c13.mp4",
+   "vao": 0.5,
+   "toc": 0.8,
+   "giua_x": 0.5,
+   "nguon": "https://www.pexels.com/video/golden-wheat-field-at-sunset-32494600/",
+   "tac_gia": "bahadirbuyukkilinc",
+   "pexels_id": 32494600,
+   "goc": "1080x1920"
+  }
+ ],
+ "tieu_de": "Đứa trẻ bên trong",
+ "nen_ep": true,
+ "hau_to": "",
+ "tan_so": {
+  "hz": 639,
+  "lufs": -31
+ }
+}
