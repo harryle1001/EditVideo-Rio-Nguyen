@@ -1,0 +1,481 @@
+{
+ "ten": "vu-tru-03",
+ "ghi_chu": "Sửa file này rồi chạy: node dung.mjs (chỉ làm lại câu/cảnh thay đổi). --4k cho bản 4K, --cau c05 / --canh 7 để ép làm lại.",
+ "fps": 30,
+ "xfade": 0.6,
+ "dem_dau": 0.6,
+ "dem_cuoi": 1,
+ "giong": {
+  "may": "vieneu",
+  "vieneu_giong": "Thiền Tâm Đức",
+  "edge_giong": "vi-VN-NamMinhNeural",
+  "edge_rate": "-28%",
+  "edge_pitch": "-10Hz",
+  "cham": 0.84,
+  "ha_ban_cung": 1.5,
+  "vang": 0.22
+ },
+ "nhac": {
+  "file": "E:/ai-cache/nhac/pixabay-tan-so/294576_Theta_Sleep_Meditation_-_Dreamy_Stars.mp3",
+  "bat_dau": 30,
+  "lufs": -33,
+  "nguon": "Pixabay Music #294576 Theta Sleep Meditation - Dreamy Stars"
+ },
+ "chuong": {
+  "file": "E:/ai-cache/nhac/pixabay-tan-so/604451_Meditation_Bowls_396_Hz_444_Hz.mp3",
+  "tu": 0.1,
+  "dai": 9,
+  "lufs": -26,
+  "tai_doan": [
+   "d1",
+   "d4",
+   "d7"
+  ],
+  "nguon": "Pixabay Music #604451 Meditation Bowls"
+ },
+ "mau": {
+  "bao_hoa": 0.92,
+  "tuong_phan": 1.03,
+  "tim_toi": 0.06,
+  "am_sang": 0.04
+ },
+ "phu_de": {
+  "font": "Be Vietnam Pro Light",
+  "co": 68,
+  "tren_xuong": 0.618,
+  "mo": 420
+ },
+ "doan": [
+  {
+   "id": "d1",
+   "t0": 0,
+   "t1": 8
+  },
+  {
+   "id": "d2",
+   "t0": 8,
+   "t1": 21
+  },
+  {
+   "id": "d3",
+   "t0": 21,
+   "t1": 42
+  },
+  {
+   "id": "d4",
+   "t0": 42,
+   "t1": 63
+  },
+  {
+   "id": "d5",
+   "t0": 63,
+   "t1": 76
+  },
+  {
+   "id": "d6",
+   "t0": 76,
+   "t1": 84
+  },
+  {
+   "id": "d7",
+   "t0": 84,
+   "t1": 89
+  }
+ ],
+ "cau": [
+  {
+   "id": "c01",
+   "doan": "d1",
+   "loi": "Mỗi nguyên tử trong cơ thể bạn…",
+   "nghi": 1.6
+  },
+  {
+   "id": "c02",
+   "doan": "d1",
+   "loi": "từng ở trong lòng một vì sao.",
+   "nghi": 0.8
+  },
+  {
+   "id": "c03",
+   "doan": "d2",
+   "loi": "Hãy nằm yên.",
+   "nghi": 1
+  },
+  {
+   "id": "c04",
+   "doan": "d2",
+   "loi": "Cảm nhận sức nặng cơ thể…",
+   "nghi": 1.6
+  },
+  {
+   "id": "c05",
+   "doan": "d2",
+   "loi": "trao trọn cho mặt đất.",
+   "nghi": 1
+  },
+  {
+   "id": "c06",
+   "doan": "d2",
+   "loi": "Đất đang giữ bạn.",
+   "nghi": 1
+  },
+  {
+   "id": "c07",
+   "doan": "d2",
+   "loi": "Bạn không cần giữ gì nữa cả.",
+   "nghi": 0.8
+  },
+  {
+   "id": "c08",
+   "doan": "d3",
+   "loi": "Giờ…",
+   "nghi": 1.6
+  },
+  {
+   "id": "c09",
+   "doan": "d3",
+   "loi": "hãy để ý thức bay lên.",
+   "nghi": 1
+  },
+  {
+   "id": "c10",
+   "doan": "d3",
+   "loi": "Qua mái nhà…",
+   "nghi": 1.6
+  },
+  {
+   "id": "c11",
+   "doan": "d3",
+   "loi": "qua những tầng mây.",
+   "nghi": 1
+  },
+  {
+   "id": "c12",
+   "doan": "d3",
+   "loi": "Trái Đất nhỏ dần dưới chân bạn.",
+   "nghi": 1
+  },
+  {
+   "id": "c13",
+   "doan": "d3",
+   "loi": "Xanh…",
+   "nghi": 1.6
+  },
+  {
+   "id": "c14",
+   "doan": "d3",
+   "loi": "lặng lẽ…",
+   "nghi": 1.6
+  },
+  {
+   "id": "c15",
+   "doan": "d3",
+   "loi": "và đẹp đến nao lòng.",
+   "nghi": 1
+  },
+  {
+   "id": "c16",
+   "doan": "d3",
+   "loi": "Bạn vẫn thở…",
+   "nghi": 1.6
+  },
+  {
+   "id": "c17",
+   "doan": "d3",
+   "loi": "chậm…",
+   "nghi": 1.6
+  },
+  {
+   "id": "c18",
+   "doan": "d3",
+   "loi": "và đều.",
+   "nghi": 0.8
+  },
+  {
+   "id": "c19",
+   "doan": "d4",
+   "loi": "Ở đây…",
+   "nghi": 1.6
+  },
+  {
+   "id": "c20",
+   "doan": "d4",
+   "loi": "không còn trên hay dưới.",
+   "nghi": 1
+  },
+  {
+   "id": "c21",
+   "doan": "d4",
+   "loi": "Không còn hôm qua…",
+   "nghi": 1.6
+  },
+  {
+   "id": "c22",
+   "doan": "d4",
+   "loi": "hay ngày mai.",
+   "nghi": 1
+  },
+  {
+   "id": "c23",
+   "doan": "d4",
+   "loi": "Chỉ có ánh sáng…",
+   "nghi": 1.6
+  },
+  {
+   "id": "c24",
+   "doan": "d4",
+   "loi": "và khoảng lặng giữa các vì sao.",
+   "nghi": 1
+  },
+  {
+   "id": "c25",
+   "doan": "d4",
+   "loi": "Hãy nghe…",
+   "nghi": 1.6
+  },
+  {
+   "id": "c26",
+   "doan": "d4",
+   "loi": "khoảng lặng ấy.",
+   "nghi": 1
+  },
+  {
+   "id": "c27",
+   "doan": "d4",
+   "loi": "Đó cũng là tiếng nói…",
+   "nghi": 1.6
+  },
+  {
+   "id": "c28",
+   "doan": "d4",
+   "loi": "bên trong bạn.",
+   "nghi": 0.8
+  },
+  {
+   "id": "c29",
+   "doan": "d5",
+   "loi": "Mọi thứ đều nối với nhau.",
+   "nghi": 1
+  },
+  {
+   "id": "c30",
+   "doan": "d5",
+   "loi": "Thuỷ triều nghe theo mặt trăng.",
+   "nghi": 1
+  },
+  {
+   "id": "c31",
+   "doan": "d5",
+   "loi": "Và trái tim bạn…",
+   "nghi": 1.6
+  },
+  {
+   "id": "c32",
+   "doan": "d5",
+   "loi": "nghe theo vũ trụ.",
+   "nghi": 0.8
+  },
+  {
+   "id": "c33",
+   "doan": "d6",
+   "loi": "Bạn chưa bao giờ cô đơn.",
+   "nghi": 1
+  },
+  {
+   "id": "c34",
+   "doan": "d6",
+   "loi": "Bạn là một phần của tất cả.",
+   "nghi": 0.8
+  },
+  {
+   "id": "c35",
+   "doan": "d7",
+   "loi": "Hãy trở về…",
+   "nghi": 1.6
+  },
+  {
+   "id": "c36",
+   "doan": "d7",
+   "loi": "mang theo ánh sao trong mình.",
+   "nghi": 0.8
+  }
+ ],
+ "canh": [
+  {
+   "so": 1,
+   "doan": "d1",
+   "nang": 8,
+   "file": "src/c1.mp4",
+   "vao": 0.5,
+   "toc": 0.8,
+   "giua_x": 0.5,
+   "nguon": "https://www.pexels.com/video/stellar-circles-timelapse-of-star-trails-in-the-ni-19929809/",
+   "tac_gia": "Tami",
+   "pexels_id": 19929809,
+   "goc": "3840x2160"
+  },
+  {
+   "so": 2,
+   "doan": "d2",
+   "nang": 8,
+   "file": "src/c2.mp4",
+   "vao": 0.5,
+   "toc": 0.8,
+   "giua_x": 0.5,
+   "nguon": "https://www.pexels.com/video/clouds-on-sky-12278635/",
+   "tac_gia": "Altaf",
+   "pexels_id": 12278635,
+   "goc": "1080x1920"
+  },
+  {
+   "so": 3,
+   "doan": "d2",
+   "nang": 5,
+   "file": "src/c3.mp4",
+   "vao": 0.5,
+   "toc": 0.8,
+   "giua_x": 0.5,
+   "nguon": "https://www.pexels.com/video/clouds-floating-above-a-volcano-4581198/",
+   "tac_gia": "ArtHouseStudio",
+   "pexels_id": 4581198,
+   "goc": "4096x2160"
+  },
+  {
+   "so": 4,
+   "doan": "d3",
+   "nang": 8,
+   "file": "src/c4.mp4",
+   "vao": 0.5,
+   "toc": 0.8,
+   "giua_x": 0.5,
+   "nguon": "https://www.pexels.com/video/clouds-over-forest-13933586/",
+   "tac_gia": "Max",
+   "pexels_id": 13933586,
+   "goc": "3840x2160"
+  },
+  {
+   "so": 5,
+   "doan": "d3",
+   "nang": 5,
+   "file": "src/c5.mp4",
+   "vao": 0.5,
+   "toc": 0.8,
+   "giua_x": 0.5,
+   "nguon": "https://www.pexels.com/video/white-clouds-in-the-sky-14032378/",
+   "tac_gia": "CoolPlaces4K ",
+   "pexels_id": 14032378,
+   "goc": "1080x1920"
+  },
+  {
+   "so": 6,
+   "doan": "d3",
+   "nang": 8,
+   "file": "src/c6.mp4",
+   "vao": 0.5,
+   "toc": 0.8,
+   "giua_x": 0.5,
+   "nguon": "https://www.pexels.com/video/aerial-footage-of-the-sunset-3736796/",
+   "tac_gia": "kelly",
+   "pexels_id": 3736796,
+   "goc": "3840x2160"
+  },
+  {
+   "so": 7,
+   "doan": "d4",
+   "nang": 8,
+   "file": "src/c7.mp4",
+   "vao": 0.5,
+   "toc": 0.8,
+   "giua_x": 0.5,
+   "nguon": "https://www.pexels.com/video/timelapse-of-the-starry-milky-way-seen-from-the-be-18358235/",
+   "tac_gia": "Luz",
+   "pexels_id": 18358235,
+   "goc": "3840x2160"
+  },
+  {
+   "so": 8,
+   "doan": "d4",
+   "nang": 5,
+   "file": "src/c8.mp4",
+   "vao": 0.5,
+   "toc": 0.8,
+   "giua_x": 0.5,
+   "nguon": "https://www.pexels.com/video/time-lapse-of-a-starry-sky-over-a-mountain-landsca-17670609/",
+   "tac_gia": "bylukemiller",
+   "pexels_id": 17670609,
+   "goc": "1080x1920"
+  },
+  {
+   "so": 9,
+   "doan": "d4",
+   "nang": 8,
+   "file": "src/c9.mp4",
+   "vao": 0.5,
+   "toc": 0.8,
+   "giua_x": 0.5,
+   "nguon": "https://www.pexels.com/video/a-time-lapse-video-of-milky-way-5170522/",
+   "tac_gia": "Dmitry",
+   "pexels_id": 5170522,
+   "goc": "3840x2160"
+  },
+  {
+   "so": 10,
+   "doan": "d5",
+   "nang": 8,
+   "file": "src/c10.mp4",
+   "vao": 0.5,
+   "toc": 0.8,
+   "giua_x": 0.5,
+   "nguon": "https://www.pexels.com/video/beautiful-full-moonrise-over-mountain-time-lapse-5527698/",
+   "tac_gia": "Dmitry",
+   "pexels_id": 5527698,
+   "goc": "3840x2160"
+  },
+  {
+   "so": 11,
+   "doan": "d5",
+   "nang": 5,
+   "file": "src/c11.mp4",
+   "vao": 0.5,
+   "toc": 0.8,
+   "giua_x": 0.5,
+   "nguon": "https://www.pexels.com/video/a-painting-of-a-blue-ocean-with-waves-20752412/",
+   "tac_gia": "Skylake",
+   "pexels_id": 20752412,
+   "goc": "2160x3840"
+  },
+  {
+   "so": 12,
+   "doan": "d6",
+   "nang": 8,
+   "file": "src/c12.mp4",
+   "vao": 0.5,
+   "toc": 0.8,
+   "giua_x": 0.5,
+   "nguon": "https://www.pexels.com/video/snow-capped-mountain-at-sunset-14977364/",
+   "tac_gia": "Anjan",
+   "pexels_id": 14977364,
+   "goc": "1080x1920"
+  },
+  {
+   "so": 13,
+   "doan": "d7",
+   "nang": 5,
+   "file": "src/c13.mp4",
+   "vao": 0.5,
+   "toc": 0.8,
+   "giua_x": 0.5,
+   "nguon": "https://www.pexels.com/video/clouds-on-sky-11325211/",
+   "tac_gia": "electrotrack",
+   "pexels_id": 11325211,
+   "goc": "1080x1920"
+  }
+ ],
+ "tieu_de": "Bạn là bụi sao",
+ "tan_so": {
+  "hz": 963,
+  "lufs": -31
+ },
+ "nen_ep": true,
+ "hau_to": "-tan-so"
+}

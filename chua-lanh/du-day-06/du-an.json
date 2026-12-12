@@ -1,0 +1,438 @@
+{
+ "ten": "du-day-06",
+ "ghi_chu": "Sửa file này rồi chạy: node dung.mjs (chỉ làm lại câu/cảnh thay đổi). --4k cho bản 4K, --cau c05 / --canh 7 để ép làm lại.",
+ "fps": 30,
+ "xfade": 0.6,
+ "dem_dau": 0.6,
+ "dem_cuoi": 1,
+ "giong": {
+  "may": "vieneu",
+  "vieneu_giong": "Thiện Minh",
+  "edge_giong": "vi-VN-NamMinhNeural",
+  "edge_rate": "-28%",
+  "edge_pitch": "-10Hz",
+  "cham": 0.95,
+  "ha_ban_cung": 0.5,
+  "vang": 0.14
+ },
+ "nhac": {
+  "file": "E:/ai-cache/nhac/pixabay-tan-so/477349_Sunset_Glow_(639_Hz_Meditation).mp3",
+  "bat_dau": 10,
+  "lufs": -33,
+  "nguon": "Pixabay Music #477349 Sunset Glow (639 Hz Meditation)"
+ },
+ "chuong": {
+  "file": "E:/ai-cache/nhac/pixabay-tan-so/604451_Meditation_Bowls_396_Hz_444_Hz.mp3",
+  "tu": 0.1,
+  "dai": 9,
+  "lufs": -26,
+  "tai_doan": [
+   "d1",
+   "d4",
+   "d7"
+  ],
+  "nguon": "Pixabay Music #604451 Meditation Bowls"
+ },
+ "mau": {
+  "bao_hoa": 1.05,
+  "tuong_phan": 1.03,
+  "tim_toi": 0,
+  "am_sang": 0.05
+ },
+ "phu_de": {
+  "font": "Be Vietnam Pro Medium",
+  "co": 84,
+  "tren_xuong": 0.618,
+  "mo": 340,
+  "vien": 2.2,
+  "bong": 2.4,
+  "vien_mau": "40",
+  "bong_mau": "30",
+  "mo_vien": 2
+ },
+ "doan": [
+  {
+   "id": "d1",
+   "t0": 0,
+   "t1": 8
+  },
+  {
+   "id": "d2",
+   "t0": 8,
+   "t1": 21
+  },
+  {
+   "id": "d3",
+   "t0": 21,
+   "t1": 42
+  },
+  {
+   "id": "d4",
+   "t0": 42,
+   "t1": 63
+  },
+  {
+   "id": "d5",
+   "t0": 63,
+   "t1": 76
+  },
+  {
+   "id": "d6",
+   "t0": 76,
+   "t1": 84
+  },
+  {
+   "id": "d7",
+   "t0": 84,
+   "t1": 89
+  }
+ ],
+ "cau": [
+  {
+   "doan": "d1",
+   "loi": "Tôi không thiếu gì cả.",
+   "nghi": 0.7,
+   "id": "c01"
+  },
+  {
+   "doan": "d1",
+   "loi": "Mọi thứ tôi cần…",
+   "nghi": 1.2,
+   "id": "c02"
+  },
+  {
+   "doan": "d1",
+   "loi": "đã ở trong tôi.",
+   "nghi": 0.6,
+   "id": "c03"
+  },
+  {
+   "doan": "d2",
+   "loi": "Tôi biết ơn những ngày mưa.",
+   "nghi": 0.7,
+   "id": "c04"
+  },
+  {
+   "doan": "d2",
+   "loi": "Vì nhờ mưa…",
+   "nghi": 1.2,
+   "id": "c05"
+  },
+  {
+   "doan": "d2",
+   "loi": "tôi biết quý ánh nắng.",
+   "nghi": 0.7,
+   "id": "c06"
+  },
+  {
+   "doan": "d2",
+   "loi": "Mọi điều đến với tôi…",
+   "nghi": 1.2,
+   "id": "c07"
+  },
+  {
+   "doan": "d2",
+   "loi": "đều mang theo một bài học.",
+   "nghi": 0.6,
+   "id": "c08"
+  },
+  {
+   "doan": "d3",
+   "loi": "Tôi đang lớn lên mỗi ngày.",
+   "nghi": 0.7,
+   "id": "c09"
+  },
+  {
+   "doan": "d3",
+   "loi": "Chậm thôi…",
+   "nghi": 1.2,
+   "id": "c10"
+  },
+  {
+   "doan": "d3",
+   "loi": "nhưng chắc chắn.",
+   "nghi": 0.7,
+   "id": "c11"
+  },
+  {
+   "doan": "d3",
+   "loi": "Như cây rừng…",
+   "nghi": 1.2,
+   "id": "c12"
+  },
+  {
+   "doan": "d3",
+   "loi": "không vội vàng…",
+   "nghi": 1.2,
+   "id": "c13"
+  },
+  {
+   "doan": "d3",
+   "loi": "mà vẫn chạm tới bầu trời.",
+   "nghi": 0.7,
+   "id": "c14"
+  },
+  {
+   "doan": "d3",
+   "loi": "Tôi tin vào nhịp sống của chính mình.",
+   "nghi": 0.6,
+   "id": "c15"
+  },
+  {
+   "doan": "d4",
+   "loi": "Tôi chấp nhận mọi phần của mình.",
+   "nghi": 0.7,
+   "id": "c16"
+  },
+  {
+   "doan": "d4",
+   "loi": "Cả những vết xước…",
+   "nghi": 1.2,
+   "id": "c17"
+  },
+  {
+   "doan": "d4",
+   "loi": "những lần vấp ngã.",
+   "nghi": 0.7,
+   "id": "c18"
+  },
+  {
+   "doan": "d4",
+   "loi": "Chúng làm tôi mạnh mẽ hơn.",
+   "nghi": 0.7,
+   "id": "c19"
+  },
+  {
+   "doan": "d4",
+   "loi": "Như hoa dại…",
+   "nghi": 1.2,
+   "id": "c20"
+  },
+  {
+   "doan": "d4",
+   "loi": "vẫn nở trên đá cứng.",
+   "nghi": 0.7,
+   "id": "c21"
+  },
+  {
+   "doan": "d4",
+   "loi": "Tôi tự hào về hành trình của tôi.",
+   "nghi": 0.6,
+   "id": "c22"
+  },
+  {
+   "doan": "d5",
+   "loi": "Lòng tôi rộng như biển.",
+   "nghi": 0.7,
+   "id": "c23"
+  },
+  {
+   "doan": "d5",
+   "loi": "Nhẹ như mây trời.",
+   "nghi": 0.6,
+   "id": "c24"
+  },
+  {
+   "doan": "d6",
+   "loi": "Tôi đủ đầy.",
+   "nghi": 0.7,
+   "id": "c25"
+  },
+  {
+   "doan": "d6",
+   "loi": "Tôi trọn vẹn.",
+   "nghi": 0.6,
+   "id": "c26"
+  },
+  {
+   "doan": "d7",
+   "loi": "Cảm ơn…",
+   "nghi": 1.2,
+   "id": "c27"
+  },
+  {
+   "doan": "d7",
+   "loi": "vì tôi là tôi.",
+   "nghi": 0.6,
+   "id": "c28"
+  }
+ ],
+ "canh": [
+  {
+   "so": 1,
+   "doan": "d1",
+   "nang": 8,
+   "file": "src/c1.mp4",
+   "vao": 0.5,
+   "toc": 0.8,
+   "giua_x": 0.5,
+   "nguon": "https://www.pexels.com/video/time-lapse-of-seedlings-8522207/",
+   "tac_gia": "david-roberts-940521",
+   "pexels_id": 8522207,
+   "goc": "3840x2160"
+  },
+  {
+   "so": 2,
+   "doan": "d2",
+   "nang": 8,
+   "file": "src/c2.mp4",
+   "vao": 0.5,
+   "toc": 0.8,
+   "giua_x": 0.5,
+   "nguon": "https://www.pexels.com/video/rainy-day-12322878/",
+   "tac_gia": "ankit-rainloure-1425442",
+   "pexels_id": 12322878,
+   "goc": "1080x1920"
+  },
+  {
+   "so": 3,
+   "doan": "d2",
+   "nang": 5,
+   "file": "src/c3.mp4",
+   "vao": 0.5,
+   "toc": 0.8,
+   "giua_x": 0.5,
+   "nguon": "https://www.pexels.com/video/beautiful-ocean-rainbow-captured-over-calm-sea-40300149/",
+   "tac_gia": "ian-gabaraev-2149212079",
+   "pexels_id": 40300149,
+   "goc": "2160x3840"
+  },
+  {
+   "so": 4,
+   "doan": "d3",
+   "nang": 8,
+   "file": "src/c4.mp4",
+   "vao": 0.5,
+   "toc": 0.8,
+   "giua_x": 0.5,
+   "nguon": "https://www.pexels.com/video/peaceful-forest-scene-with-new-growth-plant-38992605/",
+   "tac_gia": "sylmora1-2163279515",
+   "pexels_id": 38992605,
+   "goc": "2160x3840"
+  },
+  {
+   "so": 5,
+   "doan": "d3",
+   "nang": 5,
+   "file": "src/c5.mp4",
+   "vao": 0.5,
+   "toc": 0.8,
+   "giua_x": 0.5,
+   "nguon": "https://www.pexels.com/video/misty-forest-with-sunlight-filtering-through-trees-30762707/",
+   "tac_gia": "MatthiasGroeneveld",
+   "pexels_id": 30762707,
+   "goc": "1080x1920"
+  },
+  {
+   "so": 6,
+   "doan": "d3",
+   "nang": 8,
+   "file": "src/c6.mp4",
+   "vao": 0.5,
+   "toc": 0.8,
+   "giua_x": 0.5,
+   "nguon": "https://www.pexels.com/video/serene-forest-waterfall-cascading-down-rocks-39465609/",
+   "tac_gia": "anna-lupa-2161503734",
+   "pexels_id": 39465609,
+   "goc": "2160x3840"
+  },
+  {
+   "so": 7,
+   "doan": "d4",
+   "nang": 8,
+   "file": "src/c7.mp4",
+   "vao": 0.5,
+   "toc": 0.8,
+   "giua_x": 0.5,
+   "nguon": "https://www.pexels.com/video/tranquil-clear-water-over-river-stones-35150345/",
+   "tac_gia": "kate-r-754624990",
+   "pexels_id": 35150345,
+   "goc": "1080x1920"
+  },
+  {
+   "so": 8,
+   "doan": "d4",
+   "nang": 5,
+   "file": "src/c8.mp4",
+   "vao": 0.5,
+   "toc": 0.8,
+   "giua_x": 0.5,
+   "nguon": "https://www.pexels.com/video/serene-coastal-view-with-wildflowers-35124596/",
+   "tac_gia": "Robimsel",
+   "pexels_id": 35124596,
+   "goc": "1080x1920"
+  },
+  {
+   "so": 9,
+   "doan": "d4",
+   "nang": 8,
+   "file": "src/c9.mp4",
+   "vao": 0.5,
+   "toc": 0.8,
+   "giua_x": 0.5,
+   "nguon": "https://www.pexels.com/video/stunning-sunrise-over-serene-mountain-range-35571635/",
+   "tac_gia": "yogendras31",
+   "pexels_id": 35571635,
+   "goc": "2160x3840"
+  },
+  {
+   "so": 10,
+   "doan": "d5",
+   "nang": 8,
+   "file": "src/c10.mp4",
+   "vao": 0.5,
+   "toc": 0.8,
+   "giua_x": 0.5,
+   "nguon": "https://www.pexels.com/video/aerial-view-of-rocky-coastline-and-turquoise-water-38641231/",
+   "tac_gia": "mahmutyilmaz",
+   "pexels_id": 38641231,
+   "goc": "2160x3840"
+  },
+  {
+   "so": 11,
+   "doan": "d5",
+   "nang": 5,
+   "file": "src/c11.mp4",
+   "vao": 0.5,
+   "toc": 0.8,
+   "giua_x": 0.5,
+   "nguon": "https://www.pexels.com/video/clear-blue-sky-with-white-clouds-30098016/",
+   "tac_gia": "mohit-singh-58496065",
+   "pexels_id": 30098016,
+   "goc": "1080x1920"
+  },
+  {
+   "so": 12,
+   "doan": "d6",
+   "nang": 8,
+   "file": "src/c12.mp4",
+   "vao": 0.5,
+   "toc": 0.8,
+   "giua_x": 0.5,
+   "nguon": "https://www.pexels.com/video/stunning-sunset-over-tranquil-ocean-waves-28672942/",
+   "tac_gia": "rebaz-geo-1735378",
+   "pexels_id": 28672942,
+   "goc": "2160x3840"
+  },
+  {
+   "so": 13,
+   "doan": "d7",
+   "nang": 5,
+   "file": "src/c13.mp4",
+   "vao": 0.5,
+   "toc": 0.8,
+   "giua_x": 0.5,
+   "nguon": "https://www.pexels.com/video/dramatic-sunset-over-calm-ocean-waters-41289255/",
+   "tac_gia": "mrpixelwala",
+   "pexels_id": 41289255,
+   "goc": "2160x3840"
+  }
+ ],
+ "tieu_de": "Tôi đủ đầy",
+ "nen_ep": true,
+ "hau_to": "",
+ "tan_so": {
+  "hz": 639,
+  "lufs": -31
+ }
+}

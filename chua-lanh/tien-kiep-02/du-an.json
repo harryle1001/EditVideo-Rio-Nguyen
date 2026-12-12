@@ -1,0 +1,518 @@
+{
+ "ten": "tien-kiep-02",
+ "ghi_chu": "Sửa file này rồi chạy: node dung.mjs (chỉ làm lại câu/cảnh thay đổi). --4k cho bản 4K, --cau c05 / --canh 7 để ép làm lại.",
+ "fps": 30,
+ "xfade": 0.6,
+ "dem_dau": 0.6,
+ "dem_cuoi": 1,
+ "giong": {
+  "may": "vieneu",
+  "vieneu_giong": "Thiền Tâm Đức",
+  "edge_giong": "vi-VN-NamMinhNeural",
+  "edge_rate": "-28%",
+  "edge_pitch": "-10Hz",
+  "cham": 0.84,
+  "ha_ban_cung": 1.5,
+  "vang": 0.22
+ },
+ "nhac": {
+  "file": "E:/ai-cache/nhac/pixabay-tan-so/373820_Soft_Piano_Healing_Ambient_-_Reincarnati.mp3",
+  "bat_dau": 30,
+  "lufs": -33,
+  "nguon": "Pixabay Music #373820 Soft Piano Healing Ambient - Reincarnation"
+ },
+ "chuong": {
+  "file": "E:/ai-cache/nhac/pixabay-tan-so/604451_Meditation_Bowls_396_Hz_444_Hz.mp3",
+  "tu": 0.1,
+  "dai": 9,
+  "lufs": -26,
+  "tai_doan": [
+   "d1",
+   "d4",
+   "d7"
+  ],
+  "nguon": "Pixabay Music #604451 Meditation Bowls"
+ },
+ "mau": {
+  "bao_hoa": 0.92,
+  "tuong_phan": 1.03,
+  "tim_toi": 0.06,
+  "am_sang": 0.04
+ },
+ "phu_de": {
+  "font": "Be Vietnam Pro Light",
+  "co": 68,
+  "tren_xuong": 0.618,
+  "mo": 420
+ },
+ "doan": [
+  {
+   "id": "d1",
+   "t0": 0,
+   "t1": 8
+  },
+  {
+   "id": "d2",
+   "t0": 8,
+   "t1": 21
+  },
+  {
+   "id": "d3",
+   "t0": 21,
+   "t1": 42
+  },
+  {
+   "id": "d4",
+   "t0": 42,
+   "t1": 63
+  },
+  {
+   "id": "d5",
+   "t0": 63,
+   "t1": 76
+  },
+  {
+   "id": "d6",
+   "t0": 76,
+   "t1": 84
+  },
+  {
+   "id": "d7",
+   "t0": 84,
+   "t1": 89
+  }
+ ],
+ "cau": [
+  {
+   "id": "c01",
+   "doan": "d1",
+   "loi": "Có những ký ức…",
+   "nghi": 1.6
+  },
+  {
+   "id": "c02",
+   "doan": "d1",
+   "loi": "không thuộc về kiếp này.",
+   "nghi": 1
+  },
+  {
+   "id": "c03",
+   "doan": "d1",
+   "loi": "Đêm nay…",
+   "nghi": 1.6
+  },
+  {
+   "id": "c04",
+   "doan": "d1",
+   "loi": "ta sẽ mở cánh cửa ấy.",
+   "nghi": 0.8
+  },
+  {
+   "id": "c05",
+   "doan": "d2",
+   "loi": "Thở vào…",
+   "nghi": 1.6
+  },
+  {
+   "id": "c06",
+   "doan": "d2",
+   "loi": "như sóng dâng lên.",
+   "nghi": 1
+  },
+  {
+   "id": "c07",
+   "doan": "d2",
+   "loi": "Thở ra…",
+   "nghi": 1.6
+  },
+  {
+   "id": "c08",
+   "doan": "d2",
+   "loi": "như sóng rút về biển.",
+   "nghi": 1
+  },
+  {
+   "id": "c09",
+   "doan": "d2",
+   "loi": "Mỗi hơi thở…",
+   "nghi": 1.6
+  },
+  {
+   "id": "c10",
+   "doan": "d2",
+   "loi": "đưa bạn lùi xa hơn…",
+   "nghi": 1.6
+  },
+  {
+   "id": "c11",
+   "doan": "d2",
+   "loi": "về phía sau thời gian.",
+   "nghi": 0.8
+  },
+  {
+   "id": "c12",
+   "doan": "d3",
+   "loi": "Hãy hình dung một con đường mòn…",
+   "nghi": 1.6
+  },
+  {
+   "id": "c13",
+   "doan": "d3",
+   "loi": "dẫn vào màn sương.",
+   "nghi": 1
+  },
+  {
+   "id": "c14",
+   "doan": "d3",
+   "loi": "Bạn bước đi…",
+   "nghi": 1.6
+  },
+  {
+   "id": "c15",
+   "doan": "d3",
+   "loi": "chậm rãi.",
+   "nghi": 1
+  },
+  {
+   "id": "c16",
+   "doan": "d3",
+   "loi": "Mỗi bước…",
+   "nghi": 1.6
+  },
+  {
+   "id": "c17",
+   "doan": "d3",
+   "loi": "là một năm trôi ngược.",
+   "nghi": 1
+  },
+  {
+   "id": "c18",
+   "doan": "d3",
+   "loi": "Mười năm…",
+   "nghi": 1.6
+  },
+  {
+   "id": "c19",
+   "doan": "d3",
+   "loi": "một trăm năm…",
+   "nghi": 1.6
+  },
+  {
+   "id": "c20",
+   "doan": "d3",
+   "loi": "một nghìn năm.",
+   "nghi": 1
+  },
+  {
+   "id": "c21",
+   "doan": "d3",
+   "loi": "Đến cuối con đường…",
+   "nghi": 1.6
+  },
+  {
+   "id": "c22",
+   "doan": "d3",
+   "loi": "có một cánh cửa đang chờ bạn.",
+   "nghi": 0.8
+  },
+  {
+   "id": "c23",
+   "doan": "d4",
+   "loi": "Mở cửa ra.",
+   "nghi": 1
+  },
+  {
+   "id": "c24",
+   "doan": "d4",
+   "loi": "Nhìn xuống đôi chân bạn…",
+   "nghi": 1.6
+  },
+  {
+   "id": "c25",
+   "doan": "d4",
+   "loi": "bạn đang đứng ở đâu?",
+   "nghi": 1
+  },
+  {
+   "id": "c26",
+   "doan": "d4",
+   "loi": "Ánh sáng thế nào…",
+   "nghi": 1.6
+  },
+  {
+   "id": "c27",
+   "doan": "d4",
+   "loi": "không khí ra sao?",
+   "nghi": 1
+  },
+  {
+   "id": "c28",
+   "doan": "d4",
+   "loi": "Đừng cố nghĩ ra câu trả lời.",
+   "nghi": 1
+  },
+  {
+   "id": "c29",
+   "doan": "d4",
+   "loi": "Hãy để hình ảnh đầu tiên…",
+   "nghi": 1.6
+  },
+  {
+   "id": "c30",
+   "doan": "d4",
+   "loi": "tự đến với bạn.",
+   "nghi": 0.8
+  },
+  {
+   "id": "c31",
+   "doan": "d5",
+   "loi": "Người ấy…",
+   "nghi": 1.6
+  },
+  {
+   "id": "c32",
+   "doan": "d5",
+   "loi": "cũng là bạn.",
+   "nghi": 1
+  },
+  {
+   "id": "c33",
+   "doan": "d5",
+   "loi": "Họ đã yêu, đã mất, đã học.",
+   "nghi": 1
+  },
+  {
+   "id": "c34",
+   "doan": "d5",
+   "loi": "Hãy hỏi họ…",
+   "nghi": 1.6
+  },
+  {
+   "id": "c35",
+   "doan": "d5",
+   "loi": "điều bạn cần nhớ lại hôm nay.",
+   "nghi": 0.8
+  },
+  {
+   "id": "c36",
+   "doan": "d6",
+   "loi": "Cảm ơn họ.",
+   "nghi": 1
+  },
+  {
+   "id": "c37",
+   "doan": "d6",
+   "loi": "Mang theo bài học ấy…",
+   "nghi": 1.6
+  },
+  {
+   "id": "c38",
+   "doan": "d6",
+   "loi": "và để lại nỗi đau ở lại phía sau.",
+   "nghi": 0.8
+  },
+  {
+   "id": "c39",
+   "doan": "d7",
+   "loi": "Bước qua cửa…",
+   "nghi": 1.6
+  },
+  {
+   "id": "c40",
+   "doan": "d7",
+   "loi": "trở về đây.",
+   "nghi": 1
+  },
+  {
+   "id": "c41",
+   "doan": "d7",
+   "loi": "Nhẹ hơn…",
+   "nghi": 1.6
+  },
+  {
+   "id": "c42",
+   "doan": "d7",
+   "loi": "và trọn vẹn hơn.",
+   "nghi": 0.8
+  }
+ ],
+ "canh": [
+  {
+   "so": 1,
+   "doan": "d1",
+   "nang": 8,
+   "file": "src/c1.mp4",
+   "vao": 0.5,
+   "toc": 0.8,
+   "giua_x": 0.5,
+   "nguon": "https://www.pexels.com/video/rock-arch-on-sea-shore-11365282/",
+   "tac_gia": "Cristian",
+   "pexels_id": 11365282,
+   "goc": "1080x1920"
+  },
+  {
+   "so": 2,
+   "doan": "d2",
+   "nang": 8,
+   "file": "src/c2.mp4",
+   "vao": 0.5,
+   "toc": 0.8,
+   "giua_x": 0.5,
+   "nguon": "https://www.pexels.com/video/birds-eye-view-of-crashing-waves-on-the-rock-8438341/",
+   "tac_gia": "rdne",
+   "pexels_id": 8438341,
+   "goc": "1080x1920"
+  },
+  {
+   "so": 3,
+   "doan": "d2",
+   "nang": 5,
+   "file": "src/c3.mp4",
+   "vao": 0.5,
+   "toc": 0.8,
+   "giua_x": 0.5,
+   "nguon": "https://www.pexels.com/video/sand-ripples-in-the-desert-8865368/",
+   "tac_gia": "MART-PRODUCTION",
+   "pexels_id": 8865368,
+   "goc": "2160x4096"
+  },
+  {
+   "so": 4,
+   "doan": "d3",
+   "nang": 8,
+   "file": "src/c4.mp4",
+   "vao": 0.5,
+   "toc": 0.8,
+   "giua_x": 0.5,
+   "nguon": "https://www.pexels.com/video/beautiful-canyon-rock-formations-10411419/",
+   "tac_gia": "Alec ",
+   "pexels_id": 10411419,
+   "goc": "3840x2160"
+  },
+  {
+   "so": 5,
+   "doan": "d3",
+   "nang": 5,
+   "file": "src/c5.mp4",
+   "vao": 0.5,
+   "toc": 0.8,
+   "giua_x": 0.5,
+   "nguon": "https://www.pexels.com/video/a-drone-footage-of-a-snow-covered-mountain-4651614/",
+   "tac_gia": "roman-odintsov",
+   "pexels_id": 4651614,
+   "goc": "3840x2160",
+   "vien": 0.035
+  },
+  {
+   "so": 6,
+   "doan": "d3",
+   "nang": 8,
+   "file": "src/c6.mp4",
+   "vao": 0.5,
+   "toc": 0.8,
+   "giua_x": 0.5,
+   "nguon": "https://www.pexels.com/video/foggy-rocky-mountains-7593613/",
+   "tac_gia": "roman-odintsov",
+   "pexels_id": 7593613,
+   "goc": "2160x3744"
+  },
+  {
+   "so": 7,
+   "doan": "d4",
+   "nang": 8,
+   "file": "src/c7.mp4",
+   "vao": 0.5,
+   "toc": 0.8,
+   "giua_x": 0.5,
+   "nguon": "https://www.pexels.com/video/tiger-mountain-forest-20096861/",
+   "tac_gia": "Dean",
+   "pexels_id": 20096861,
+   "goc": "3840x2160"
+  },
+  {
+   "so": 8,
+   "doan": "d4",
+   "nang": 5,
+   "file": "src/c8.mp4",
+   "vao": 0.5,
+   "toc": 0.8,
+   "giua_x": 0.5,
+   "nguon": "https://www.pexels.com/video/aerial-shot-of-a-landscape-6943206/",
+   "tac_gia": "Mikhail-Nilov",
+   "pexels_id": 6943206,
+   "goc": "1920x1080"
+  },
+  {
+   "so": 9,
+   "doan": "d4",
+   "nang": 8,
+   "file": "src/c9.mp4",
+   "vao": 0.5,
+   "toc": 0.8,
+   "giua_x": 0.5,
+   "nguon": "https://www.pexels.com/video/drone-footage-of-a-misty-lake-8744958/",
+   "tac_gia": "roman-odintsov",
+   "pexels_id": 8744958,
+   "goc": "4096x2160"
+  },
+  {
+   "so": 10,
+   "doan": "d5",
+   "nang": 8,
+   "file": "src/c10.mp4",
+   "vao": 0.5,
+   "toc": 0.8,
+   "giua_x": 0.5,
+   "nguon": "https://www.pexels.com/video/martilar-19947355/",
+   "tac_gia": "zeynep",
+   "pexels_id": 19947355,
+   "goc": "1080x1920"
+  },
+  {
+   "so": 11,
+   "doan": "d5",
+   "nang": 5,
+   "file": "src/c11.mp4",
+   "vao": 0.5,
+   "toc": 0.8,
+   "giua_x": 0.5,
+   "nguon": "https://www.pexels.com/video/time-lapse-footage-of-a-sky-5019816/",
+   "tac_gia": "Tact-TM",
+   "pexels_id": 5019816,
+   "goc": "3840x2160"
+  },
+  {
+   "so": 12,
+   "doan": "d6",
+   "nang": 8,
+   "file": "src/c12.mp4",
+   "vao": 0.5,
+   "toc": 0.8,
+   "giua_x": 0.5,
+   "nguon": "https://www.pexels.com/video/kedarkantha-trek-19983427/",
+   "tac_gia": "Ex",
+   "pexels_id": 19983427,
+   "goc": "2160x3840"
+  },
+  {
+   "so": 13,
+   "doan": "d7",
+   "nang": 5,
+   "file": "src/c13.mp4",
+   "vao": 0.5,
+   "toc": 0.8,
+   "giua_x": 0.5,
+   "nguon": "https://www.pexels.com/video/white-clouds-over-sky-11984945/",
+   "tac_gia": "jmueller",
+   "pexels_id": 11984945,
+   "goc": "3840x2160"
+  }
+ ],
+ "tieu_de": "Cánh cửa tiền kiếp",
+ "tan_so": {
+  "hz": 417,
+  "lufs": -31
+ },
+ "nen_ep": true,
+ "hau_to": "-tan-so"
+}
