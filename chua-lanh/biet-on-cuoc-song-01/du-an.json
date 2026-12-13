@@ -1,0 +1,456 @@
+{
+ "ten": "biet-on-cuoc-song-01",
+ "ghi_chu": "Sửa file này rồi chạy: node dung.mjs (chỉ làm lại câu/cảnh thay đổi). --4k cho bản 4K, --cau c05 / --canh 7 để ép làm lại.",
+ "fps": 30,
+ "xfade": 0.6,
+ "dem_dau": 0.6,
+ "dem_cuoi": 1,
+ "giong": {
+  "may": "vieneu",
+  "vieneu_giong": "Thiện Minh",
+  "edge_giong": "vi-VN-NamMinhNeural",
+  "edge_rate": "-28%",
+  "edge_pitch": "-10Hz",
+  "cham": 0.95,
+  "ha_ban_cung": 0.5,
+  "vang": 0.14
+ },
+ "nhac": {
+  "file": "E:/ai-cache/nhac/pixabay-tan-so/314732_Relaxing_Piano_on_528_Hz.mp3",
+  "bat_dau": 10,
+  "lufs": -33,
+  "nguon": "Pixabay Music #314732 Relaxing Piano on 528 Hz"
+ },
+ "chuong": {
+  "file": "E:/ai-cache/nhac/pixabay-tan-so/604451_Meditation_Bowls_396_Hz_444_Hz.mp3",
+  "tu": 0.1,
+  "dai": 9,
+  "lufs": -26,
+  "tai_doan": [
+   "d1",
+   "d4",
+   "d7"
+  ],
+  "nguon": "Pixabay Music #604451 Meditation Bowls"
+ },
+ "mau": {
+  "bao_hoa": 1.05,
+  "tuong_phan": 1.03,
+  "tim_toi": 0,
+  "am_sang": 0.05
+ },
+ "phu_de": {
+  "font": "Be Vietnam Pro Medium",
+  "co": 84,
+  "tren_xuong": 0.618,
+  "mo": 340,
+  "vien": 2.2,
+  "bong": 2.4,
+  "vien_mau": "40",
+  "bong_mau": "30",
+  "mo_vien": 2
+ },
+ "doan": [
+  {
+   "id": "d1",
+   "t0": 0,
+   "t1": 8
+  },
+  {
+   "id": "d2",
+   "t0": 8,
+   "t1": 21
+  },
+  {
+   "id": "d3",
+   "t0": 21,
+   "t1": 42
+  },
+  {
+   "id": "d4",
+   "t0": 42,
+   "t1": 63
+  },
+  {
+   "id": "d5",
+   "t0": 63,
+   "t1": 76
+  },
+  {
+   "id": "d6",
+   "t0": 76,
+   "t1": 84
+  },
+  {
+   "id": "d7",
+   "t0": 84,
+   "t1": 89
+  }
+ ],
+ "cau": [
+  {
+   "doan": "d1",
+   "loi": "Cảm ơn cuộc sống…",
+   "nghi": 1.2,
+   "id": "c01"
+  },
+  {
+   "doan": "d1",
+   "loi": "vì tôi lại được thức dậy hôm nay.",
+   "nghi": 0.6,
+   "id": "c02"
+  },
+  {
+   "doan": "d2",
+   "loi": "Cảm ơn bầu trời…",
+   "nghi": 1.2,
+   "id": "c03"
+  },
+  {
+   "doan": "d2",
+   "loi": "đã cho tôi ánh sáng.",
+   "nghi": 0.7,
+   "id": "c04"
+  },
+  {
+   "doan": "d2",
+   "loi": "Cảm ơn làn gió…",
+   "nghi": 1.2,
+   "id": "c05"
+  },
+  {
+   "doan": "d2",
+   "loi": "đã mang hơi mát đến.",
+   "nghi": 0.7,
+   "id": "c06"
+  },
+  {
+   "doan": "d2",
+   "loi": "Cảm ơn giọt sương…",
+   "nghi": 1.2,
+   "id": "c07"
+  },
+  {
+   "doan": "d2",
+   "loi": "nhỏ bé mà trong lành.",
+   "nghi": 0.6,
+   "id": "c08"
+  },
+  {
+   "doan": "d3",
+   "loi": "Cảm ơn những cơn mưa…",
+   "nghi": 1.2,
+   "id": "c09"
+  },
+  {
+   "doan": "d3",
+   "loi": "đã tưới mát đất khô.",
+   "nghi": 0.7,
+   "id": "c10"
+  },
+  {
+   "doan": "d3",
+   "loi": "Cảm ơn dòng nước…",
+   "nghi": 1.2,
+   "id": "c11"
+  },
+  {
+   "doan": "d3",
+   "loi": "chảy mãi không ngừng.",
+   "nghi": 0.7,
+   "id": "c12"
+  },
+  {
+   "doan": "d3",
+   "loi": "Cảm ơn mặt đất…",
+   "nghi": 1.2,
+   "id": "c13"
+  },
+  {
+   "doan": "d3",
+   "loi": "đã nâng đỡ từng bước chân tôi.",
+   "nghi": 0.7,
+   "id": "c14"
+  },
+  {
+   "doan": "d3",
+   "loi": "Mỗi thứ quanh tôi…",
+   "nghi": 1.2,
+   "id": "c15"
+  },
+  {
+   "doan": "d3",
+   "loi": "đều là một món quà.",
+   "nghi": 0.6,
+   "id": "c16"
+  },
+  {
+   "doan": "d4",
+   "loi": "Cảm ơn những ngày vui…",
+   "nghi": 1.2,
+   "id": "c17"
+  },
+  {
+   "doan": "d4",
+   "loi": "cho tôi nụ cười.",
+   "nghi": 0.7,
+   "id": "c18"
+  },
+  {
+   "doan": "d4",
+   "loi": "Cảm ơn những ngày khó…",
+   "nghi": 1.2,
+   "id": "c19"
+  },
+  {
+   "doan": "d4",
+   "loi": "cho tôi sức mạnh.",
+   "nghi": 0.7,
+   "id": "c20"
+  },
+  {
+   "doan": "d4",
+   "loi": "Không có gì là vô ích.",
+   "nghi": 0.7,
+   "id": "c21"
+  },
+  {
+   "doan": "d4",
+   "loi": "Mọi điều đã qua…",
+   "nghi": 1.2,
+   "id": "c22"
+  },
+  {
+   "doan": "d4",
+   "loi": "đều dạy tôi lớn lên.",
+   "nghi": 0.6,
+   "id": "c23"
+  },
+  {
+   "doan": "d5",
+   "loi": "Tôi đang sống.",
+   "nghi": 0.7,
+   "id": "c24"
+  },
+  {
+   "doan": "d5",
+   "loi": "Tôi đang thở.",
+   "nghi": 0.7,
+   "id": "c25"
+  },
+  {
+   "doan": "d5",
+   "loi": "Chỉ vậy thôi…",
+   "nghi": 1.2,
+   "id": "c26"
+  },
+  {
+   "doan": "d5",
+   "loi": "đã là điều kỳ diệu.",
+   "nghi": 0.6,
+   "id": "c27"
+  },
+  {
+   "doan": "d6",
+   "loi": "Cảm ơn cuộc sống.",
+   "nghi": 0.7,
+   "id": "c28"
+  },
+  {
+   "doan": "d6",
+   "loi": "Cảm ơn tất cả.",
+   "nghi": 0.6,
+   "id": "c29"
+  },
+  {
+   "doan": "d7",
+   "loi": "Hôm nay…",
+   "nghi": 1.2,
+   "id": "c30"
+  },
+  {
+   "doan": "d7",
+   "loi": "tôi sống trọn với lòng biết ơn.",
+   "nghi": 0.6,
+   "id": "c31"
+  }
+ ],
+ "canh": [
+  {
+   "so": 1,
+   "doan": "d1",
+   "nang": 8,
+   "file": "src/c1.mp4",
+   "vao": 0.5,
+   "toc": 0.8,
+   "giua_x": 0.5,
+   "nguon": "https://www.pexels.com/video/sunset-27409573/",
+   "tac_gia": "neetish-choudhary-1597502330",
+   "pexels_id": 27409573,
+   "goc": "2160x3840"
+  },
+  {
+   "so": 2,
+   "doan": "d2",
+   "nang": 8,
+   "file": "src/c2.mp4",
+   "vao": 0.5,
+   "toc": 0.8,
+   "giua_x": 0.5,
+   "nguon": "https://www.pexels.com/video/close-up-video-of-flower-with-dewdrops-4725895/",
+   "tac_gia": "karola-g",
+   "pexels_id": 4725895,
+   "goc": "1080x1920"
+  },
+  {
+   "so": 3,
+   "doan": "d2",
+   "nang": 5,
+   "file": "src/c3.mp4",
+   "vao": 0.5,
+   "toc": 0.8,
+   "giua_x": 0.5,
+   "nguon": "https://www.pexels.com/video/serene-grass-field-swaying-in-summer-breeze-37990480/",
+   "tac_gia": "caffeine",
+   "pexels_id": 37990480,
+   "goc": "2160x3840"
+  },
+  {
+   "so": 4,
+   "doan": "d3",
+   "nang": 8,
+   "file": "src/c4.mp4",
+   "vao": 0.5,
+   "toc": 0.8,
+   "giua_x": 0.5,
+   "nguon": "https://www.pexels.com/video/raindrops-falling-into-puddle-9764649/",
+   "tac_gia": "Mutecevvil",
+   "pexels_id": 9764649,
+   "goc": "1080x1920"
+  },
+  {
+   "so": 5,
+   "doan": "d3",
+   "nang": 5,
+   "file": "src/c5.mp4",
+   "vao": 0.5,
+   "toc": 0.8,
+   "giua_x": 0.5,
+   "nguon": "https://www.pexels.com/video/vibrant-green-leaves-with-dew-in-forest-39761893/",
+   "tac_gia": "atai-anarbek-2160540497",
+   "pexels_id": 39761893,
+   "goc": "2160x3840"
+  },
+  {
+   "so": 6,
+   "doan": "d3",
+   "nang": 8,
+   "file": "src/c6.mp4",
+   "vao": 0.5,
+   "toc": 0.8,
+   "giua_x": 0.5,
+   "nguon": "https://www.pexels.com/video/a-stream-in-the-woods-with-moss-and-rocks-27913064/",
+   "tac_gia": "andreea-1628203608",
+   "pexels_id": 27913064,
+   "goc": "2160x3840"
+  },
+  {
+   "so": 7,
+   "doan": "d4",
+   "nang": 8,
+   "file": "src/c7.mp4",
+   "vao": 0.5,
+   "toc": 0.8,
+   "giua_x": 0.5,
+   "nguon": "https://www.pexels.com/video/flowers-on-meadow-13828790/",
+   "tac_gia": "nikhilproductions",
+   "pexels_id": 13828790,
+   "goc": "1080x1920"
+  },
+  {
+   "so": 8,
+   "doan": "d4",
+   "nang": 5,
+   "file": "src/c8.mp4",
+   "vao": 0.5,
+   "toc": 0.8,
+   "giua_x": 0.5,
+   "nguon": "https://www.pexels.com/video/beautiful-butterfly-on-vibrant-yellow-flower-34616980/",
+   "tac_gia": "tuongchopper",
+   "pexels_id": 34616980,
+   "goc": "3840x2160"
+  },
+  {
+   "so": 9,
+   "doan": "d4",
+   "nang": 8,
+   "file": "src/c9.mp4",
+   "vao": 0.5,
+   "toc": 0.8,
+   "giua_x": 0.5,
+   "nguon": "https://www.pexels.com/video/vibrant-green-rice-fields-under-cloudy-sky-35995567/",
+   "tac_gia": "h-u-th-nh-79-516407425",
+   "pexels_id": 35995567,
+   "goc": "2160x3840"
+  },
+  {
+   "so": 10,
+   "doan": "d5",
+   "nang": 8,
+   "file": "src/c10.mp4",
+   "vao": 0.5,
+   "toc": 0.8,
+   "giua_x": 0.5,
+   "nguon": "https://www.pexels.com/video/vertical-shot-of-birds-flying-11342916/",
+   "tac_gia": "vasilis-karkalas-155349971",
+   "pexels_id": 11342916,
+   "goc": "1080x1920"
+  },
+  {
+   "so": 11,
+   "doan": "d5",
+   "nang": 5,
+   "file": "src/c11.mp4",
+   "vao": 0.5,
+   "toc": 0.8,
+   "giua_x": 0.5,
+   "nguon": "https://www.pexels.com/video/serene-sparkling-ocean-under-clear-sky-29464702/",
+   "tac_gia": "birgariphotographer-644769744",
+   "pexels_id": 29464702,
+   "goc": "1080x1920"
+  },
+  {
+   "so": 12,
+   "doan": "d6",
+   "nang": 8,
+   "file": "src/c12.mp4",
+   "vao": 0.5,
+   "toc": 0.8,
+   "giua_x": 0.5,
+   "nguon": "https://www.pexels.com/video/stunning-sunset-over-mountain-landscape-40482352/",
+   "tac_gia": "RaghuRanavaya",
+   "pexels_id": 40482352,
+   "goc": "2160x3840"
+  },
+  {
+   "so": 13,
+   "doan": "d7",
+   "nang": 5,
+   "file": "src/c13.mp4",
+   "vao": 0.5,
+   "toc": 0.8,
+   "giua_x": 0.5,
+   "nguon": "https://www.pexels.com/video/stunning-winter-twilight-over-frozen-lake-36236782/",
+   "tac_gia": "efrem-efre-2786187",
+   "pexels_id": 36236782,
+   "goc": "2160x3840"
+  }
+ ],
+ "tieu_de": "Biết ơn cuộc sống 01",
+ "nen_ep": true,
+ "hau_to": "",
+ "tan_so": {
+  "hz": 528,
+  "lufs": -31
+ }
+}
