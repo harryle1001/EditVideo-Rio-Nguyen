@@ -166,6 +166,12 @@ def soi(T,ra,moi=3):
     for i,n in enumerate([fs[k:k+24] for k in range(0,len(fs),24)]+[bia]): # bìa khác cỡ nên để bảng riêng
         o=f'{ra}/bang-{i+1}.jpg';L=ra+'/soi/_l.txt';open(L,'w').write(''.join(f"file '{f}'\nduration 1\n" for f in n));chay('ffmpeg','-v','error','-y','-f','concat','-i',L,'-vf',f'scale=560:-1,tile=4x{math.ceil(len(n)/4)}:padding=4','-frames:v','1','-q:v','3',o);B.append(o)
     return B
+def trung(T,ra):
+    """dựng bản 2 hình/giây rồi chạy kiem-trung-khung.py (luật mọi khung hình khác nhau) trước khi xuất 4K"""
+    n=int(T['end']*2);F=[k*30 for k in range(n)];d=ra+'/trung';shutil.rmtree(d,ignore_errors=True);os.makedirs(d);P=[sp.Popen(['node','anh.js',str(CONG),d,','.join(map(str,F[k::TIENTRINH]))]) for k in range(TIENTRINH)]
+    if any(p.wait() for p in P): sys.exit('LỖI: vẽ khung hỏng')
+    for i,f in enumerate(sorted(os.listdir(d))): os.rename(f'{d}/{f}',f'{d}/{i:04}.jpg')
+    o=f"{ra}/Tim_{T['ten']}_nhe.mp4";chay('ffmpeg','-v','error','-y','-framerate','2','-i',d+'/%04d.jpg','-c:v','libx264','-crf','16','-pix_fmt','yuv420p',o);return sp.run([sys.executable,CH.get('kiemTrung','kiem-trung-khung.py'),o,'--nguong','9'],capture_output=True,text=True).stdout
 def srt(T,f):
     h=lambda t:f'{int(t//3600):02}:{int(t//60)%60:02}:{int(t)%60:02},{int(t*1000)%1000:03}';o='';i=0
     for l in T['tl']:
@@ -185,6 +191,7 @@ def main():
         import am;g='goi/'+J['ten'];os.makedirs(g,exist_ok=True);am.tron(T,ra+'/g',ra+'/am.wav');chay('ffmpeg','-v','error','-y','-i',ra+'/am.wav',g+'/am.flac');T['so']=J['so'];json.dump(T,open(g+'/tl.json','w',encoding='utf8'),ensure_ascii=False);return print('Gói:',g)
     w=web()
     try:
+        if '--trung' in sys.argv: return print(trung(T,ra))
         if '--soi' in sys.argv: return print('Bảng ảnh:',soi(T,ra),f'{time.time()-B0:.0f}s')
         if not tg: import am;am.tron(T,ra+'/g',ra+'/am.wav')
         n=round(T['end']*60);k=TIENTRINH*2;P=[(round(n*i/k),round(n*(i+1)/k),f'{ra}/d{i}.mp4') for i in range(k)]

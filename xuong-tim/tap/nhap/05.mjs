@@ -5,7 +5,7 @@ export default {tag:'#mautom',nhac:{giong:3,nhip:112,kieu:0},canh:[
  ['giot',1390,600,1.2,{mau:'#ff3d5e',luc:'#máu',vao:'tren',het:'#không có',tieng:'boing'}],
  ['giot',1390,620,1.2,{mau:'#9fdcff',luc:'#không có',tieng:'tada',mat:'vui'}],
  ['chu_to',1440,190,1,{chu:'KHÔNG ĐỎ!',co:120,mau:V,vien:H,luc:'#không có',r:.04}],['dau',330,300,1,{chu:'?!',co:190,luc:'@2'}]]},
-{nen:'luoi',nenO:{a:'#ffb45c',b:'#b8325a'},noi:'s',may:[[0,960,540,1],['cuoi',960,540,1.05]],vat:[
+{nen:'luoi',nenO:{a:'#ffb45c',b:'#b8325a'},noi:'s',may:[[0,960,540,1],['@2',960,540,1.02],['@2+1',1000,660,1.55],['cuoi',860,560,1.1]],vat:[
  ['chu',430,640,1.05,{mat:'vui'}],['xu',760,330,.95,{chu:'Fe',mau:'#e0405a',luc:'#sắt',mat:'vui',tieng:'ding'}],['nhan',430,860,1,{chu:'máu người: có sắt',co:50,luc:'#sắt'}],
  ['tom',1440,640,1.05,{mat:'tinh',tay:'chong',luc:'#máu tôm',vao:'phai'}],['xu',1120,330,.95,{chu:'Cu',mau:'#e88a3a',luc:'#đồng',mat:'cuoi',tieng:'ding',xoay:0}],['nhan',1440,860,1,{chu:'máu tôm: có đồng',co:50,luc:'#đồng'}],
  ['chu_to',940,620,1,{chu:'VS',co:170,mau:V,vien:H,luc:'#còn máu',het:'@2'}],['khien',940,690,.72,{luc:'@2',mat:'gian',tieng:'thum'}]]},
@@ -40,7 +40,7 @@ export default {tag:'#mautom',nhac:{giong:3,nhip:112,kieu:0},canh:[
  ['vikhuan',1420,400,1.1,{di:[[0,2100,330],['#chống',1430,400],['#chống+0.5',1900,250],['#chống+1.4',2600,60]],lech:1}],['vikhuan',1500,700,1.3,{di:[[0,2200,760],['#vi khuẩn',1440,700],['#vi khuẩn+0.5',1900,800],['#vi khuẩn+1.4',2700,1000]],lech:3}],
  ['khien',830,540,1.35,{luc:'#hay hơn',tieng:'thum',mat:'gian',het:'#vừa chở',cat:0}],['no',1250,520,.6,{mau:V,dam:.7,tat:3,luc:'#chống'}],
  ['xe',560,600,1.2,{khach:2,chay:10,luc:'#vừa chở',vao:'trai',tieng:'gio'}],['khien',1350,520,1.1,{mat:'vui',luc:'#bảo vệ',tieng:'ding'}],['chu_to',960,200,1,{chu:'1 CÔNG, 2 VIỆC',co:120,mau:V,vien:H,luc:'#bảo vệ+0.2'}]],tieng:[['#chống','thum'],['#vi khuẩn','thum']]},
-{nen:'ao',nenO:{buoi:1,y:360,bot:14,tx:640,ty:150,sd:7},noi:'s',nhac:'cu',may:[[0,960,560,1.1],['@2',1000,560,1.2]],vat:[
+{nen:'ao',nenO:{buoi:1,y:360,bot:14,tx:640,ty:150,sd:7},noi:'s',nhac:'cu',may:[[0,960,560,1.1],['@2',1000,540,1.0],['cuoi',960,460,1.42]],vat:[
  ['xu',420,560,.75,{chu:'Cu',mau:X,mat:'vui',luc:'#đồng'}],['nhan',420,740,1,{chu:'có đồng: xanh',co:48,luc:'#đồng+0.1'}],['quat',1500,350,.7,{nhanh:8,luc:'#đủ',tieng:'quat'}],
  ['xe',1530,720,.8,{khach:2,chay:10,mat:'cuoi',luc:'#có khách',vao:'phai'}],['tom',960,680,1.2,{mat:'vui',tay:'gio',non:1,het:'@2',cat:1}],['tom',960,680,1.2,{mat:'cuoi',tay:'chong',non:0,luc:'@2',cat:1}],['ngoc',960,362,1.1,{luc:'@2',vao:'tren',tieng:'tada'}],['giay',960,540,1,{luc:'@2',vao:'mo'}]]}
 ],ket:{mau:['#2f8dff','#4a3cf0','#2a1493'],vat:[['tom',1290,600,1.05,{mat:'cuoi',tay:'chao',non:0,luc:.4,vao:'duoi'}],['ngoc',1290,322,.95,{luc:.9,vao:'tren'}],['giot',1700,770,.6,{mau:'#6fc4ff',luc:.8}]]},

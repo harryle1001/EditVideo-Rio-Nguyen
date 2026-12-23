@@ -21,7 +21,7 @@ export default {tag:'#thoitietnuoitom',nhac:{giong:-1,nhip:104,kieu:1},canh:[
 {nen:'nuoc',nenO:{a:'#8a5a9a',b:'#2a1040',d1:'#5a3048',d2:'#2a1020',bot:2,sd:9},noi:'o',nhac:'bi',may:[[0,960,600,1.15],['#mất tiền',960,540,1]],vat:[
  ['thucan',640,420,1,{n:30,w:900,h:800}],['bun',640,850,1.1,{w:1100,mat:'gian'}],['khi',640,740,1,{n:12,r:760,huong:'vao',toc:.5,luc:'#hút',vao:'mo',tieng:'hut'}],['tom',1500,660,1.0,{mat:'hot',tay:'omdau',benh:.5}],
  ['tien',1000,420,1,{n:9,w:1300,h:700,luc:'#mất tiền',vao:'mo'}],['chu_to',960,180,1,{chu:'MỒI DƯ = NỢ',co:140,mau:V,vien:'#c0103c',luc:'#rước',tieng:'thum'}]],tieng:[['#thúi','rac']]},
-{nen:'tia',nenO:{a:'#5ab4ff',b:'#1c2a8e',n:16},noi:'s',nhac:'cu',nghi:.4,may:[[0,960,540,1],['cuoi',960,540,1.03]],vat:[
+{nen:'tia',nenO:{a:'#5ab4ff',b:'#1c2a8e',n:16},noi:'s',nhac:'cu',nghi:.4,may:[[0,960,540,1.02],['@4',960,540,.98],['@4+1',1380,540,1.32],['#ấm hơn',1300,540,1.2],['cuoi',800,540,1.06]],vat:[
  ['chu',960,560,1.0,{mat:'vui',het:'@2-0.1'}],['the',360,520,1,{so:1,chu:'ĐO NƯỚC',mau:'#ff7a5a',luc:'@2-0.1',trong:[['cot',-100,50,.62,{tu:32,den:25,max:40,dv:'°C',chay:1.6}],['mulen',130,120,.8,{mau:'#8f6bff'}],['tich',130,250,.8,{sai:1}]]}],
  ['the',960,520,1,{so:2,chu:'COI NHÁ',mau:'#2ec487',luc:'@3-0.1',trong:[['nhaan',0,170,.85,{con:7}]]}],
  ['the',1560,520,1,{so:3,chu:'CHỜ NẮNG',mau:'#ff9f1c',luc:'@4-0.1',trong:[['mattroi',0,-60,1,{r:80,mat:'vui'}],['dongho',0,190,.72,{tu:6,den:9,chay:1.8}]]}],
