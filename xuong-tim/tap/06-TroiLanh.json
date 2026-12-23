@@ -1,0 +1,1173 @@
+{
+ "so": 6,
+ "ten": "TroiLanh",
+ "tieuDe": "Trời lạnh, tôm bỏ ăn",
+ "hashtag": [
+  "#thuysantim",
+  "#nuoitom",
+  "#tomthe",
+  "#kienthucnuoitom",
+  "#thoitietnuoitom"
+ ],
+ "nguon": [
+  "https://www.globalseafood.org/advocate/rainy-season-effects-on-shrimp-grow-out-ponds/",
+  "https://thefishsite.com/articles/temperature-effects-feeding-behaviour-of-pacific-white-shrimp"
+ ],
+ "nhac": {
+  "giong": -1,
+  "nhip": 104,
+  "kieu": 1
+ },
+ "canh": [
+  {
+   "nen": "ao",
+   "nenO": {
+    "buoi": 0.95,
+    "am": 0.8,
+    "y": 470,
+    "bot": 0,
+    "sd": 5
+   },
+   "nhac": "dau",
+   "may": [
+    [
+     0,
+     620,
+     600,
+     1.35
+    ],
+    [
+     "#còn con tôm",
+     1240,
+     620,
+     1.3
+    ],
+    [
+     "@2",
+     1240,
+     600,
+     1.42
+    ]
+   ],
+   "vat": [
+    {
+     "v": "chu",
+     "x": 560,
+     "y": 560,
+     "s": 0.95,
+     "mat": "lo",
+     "non": 0
+    },
+    {
+     "v": "mulen",
+     "x": 556,
+     "y": 330,
+     "s": 0.72,
+     "mau": "#ff9f1c"
+    },
+    {
+     "v": "tom",
+     "x": 1260,
+     "y": 700,
+     "s": 1,
+     "mat": "buc",
+     "tay": "om",
+     "rung": 5
+    },
+    {
+     "v": "gio",
+     "x": 960,
+     "y": 520,
+     "s": 1,
+     "n": 10
+    },
+    {
+     "v": "chu_to",
+     "x": 1260,
+     "y": 370,
+     "s": 1,
+     "chu": "LẠNH!",
+     "co": 120,
+     "mau": "#bfefff",
+     "luc": "#còn con",
+     "het": "@2",
+     "rung": 3
+    },
+    {
+     "v": "dau",
+     "x": 1560,
+     "y": 470,
+     "s": 1,
+     "chu": "Brrr",
+     "co": 90,
+     "mau": "#bfefff",
+     "luc": "@2"
+    }
+   ],
+   "tieng": [
+    [
+     0.05,
+     "gio"
+    ],
+    [
+     "#còn con",
+     "gio"
+    ]
+   ],
+   "loi": [
+    [
+     "N",
+     "Gió bấc về. Bà con mặc áo ấm. Còn con tôm, nó mặc cái gì?"
+    ],
+    [
+     "T",
+     "Có cái khăn rằn thôi hà. Lạnh teo râu!"
+    ]
+   ]
+  },
+  {
+   "nen": "luoi",
+   "nenO": {
+    "a": "#6fc8ff",
+    "b": "#20308e"
+   },
+   "noi": "d",
+   "may": [
+    [
+     0,
+     960,
+     540,
+     1.04
+    ],
+    [
+     "cuoi",
+     960,
+     540,
+     1
+    ]
+   ],
+   "vat": [
+    {
+     "v": "cot",
+     "x": 560,
+     "y": 510,
+     "s": 1,
+     "tu": 32,
+     "den": 24,
+     "max": 40,
+     "dv": "°C",
+     "nhan": "nước ao",
+     "chay": 2.4,
+     "cho": "#nước",
+     "mau": "#4ac8ff"
+    },
+    {
+     "v": "cot",
+     "x": 1400,
+     "y": 510,
+     "s": 1,
+     "tu": 32,
+     "den": 24,
+     "max": 40,
+     "dv": "°C",
+     "nhan": "mình tôm",
+     "chay": 2.4,
+     "cho": "#nước",
+     "mau": "#ff9a5a"
+    },
+    {
+     "v": "tom",
+     "x": 980,
+     "y": 640,
+     "s": 0.95,
+     "mat": "tinh",
+     "tay": "vay",
+     "het": "@2",
+     "cat": 1
+    },
+    {
+     "v": "chu_to",
+     "x": 980,
+     "y": 220,
+     "s": 1,
+     "chu": "=",
+     "co": 260,
+     "mau": "#ffe45c",
+     "luc": "#mình nó"
+    },
+    {
+     "v": "tom",
+     "x": 980,
+     "y": 640,
+     "s": 0.95,
+     "mat": "hot",
+     "tay": "gio",
+     "luc": "@2",
+     "cat": 1
+    },
+    {
+     "v": "tien",
+     "x": 980,
+     "y": 420,
+     "s": 1,
+     "n": 5,
+     "w": 500,
+     "h": 500,
+     "luc": "#mất tiền",
+     "vao": "mo",
+     "tieng": "rac"
+    }
+   ],
+   "loi": [
+    [
+     "N",
+     "Tôm là loài máu lạnh. Nước bao nhiêu độ, mình nó bấy nhiêu độ."
+    ],
+    [
+     "N",
+     "Coi hết đi, tui chỉ cách khỏi mất tiền mồi."
+    ]
+   ]
+  },
+  {
+   "nen": "tia",
+   "nenO": {
+    "a": "#ffcf7a",
+    "b": "#d8486a",
+    "n": 16
+   },
+   "noi": "s",
+   "may": [
+    [
+     0,
+     960,
+     400,
+     1.08
+    ],
+    [
+     "#hai mươi bốn",
+     960,
+     620,
+     1.08
+    ],
+    [
+     "cuoi",
+     960,
+     540,
+     1
+    ]
+   ],
+   "vat": [
+    {
+     "v": "tom",
+     "x": 960,
+     "y": 620,
+     "s": 1.1,
+     "mat": "vui",
+     "tay": "om",
+     "het": "#ba mươi"
+    },
+    {
+     "v": "nhan",
+     "x": 330,
+     "y": 300,
+     "s": 1,
+     "chu": "34°C",
+     "co": 90,
+     "mau": "#e0304a",
+     "luc": "#ba mươi"
+    },
+    {
+     "v": "ruot",
+     "x": 1060,
+     "y": 300,
+     "s": 1,
+     "w": 1000,
+     "chay": 1.5,
+     "luc": "#ba mươi",
+     "tieng": "khong"
+    },
+    {
+     "v": "so",
+     "x": 1060,
+     "y": 440,
+     "s": 1,
+     "tu": 0,
+     "den": 20,
+     "dv": " phút",
+     "co": 100,
+     "luc": "#hai mươi phút"
+    },
+    {
+     "v": "nhan",
+     "x": 330,
+     "y": 700,
+     "s": 1,
+     "chu": "24°C",
+     "co": 90,
+     "mau": "#2468d8",
+     "luc": "#hai mươi bốn"
+    },
+    {
+     "v": "ruot",
+     "x": 1060,
+     "y": 700,
+     "s": 1,
+     "w": 1000,
+     "chay": 4.4,
+     "den": 1,
+     "luc": "#hai mươi bốn",
+     "tieng": "khong"
+    },
+    {
+     "v": "so",
+     "x": 1060,
+     "y": 850,
+     "s": 1,
+     "tu": 0,
+     "den": 55,
+     "dv": " phút",
+     "co": 100,
+     "mau": "#bfefff",
+     "luc": "#gần một tiếng"
+    }
+   ],
+   "tieng": [
+    [
+     "#ba mươi",
+     "len"
+    ],
+    [
+     "#hai mươi bốn",
+     "xuong"
+    ]
+   ],
+   "loi": [
+    [
+     "N",
+     "Nước ấm, bụng nó làm việc lẹ. Ba mươi bốn độ, hai mươi phút là đầy ruột. Hai mươi bốn độ, phải gần một tiếng."
+    ]
+   ]
+  },
+  {
+   "nen": "nuoc",
+   "nenO": {
+    "a": "#c89aff",
+    "b": "#3a1a9a",
+    "bot": 4
+   },
+   "noi": "o",
+   "may": [
+    [
+     0,
+     960,
+     520,
+     1.12
+    ],
+    [
+     "@2",
+     960,
+     540,
+     1
+    ]
+   ],
+   "vat": [
+    {
+     "v": "nhamay",
+     "x": 960,
+     "y": 480,
+     "s": 1.05,
+     "toc": 1.6,
+     "mat": "vui",
+     "het": "#chạy chậm",
+     "cat": 1
+    },
+    {
+     "v": "nhamay",
+     "x": 960,
+     "y": 480,
+     "s": 1.05,
+     "toc": 0.22,
+     "mat": "buon",
+     "luc": "#chạy chậm",
+     "cat": 1,
+     "het": "@2"
+    },
+    {
+     "v": "chu_to",
+     "x": 960,
+     "y": 150,
+     "s": 1,
+     "chu": "LÀM BIẾNG?",
+     "co": 120,
+     "luc": "#làm biếng",
+     "het": "#chạy chậm"
+    },
+    {
+     "v": "tich",
+     "x": 1420,
+     "y": 150,
+     "s": 1.1,
+     "sai": 1,
+     "luc": "#làm biếng+0.4",
+     "het": "#chạy chậm",
+     "tieng": "rac"
+    },
+    {
+     "v": "chu_to",
+     "x": 960,
+     "y": 150,
+     "s": 1,
+     "chu": "CHẠY CHẬM",
+     "co": 120,
+     "mau": "#bfefff",
+     "luc": "#chạy chậm",
+     "het": "@2",
+     "tieng": "xuong"
+    },
+    {
+     "v": "tom",
+     "x": 960,
+     "y": 620,
+     "s": 1.3,
+     "mat": "buc",
+     "tay": "om",
+     "luc": "@2",
+     "cat": 1
+    },
+    {
+     "v": "loa",
+     "x": 1420,
+     "y": 260,
+     "s": 1,
+     "chu": "No quá trời!",
+     "co": 64,
+     "luc": "@2+0.2"
+    },
+    {
+     "v": "zzz",
+     "x": 420,
+     "y": 480,
+     "s": 1,
+     "luc": "#chạy chậm+0.3",
+     "het": "@2"
+    }
+   ],
+   "loi": [
+    [
+     "N",
+     "Bởi vậy trời lạnh, nó không có làm biếng. Cái bụng nó chạy chậm lại."
+    ],
+    [
+     "T",
+     "Tui no hồi sáng tới giờ chưa tiêu!"
+    ]
+   ]
+  },
+  {
+   "nen": "luoi",
+   "nenO": {
+    "a": "#3fd6c8",
+    "b": "#1a4a9a"
+   },
+   "noi": "s",
+   "may": [
+    [
+     0,
+     960,
+     540,
+     1
+    ]
+   ],
+   "vat": [
+    {
+     "v": "nhan",
+     "x": 480,
+     "y": 210,
+     "s": 1,
+     "chu": "lạnh thêm 1 độ",
+     "co": 62,
+     "luc": "#lạnh đi"
+    },
+    {
+     "v": "dia",
+     "x": 480,
+     "y": 560,
+     "s": 1.5,
+     "tu": 1,
+     "den": 0.9,
+     "chay": 1,
+     "luc": "#lạnh đi",
+     "cho": "#tôm ăn bớt"
+    },
+    {
+     "v": "chu_to",
+     "x": 480,
+     "y": 800,
+     "s": 1,
+     "chu": "BỚT 1/10",
+     "co": 110,
+     "mau": "#ffe45c",
+     "vien": "#b01e6a",
+     "luc": "#một phần mười"
+    },
+    {
+     "v": "nhan",
+     "x": 1440,
+     "y": 210,
+     "s": 1,
+     "chu": "lạnh thêm 3 độ",
+     "co": 62,
+     "luc": "#lạnh ba"
+    },
+    {
+     "v": "dia",
+     "x": 1440,
+     "y": 560,
+     "s": 1.5,
+     "tu": 1,
+     "den": 0.68,
+     "chay": 1.2,
+     "luc": "#lạnh ba",
+     "cho": "#bớt gần"
+    },
+    {
+     "v": "chu_to",
+     "x": 1440,
+     "y": 800,
+     "s": 1,
+     "chu": "BỚT GẦN 1/3",
+     "co": 110,
+     "mau": "#ff9fb4",
+     "vien": "#b01e6a",
+     "luc": "#một phần ba"
+    },
+    {
+     "v": "tom",
+     "x": 960,
+     "y": 820,
+     "s": 0.55,
+     "mat": "tinh",
+     "tay": "chong"
+    }
+   ],
+   "loi": [
+    [
+     "N",
+     "Người ta tính, nước lạnh đi một độ, tôm ăn bớt chừng một phần mười. Lạnh ba độ, là bớt gần một phần ba."
+    ]
+   ]
+  },
+  {
+   "nen": "ao",
+   "nenO": {
+    "buoi": 0.8,
+    "am": 0.5,
+    "y": 330,
+    "bot": 3,
+    "sd": 8,
+    "nuoc": "#5ab8d8"
+   },
+   "noi": "d",
+   "nhac": "bi",
+   "may": [
+    [
+     0,
+     960,
+     430,
+     1.12
+    ],
+    [
+     "@2",
+     960,
+     700,
+     1.25
+    ]
+   ],
+   "vat": [
+    {
+     "v": "chu",
+     "x": 960,
+     "y": 250,
+     "s": 0.72,
+     "mat": "vui",
+     "chan": 0
+    },
+    {
+     "v": "thucan",
+     "x": 960,
+     "y": 640,
+     "s": 1,
+     "n": 34,
+     "w": 900,
+     "h": 620,
+     "luc": 0.5,
+     "vao": "mo"
+    },
+    {
+     "v": "tom",
+     "x": 330,
+     "y": 640,
+     "s": 0.72,
+     "mat": "buc",
+     "tay": "xuoi"
+    },
+    {
+     "v": "tom",
+     "x": 1590,
+     "y": 660,
+     "s": 0.72,
+     "mat": "tinh",
+     "tay": "chong",
+     "lech": 2
+    },
+    {
+     "v": "dau",
+     "x": 1590,
+     "y": 420,
+     "s": 1,
+     "chu": "Thôi!",
+     "co": 80,
+     "luc": "#ai ăn",
+     "het": "@2"
+    },
+    {
+     "v": "bun",
+     "x": 960,
+     "y": 900,
+     "s": 1.15,
+     "w": 1100,
+     "mat": "vui",
+     "luc": "@2-0.1",
+     "vao": "duoi",
+     "tieng": "boing"
+    }
+   ],
+   "tieng": [
+    [
+     "@2",
+     "boing"
+    ]
+   ],
+   "loi": [
+    [
+     "N",
+     "Mà mình vẫn rải y như cũ, thì ai ăn?"
+    ],
+    [
+     "B",
+     "Để đó cho tụi tao, dưới đáy nè!"
+    ]
+   ]
+  },
+  {
+   "nen": "nuoc",
+   "nenO": {
+    "a": "#8a5a9a",
+    "b": "#2a1040",
+    "d1": "#5a3048",
+    "d2": "#2a1020",
+    "bot": 2,
+    "sd": 9
+   },
+   "noi": "o",
+   "nhac": "bi",
+   "may": [
+    [
+     0,
+     960,
+     600,
+     1.15
+    ],
+    [
+     "#mất tiền",
+     960,
+     540,
+     1
+    ]
+   ],
+   "vat": [
+    {
+     "v": "thucan",
+     "x": 640,
+     "y": 420,
+     "s": 1,
+     "n": 30,
+     "w": 900,
+     "h": 800
+    },
+    {
+     "v": "bun",
+     "x": 640,
+     "y": 850,
+     "s": 1.1,
+     "w": 1100,
+     "mat": "gian"
+    },
+    {
+     "v": "khi",
+     "x": 640,
+     "y": 740,
+     "s": 1,
+     "n": 12,
+     "r": 760,
+     "huong": "vao",
+     "toc": 0.5,
+     "luc": "#hút",
+     "vao": "mo",
+     "tieng": "hut"
+    },
+    {
+     "v": "tom",
+     "x": 1500,
+     "y": 660,
+     "s": 1,
+     "mat": "hot",
+     "tay": "omdau",
+     "benh": 0.5
+    },
+    {
+     "v": "tien",
+     "x": 1000,
+     "y": 420,
+     "s": 1,
+     "n": 9,
+     "w": 1300,
+     "h": 700,
+     "luc": "#mất tiền",
+     "vao": "mo"
+    },
+    {
+     "v": "chu_to",
+     "x": 960,
+     "y": 180,
+     "s": 1,
+     "chu": "MỒI DƯ = NỢ",
+     "co": 140,
+     "mau": "#ffe45c",
+     "vien": "#c0103c",
+     "luc": "#rước",
+     "tieng": "thum"
+    }
+   ],
+   "tieng": [
+    [
+     "#thúi",
+     "rac"
+    ]
+   ],
+   "loi": [
+    [
+     "N",
+     "Đồ ăn dư chìm xuống, thúi đáy, hút luôn oxy. Mất tiền mồi, còn rước thêm nợ."
+    ]
+   ]
+  },
+  {
+   "nen": "tia",
+   "nenO": {
+    "a": "#5ab4ff",
+    "b": "#1c2a8e",
+    "n": 16
+   },
+   "noi": "s",
+   "nhac": "cu",
+   "nghi": 0.4,
+   "may": [
+    [
+     0,
+     960,
+     540,
+     1.02
+    ],
+    [
+     "@4",
+     960,
+     540,
+     0.98
+    ],
+    [
+     "@4+1",
+     1380,
+     540,
+     1.32
+    ],
+    [
+     "#ấm hơn",
+     1300,
+     540,
+     1.2
+    ],
+    [
+     "cuoi",
+     800,
+     540,
+     1.06
+    ]
+   ],
+   "vat": [
+    {
+     "v": "chu",
+     "x": 960,
+     "y": 560,
+     "s": 1,
+     "mat": "vui",
+     "het": "@2-0.1"
+    },
+    {
+     "v": "the",
+     "x": 360,
+     "y": 520,
+     "s": 1,
+     "so": 1,
+     "chu": "ĐO NƯỚC",
+     "mau": "#ff7a5a",
+     "luc": "@2-0.1",
+     "trong": [
+      {
+       "v": "cot",
+       "x": -100,
+       "y": 50,
+       "s": 0.62,
+       "tu": 32,
+       "den": 25,
+       "max": 40,
+       "dv": "°C",
+       "chay": 1.6
+      },
+      {
+       "v": "mulen",
+       "x": 130,
+       "y": 120,
+       "s": 0.8,
+       "mau": "#8f6bff"
+      },
+      {
+       "v": "tich",
+       "x": 130,
+       "y": 250,
+       "s": 0.8,
+       "sai": 1
+      }
+     ]
+    },
+    {
+     "v": "the",
+     "x": 960,
+     "y": 520,
+     "s": 1,
+     "so": 2,
+     "chu": "COI NHÁ",
+     "mau": "#2ec487",
+     "luc": "@3-0.1",
+     "trong": [
+      {
+       "v": "nhaan",
+       "x": 0,
+       "y": 170,
+       "s": 0.85,
+       "con": 7
+      }
+     ]
+    },
+    {
+     "v": "the",
+     "x": 1560,
+     "y": 520,
+     "s": 1,
+     "so": 3,
+     "chu": "CHỜ NẮNG",
+     "mau": "#ff9f1c",
+     "luc": "@4-0.1",
+     "trong": [
+      {
+       "v": "mattroi",
+       "x": 0,
+       "y": -60,
+       "s": 1,
+       "r": 80,
+       "mat": "vui"
+      },
+      {
+       "v": "dongho",
+       "x": 0,
+       "y": 190,
+       "s": 0.72,
+       "tu": 6,
+       "den": 9,
+       "chay": 1.8
+      }
+     ]
+    },
+    {
+     "v": "tom",
+     "x": 1270,
+     "y": 580,
+     "s": 1,
+     "mat": "vui",
+     "tay": "trai",
+     "luc": "@2",
+     "het": "@3-0.1",
+     "tieng": "khong"
+    },
+    {
+     "v": "tom",
+     "x": 1590,
+     "y": 620,
+     "s": 0.9,
+     "mat": "tinh",
+     "tay": "trai",
+     "luc": "@3",
+     "het": "@4-0.1",
+     "tieng": "khong"
+    },
+    {
+     "v": "tich",
+     "x": 560,
+     "y": 820,
+     "s": 1,
+     "luc": "@3-0.4"
+    },
+    {
+     "v": "tich",
+     "x": 1160,
+     "y": 820,
+     "s": 1,
+     "luc": "@4-0.4"
+    },
+    {
+     "v": "tich",
+     "x": 1760,
+     "y": 820,
+     "s": 1,
+     "luc": "#ấm hơn"
+    }
+   ],
+   "loi": [
+    [
+     "N",
+     "Vậy bữa nào lạnh, bà con làm ba chuyện."
+    ],
+    [
+     "N",
+     "Một, đo nhiệt độ nước, đừng đoán theo cái áo ấm."
+    ],
+    [
+     "N",
+     "Hai, coi nhá trước rồi mới rải."
+    ],
+    [
+     "N",
+     "Ba, dời cữ ăn qua lúc nắng lên, nước ấm hơn."
+    ]
+   ]
+  },
+  {
+   "nen": "ao",
+   "nenO": {
+    "y": 340,
+    "bot": 12,
+    "tx": 1500,
+    "ty": 150,
+    "sd": 3
+   },
+   "buoi": [
+    [
+     0,
+     0.55
+    ],
+    [
+     "cuoi",
+     1
+    ]
+   ],
+   "noi": "d",
+   "nhac": "cu",
+   "may": [
+    [
+     0,
+     960,
+     560,
+     1.1
+    ],
+    [
+     "@2",
+     960,
+     590,
+     1.24
+    ]
+   ],
+   "vat": [
+    {
+     "v": "tom",
+     "x": 960,
+     "y": 660,
+     "s": 1.15,
+     "mat": "vui",
+     "tay": "gio",
+     "het": "@2",
+     "cat": 1,
+     "nhay": 14
+    },
+    {
+     "v": "tom",
+     "x": 960,
+     "y": 660,
+     "s": 1.15,
+     "mat": "cuoi",
+     "tay": "phai",
+     "luc": "@2",
+     "cat": 1
+    },
+    {
+     "v": "dia",
+     "x": 1330,
+     "y": 660,
+     "s": 0.95,
+     "day": 0.12,
+     "luc": "@2",
+     "vao": "phai"
+    },
+    {
+     "v": "tim",
+     "x": 560,
+     "y": 520,
+     "s": 0.7,
+     "luc": "#đói"
+    },
+    {
+     "v": "loa",
+     "x": 620,
+     "y": 330,
+     "s": 1,
+     "chu": "Ọt ọt...",
+     "co": 70,
+     "luc": "#kêu",
+     "duoi": 1,
+     "het": "@2"
+    },
+    {
+     "v": "dan",
+     "x": 960,
+     "y": 860,
+     "s": 0.8,
+     "n": 7,
+     "h": 60,
+     "mat": "cuoi",
+     "tay": "vay"
+    }
+   ],
+   "loi": [
+    [
+     "N",
+     "Trời ấm lại, tôm đói bụng, tự nó kêu."
+    ],
+    [
+     "T",
+     "Bà con ơi, cho xin thêm dĩa!"
+    ]
+   ]
+  }
+ ],
+ "ket": {
+  "hoi": "Lạnh vầy, tôm nhà mình ăn được mấy phần?",
+  "xin": "Lạnh quá, cho tui xin một tim sưởi ấm nghen!",
+  "moi": "Kể tui nghe dưới bình luận",
+  "mau": [
+   "#4ab4ff",
+   "#2a5ad8",
+   "#1c1a80"
+  ],
+  "vat": [
+   {
+    "v": "tom",
+    "x": 1290,
+    "y": 600,
+    "s": 1.05,
+    "mat": "vui",
+    "tay": "chao",
+    "non": 0,
+    "luc": 0.4,
+    "vao": "duoi"
+   },
+   {
+    "v": "mulen",
+    "x": 1290,
+    "y": 418,
+    "s": 1,
+    "luc": 0.9,
+    "vao": "tren"
+   },
+   {
+    "v": "dia",
+    "x": 1690,
+    "y": 820,
+    "s": 0.6,
+    "day": 0.5,
+    "luc": 0.8
+   }
+  ]
+ },
+ "bia": {
+  "nen": "ao",
+  "nenO": {
+   "buoi": 0.9,
+   "am": 1,
+   "y": 380
+  },
+  "vat": [
+   {
+    "v": "tom",
+    "x": 1380,
+    "y": 660,
+    "s": 1.45,
+    "mat": "buc",
+    "tay": "om",
+    "non": 0
+   },
+   {
+    "v": "mulen",
+    "x": 1380,
+    "y": 420,
+    "s": 1.35,
+    "mau": "#ff4f86"
+   },
+   {
+    "v": "gio",
+    "x": 760,
+    "y": 560,
+    "s": 0.9,
+    "n": 7
+   },
+   {
+    "v": "dia",
+    "x": 480,
+    "y": 820,
+    "s": 1.25,
+    "day": 1
+   },
+   {
+    "v": "chu_to",
+    "x": 570,
+    "y": 190,
+    "s": 1,
+    "chu": "TÔM LẠNH",
+    "co": 175,
+    "mau": "#ffe45c",
+    "vien": "#b01e6a",
+    "r": -0.04
+   },
+   {
+    "v": "chu_to",
+    "x": 560,
+    "y": 420,
+    "s": 1,
+    "chu": "BỎ ĂN?!",
+    "co": 170,
+    "mau": "#fff",
+    "vien": "#b01e6a",
+    "r": -0.04
+   }
+  ]
+ }
+}

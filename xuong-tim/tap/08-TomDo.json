@@ -1,0 +1,1110 @@
+{
+ "so": 8,
+ "ten": "TomDo",
+ "tieuDe": "Luộc tôm sao hóa đỏ?",
+ "hashtag": [
+  "#thuysantim",
+  "#nuoitom",
+  "#tomthe",
+  "#kienthucnuoitom",
+  "#tomluoc"
+ ],
+ "nguon": [
+  "https://www.scientificamerican.com/article/lobster-shell-color-shift/"
+ ],
+ "nhac": {
+  "giong": 4,
+  "nhip": 116,
+  "kieu": 1
+ },
+ "canh": [
+  {
+   "nen": "tia",
+   "nenO": {
+    "a": "#ffb45c",
+    "b": "#a01e3a",
+    "n": 18
+   },
+   "nhac": "dau",
+   "may": [
+    [
+     0,
+     960,
+     540,
+     1.08
+    ],
+    [
+     "@2",
+     960,
+     540,
+     1
+    ]
+   ],
+   "vat": [
+    {
+     "v": "noi",
+     "x": 960,
+     "y": 680,
+     "s": 1.25
+    },
+    {
+     "v": "tom",
+     "x": 960,
+     "y": 250,
+     "s": 0.95,
+     "mau": "xam",
+     "mat": "tinh",
+     "tay": "xuoi",
+     "het": "#vài phút",
+     "cat": 1,
+     "di": [
+      [
+       0,
+       960,
+       60
+      ],
+      [
+       "#bỏ vô",
+       960,
+       120
+      ],
+      [
+       "#bỏ vô+0.5",
+       960,
+       470
+      ]
+     ]
+    },
+    {
+     "v": "noi",
+     "x": 960,
+     "y": 680,
+     "s": 1.25,
+     "luc": "#bỏ vô+0.45",
+     "cat": 1,
+     "tieng": "bong"
+    },
+    {
+     "v": "tom",
+     "x": 960,
+     "y": 360,
+     "s": 1.05,
+     "mau": "do",
+     "mat": "hot",
+     "tay": "gio",
+     "luc": "#đỏ rực",
+     "vao": "duoi",
+     "tieng": "tada"
+    },
+    {
+     "v": "coson",
+     "x": 1530,
+     "y": 420,
+     "s": 1.1,
+     "luc": "#ai sơn"
+    },
+    {
+     "v": "dau",
+     "x": 1700,
+     "y": 300,
+     "s": 1,
+     "chu": "?",
+     "co": 220,
+     "luc": "#ai sơn"
+    },
+    {
+     "v": "chu_to",
+     "x": 400,
+     "y": 200,
+     "s": 1,
+     "chu": "ĐỎ RỰC!",
+     "co": 130,
+     "mau": "#ffe45c",
+     "vien": "#a0101e",
+     "luc": "#đỏ rực",
+     "r": -0.05
+    }
+   ],
+   "loi": [
+    [
+     "N",
+     "Con tôm sống màu xám xanh. Bỏ vô nồi, vài phút sau đỏ rực. Ai sơn nó vậy?"
+    ],
+    [
+     "T",
+     "Đừng có dắt tui đi ngang cái nồi!"
+    ]
+   ]
+  },
+  {
+   "nen": "luoi",
+   "nenO": {
+    "a": "#5ac8ff",
+    "b": "#1a2a90"
+   },
+   "noi": "o",
+   "may": [
+    [
+     0,
+     960,
+     540,
+     1
+    ],
+    [
+     "#có sẵn",
+     960,
+     560,
+     1.12
+    ],
+    [
+     "@2",
+     960,
+     540,
+     1
+    ]
+   ],
+   "vat": [
+    {
+     "v": "coson",
+     "x": 420,
+     "y": 470,
+     "s": 1.2,
+     "het": "#màu đỏ"
+    },
+    {
+     "v": "tich",
+     "x": 560,
+     "y": 620,
+     "s": 1.6,
+     "sai": 1,
+     "luc": "#không ai",
+     "het": "#màu đỏ",
+     "tieng": "rac"
+    },
+    {
+     "v": "tom",
+     "x": 960,
+     "y": 640,
+     "s": 1.2,
+     "mau": "xam",
+     "mat": "vui",
+     "tay": "chong"
+    },
+    {
+     "v": "kinhlup",
+     "x": 1430,
+     "y": 470,
+     "s": 1,
+     "luc": "#có sẵn",
+     "vao": "phai",
+     "trong": [
+      {
+       "v": "sacdo",
+       "x": -60,
+       "y": 20,
+       "s": 1,
+       "lech": 2
+      },
+      {
+       "v": "sacdo",
+       "x": 130,
+       "y": -110,
+       "s": 0.6,
+       "lech": 4
+      },
+      {
+       "v": "sacdo",
+       "x": 100,
+       "y": 140,
+       "s": 0.5,
+       "lech": 6
+      }
+     ]
+    },
+    {
+     "v": "chu_to",
+     "x": 480,
+     "y": 300,
+     "s": 1,
+     "chu": "CÓ SẴN!",
+     "co": 140,
+     "mau": "#ff5a48",
+     "vien": "#fff",
+     "luc": "#có sẵn"
+    }
+   ],
+   "loi": [
+    [
+     "N",
+     "Không ai sơn hết. Màu đỏ, nó có sẵn trong vỏ từ đầu."
+    ],
+    [
+     "N",
+     "Khoan lướt, cuối clip có cách coi tôm tươi."
+    ]
+   ]
+  },
+  {
+   "nen": "tia",
+   "nenO": {
+    "a": "#8fd8ff",
+    "b": "#1a3aa8",
+    "n": 16,
+    "bot": 6
+   },
+   "noi": "d",
+   "nhac": "bi",
+   "may": [
+    [
+     0,
+     960,
+     540,
+     1
+    ],
+    [
+     "@2",
+     960,
+     560,
+     1.3
+    ]
+   ],
+   "vat": [
+    {
+     "v": "sacdo",
+     "x": 960,
+     "y": 560,
+     "s": 1.4,
+     "mat": "hot",
+     "het": "#ôm chặt",
+     "cat": 1
+    },
+    {
+     "v": "sacdo",
+     "x": 960,
+     "y": 580,
+     "s": 1.4,
+     "bi": 1,
+     "luc": "#ôm chặt",
+     "cat": 1
+    },
+    {
+     "v": "nhan",
+     "x": 960,
+     "y": 170,
+     "s": 1,
+     "chu": "chất đạm ôm màu đỏ",
+     "co": 60,
+     "luc": "#ôm chặt+0.2",
+     "het": "#hóa ra"
+    },
+    {
+     "v": "chu_to",
+     "x": 450,
+     "y": 270,
+     "s": 1,
+     "chu": "NHÌN HÓA XANH",
+     "co": 88,
+     "mau": "#8fe6ff",
+     "luc": "#hóa ra",
+     "het": "@2"
+    },
+    {
+     "v": "tom",
+     "x": 330,
+     "y": 700,
+     "s": 0.7,
+     "mau": "xam",
+     "mat": "buon"
+    }
+   ],
+   "tieng": [
+    [
+     "#ôm chặt",
+     "thum"
+    ],
+    [
+     "#ép nó",
+     "coc"
+    ]
+   ],
+   "loi": [
+    [
+     "N",
+     "Chỉ là bị nhốt. Có một chất đạm ôm chặt lấy màu đỏ, ép nó hóa ra màu xanh."
+    ],
+    [
+     "A",
+     "Thả em ra!"
+    ]
+   ]
+  },
+  {
+   "nen": "tia",
+   "nenO": {
+    "a": "#ffcf5a",
+    "b": "#c8201e",
+    "n": 20
+   },
+   "noi": "o",
+   "may": [
+    [
+     0,
+     960,
+     540,
+     1.12
+    ],
+    [
+     "#được thả",
+     960,
+     540,
+     1
+    ]
+   ],
+   "vat": [
+    {
+     "v": "noi",
+     "x": 960,
+     "y": 900,
+     "s": 1.1
+    },
+    {
+     "v": "sacdo",
+     "x": 960,
+     "y": 430,
+     "s": 1.2,
+     "bi": 1,
+     "het": "#rã tay",
+     "cat": 1,
+     "rung": 4
+    },
+    {
+     "v": "no",
+     "x": 960,
+     "y": 430,
+     "s": 1,
+     "mau": "#fff",
+     "dam": 0.8,
+     "tat": 1.6,
+     "luc": "#rã tay"
+    },
+    {
+     "v": "sacdo",
+     "x": 960,
+     "y": 430,
+     "s": 1.3,
+     "mat": "cuoi",
+     "luc": "#rã tay",
+     "cat": 1,
+     "tieng": "tada"
+    },
+    {
+     "v": "sacdo",
+     "x": 430,
+     "y": 300,
+     "s": 0.75,
+     "mat": "cuoi",
+     "lech": 1,
+     "luc": "#bung ra"
+    },
+    {
+     "v": "sacdo",
+     "x": 1490,
+     "y": 300,
+     "s": 0.75,
+     "mat": "cuoi",
+     "lech": 2,
+     "luc": "#bung ra+0.12"
+    },
+    {
+     "v": "sacdo",
+     "x": 330,
+     "y": 650,
+     "s": 0.6,
+     "mat": "cuoi",
+     "lech": 3,
+     "luc": "#bung ra+0.24"
+    },
+    {
+     "v": "sacdo",
+     "x": 1600,
+     "y": 650,
+     "s": 0.6,
+     "mat": "cuoi",
+     "lech": 4,
+     "luc": "#bung ra+0.36"
+    },
+    {
+     "v": "giay",
+     "x": 960,
+     "y": 540,
+     "s": 1,
+     "luc": "@2",
+     "vao": "mo"
+    }
+   ],
+   "tieng": [
+    [
+     "#lửa",
+     "gio"
+    ]
+   ],
+   "loi": [
+    [
+     "N",
+     "Lửa nóng lên, chất đạm đó rã tay. Màu đỏ được thả, bung ra khắp mình."
+    ],
+    [
+     "A",
+     "Tự do rồi!"
+    ]
+   ]
+  },
+  {
+   "nen": "nuoc",
+   "nenO": {
+    "a": "#3fb8c8",
+    "b": "#123a7a",
+    "bot": 7,
+    "sd": 5,
+    "d1": "#5a7a6a",
+    "d2": "#2a4a4a"
+   },
+   "noi": "s",
+   "nhac": "bi",
+   "may": [
+    [
+     0,
+     960,
+     540,
+     1
+    ],
+    [
+     "#mặc xám",
+     960,
+     560,
+     1.08
+    ]
+   ],
+   "vat": [
+    {
+     "v": "tom",
+     "x": 1420,
+     "y": 680,
+     "s": 0.95,
+     "mau": "xam",
+     "mat": "tinh",
+     "tay": "chong",
+     "het": "#mặc đồ đỏ",
+     "cat": 1
+    },
+    {
+     "v": "tom",
+     "x": 1420,
+     "y": 680,
+     "s": 0.95,
+     "mau": "do",
+     "mat": "hot",
+     "tay": "omdau",
+     "luc": "#mặc đồ đỏ",
+     "cat": 1,
+     "het": "#mặc xám",
+     "tieng": "boing"
+    },
+    {
+     "v": "ca",
+     "x": 420,
+     "y": 400,
+     "s": 1,
+     "di": [
+      [
+       0,
+       -500,
+       380
+      ],
+      [
+       "#mặc đồ đỏ",
+       380,
+       380
+      ],
+      [
+       "#cá thấy",
+       900,
+       520
+      ]
+     ],
+     "het": "#mặc xám"
+    },
+    {
+     "v": "dau",
+     "x": 900,
+     "y": 240,
+     "s": 1,
+     "chu": "!",
+     "co": 200,
+     "luc": "#cá thấy",
+     "het": "#mặc xám"
+    },
+    {
+     "v": "tom",
+     "x": 1420,
+     "y": 680,
+     "s": 0.95,
+     "mau": "xam",
+     "mat": "cuoi",
+     "tay": "om",
+     "luc": "#mặc xám",
+     "tieng": "khong"
+    },
+    {
+     "v": "ca",
+     "x": 900,
+     "y": 420,
+     "s": 1,
+     "lat": 1,
+     "luc": "#mặc xám",
+     "vao": "mo",
+     "di": [
+      [
+       "#mặc xám",
+       900,
+       420
+      ],
+      [
+       "cuoi",
+       -100,
+       300
+      ]
+     ]
+    },
+    {
+     "v": "nhan",
+     "x": 1420,
+     "y": 340,
+     "s": 1,
+     "chu": "trốn kỹ",
+     "co": 62,
+     "luc": "#trốn"
+    },
+    {
+     "v": "dau",
+     "x": 430,
+     "y": 170,
+     "s": 1,
+     "chu": "???",
+     "co": 120,
+     "luc": "#trốn",
+     "mau": "#8ff0ff"
+    }
+   ],
+   "loi": [
+    [
+     "N",
+     "Vậy sao phải nhốt? Người ta nghĩ, dưới nước, mặc đồ đỏ chói thì dễ bị cá thấy. Mặc xám xanh, trốn mới kỹ."
+    ]
+   ]
+  },
+  {
+   "nen": "ao",
+   "nenO": {
+    "buoi": 1,
+    "y": 260,
+    "bot": 6,
+    "nuoc": "#7fe8a0",
+    "sd": 9,
+    "tx": 1640,
+    "ty": 110
+   },
+   "noi": "d",
+   "may": [
+    [
+     0,
+     960,
+     560,
+     1.08
+    ],
+    [
+     "#tảo",
+     800,
+     580,
+     1.1
+    ]
+   ],
+   "vat": [
+    {
+     "v": "tao",
+     "x": 420,
+     "y": 620,
+     "s": 1.15,
+     "mat": "vui",
+     "luc": "#tảo"
+    },
+    {
+     "v": "mui",
+     "x": 620,
+     "y": 620,
+     "s": 1,
+     "dx": 200,
+     "luc": "#tảo"
+    },
+    {
+     "v": "sacdo",
+     "x": 1000,
+     "y": 620,
+     "s": 0.8,
+     "luc": "#nó ăn"
+    },
+    {
+     "v": "mui",
+     "x": 1130,
+     "y": 620,
+     "s": 1,
+     "dx": 180,
+     "luc": "#nó ăn"
+    },
+    {
+     "v": "tom",
+     "x": 1520,
+     "y": 670,
+     "s": 1,
+     "mat": "tinh",
+     "tay": "xuoi",
+     "het": "#nó ăn",
+     "cat": 1
+    },
+    {
+     "v": "tom",
+     "x": 1520,
+     "y": 670,
+     "s": 1,
+     "mat": "cuoi",
+     "tay": "gio",
+     "luc": "#nó ăn",
+     "cat": 1
+    },
+    {
+     "v": "nhan",
+     "x": 960,
+     "y": 390,
+     "s": 1,
+     "chu": "tảo → tôm ăn → có màu đỏ",
+     "co": 56,
+     "luc": "#gốc"
+    }
+   ],
+   "loi": [
+    [
+     "N",
+     "Màu đỏ đó từ đâu ra? Tôm không tự làm được. Nó ăn vô, mà gốc là từ tảo."
+    ]
+   ]
+  },
+  {
+   "nen": "luoi",
+   "nenO": {
+    "a": "#c8d8e8",
+    "b": "#5a6a9a"
+   },
+   "noi": "o",
+   "may": [
+    [
+     0,
+     960,
+     540,
+     1
+    ],
+    [
+     "@2",
+     1330,
+     580,
+     1.3
+    ]
+   ],
+   "vat": [
+    {
+     "v": "tom",
+     "x": 560,
+     "y": 640,
+     "s": 1.1,
+     "mau": "do",
+     "mat": "vui",
+     "tay": "chong"
+    },
+    {
+     "v": "nhan",
+     "x": 560,
+     "y": 250,
+     "s": 1,
+     "chu": "đủ chất màu",
+     "co": 58
+    },
+    {
+     "v": "tom",
+     "x": 1360,
+     "y": 640,
+     "s": 1.1,
+     "mau": "nhot",
+     "mat": "buon",
+     "tay": "om",
+     "luc": "#thiếu tảo"
+    },
+    {
+     "v": "nhan",
+     "x": 1360,
+     "y": 250,
+     "s": 1,
+     "chu": "thiếu chất màu",
+     "co": 58,
+     "luc": "#thiếu chất",
+     "het": "@2"
+    },
+    {
+     "v": "chu_to",
+     "x": 960,
+     "y": 480,
+     "s": 1,
+     "chu": "VS",
+     "co": 140,
+     "mau": "#ffe45c",
+     "vien": "#b01e6a",
+     "luc": "#thiếu tảo"
+    }
+   ],
+   "loi": [
+    [
+     "N",
+     "Cho nên tôm nuôi ao thiếu tảo, thiếu chất màu trong đồ ăn, luộc lên nhìn nhợt nhạt."
+    ],
+    [
+     "T",
+     "Tại tui xanh xao thiệt chớ bộ!"
+    ]
+   ]
+  },
+  {
+   "nen": "tia",
+   "nenO": {
+    "a": "#ff8f7a",
+    "b": "#8a1a4a",
+    "n": 16
+   },
+   "noi": "s",
+   "nhac": "bi",
+   "may": [
+    [
+     0,
+     960,
+     540,
+     1.05
+    ],
+    [
+     "cuoi",
+     960,
+     540,
+     1
+    ]
+   ],
+   "vat": [
+    {
+     "v": "tom",
+     "x": 560,
+     "y": 650,
+     "s": 1.05,
+     "mau": "do",
+     "mat": "vui",
+     "tay": "gio"
+    },
+    {
+     "v": "tom",
+     "x": 1360,
+     "y": 650,
+     "s": 1.05,
+     "mau": "do",
+     "mat": "buc",
+     "tay": "xuoi",
+     "luc": "#tôm ươn"
+    },
+    {
+     "v": "vikhuan",
+     "x": 1650,
+     "y": 450,
+     "s": 0.6,
+     "luc": "#tôm ươn+0.3"
+    },
+    {
+     "v": "nhan",
+     "x": 560,
+     "y": 300,
+     "s": 1,
+     "chu": "tươi: đỏ",
+     "co": 58,
+     "luc": "#tươi"
+    },
+    {
+     "v": "nhan",
+     "x": 1360,
+     "y": 300,
+     "s": 1,
+     "chu": "ươn: cũng đỏ",
+     "co": 58,
+     "luc": "#cũng đỏ"
+    },
+    {
+     "v": "chu_to",
+     "x": 960,
+     "y": 150,
+     "s": 1,
+     "chu": "ĐỎ ≠ TƯƠI",
+     "co": 130,
+     "mau": "#ffe45c",
+     "vien": "#a0101e",
+     "luc": "#cũng đỏ+0.3",
+     "tieng": "thum"
+    }
+   ],
+   "loi": [
+    [
+     "N",
+     "Có điều, bà con đừng lấy màu đỏ mà đo tươi hay không. Tôm ươn luộc lên cũng đỏ như thường."
+    ]
+   ]
+  },
+  {
+   "nen": "tia",
+   "nenO": {
+    "a": "#4fd8c0",
+    "b": "#0f4a90",
+    "n": 16
+   },
+   "noi": "o",
+   "nhac": "cu",
+   "may": [
+    [
+     0,
+     960,
+     540,
+     1
+    ],
+    [
+     "@2",
+     960,
+     540,
+     1
+    ]
+   ],
+   "vat": [
+    {
+     "v": "tom",
+     "x": 960,
+     "y": 620,
+     "s": 1.15,
+     "mat": "vui",
+     "kinh": 1,
+     "tay": "gio",
+     "het": "#vỏ bóng"
+    },
+    {
+     "v": "the",
+     "x": 360,
+     "y": 520,
+     "s": 1,
+     "so": 1,
+     "chu": "VỎ BÓNG",
+     "mau": "#5ab4ff",
+     "luc": "#vỏ bóng",
+     "het": "@2",
+     "trong": [
+      {
+       "v": "tom",
+       "x": 0,
+       "y": 110,
+       "s": 0.75,
+       "mau": "xanh",
+       "mat": "vui"
+      }
+     ]
+    },
+    {
+     "v": "the",
+     "x": 960,
+     "y": 520,
+     "s": 1,
+     "so": 2,
+     "chu": "ĐẦU DÍNH CHẮC",
+     "mau": "#ff9f1c",
+     "luc": "#đầu dính",
+     "het": "@2",
+     "trong": [
+      {
+       "v": "xray",
+       "x": -40,
+       "y": 80,
+       "s": 0.45
+      }
+     ]
+    },
+    {
+     "v": "the",
+     "x": 1560,
+     "y": 520,
+     "s": 1,
+     "so": 3,
+     "chu": "KHÔNG MÙI LẠ",
+     "mau": "#2ec487",
+     "luc": "#không có mùi",
+     "het": "@2",
+     "trong": [
+      {
+       "v": "tom",
+       "x": 0,
+       "y": 110,
+       "s": 0.75,
+       "mat": "cuoi",
+       "tay": "vay"
+      }
+     ]
+    },
+    {
+     "v": "noi",
+     "x": 1330,
+     "y": 700,
+     "s": 1,
+     "luc": "@2"
+    },
+    {
+     "v": "tom",
+     "x": 620,
+     "y": 640,
+     "s": 1.15,
+     "mat": "buc",
+     "tay": "phai",
+     "luc": "@2"
+    },
+    {
+     "v": "chu_to",
+     "x": 1330,
+     "y": 220,
+     "s": 1,
+     "chu": "TẮT BẾP!",
+     "co": 130,
+     "mau": "#ffe45c",
+     "vien": "#a0101e",
+     "luc": "@2+0.3",
+     "rung": 3
+    }
+   ],
+   "tieng": [
+    [
+     "#vỏ bóng+0.3",
+     "ding"
+    ],
+    [
+     "#đầu dính+0.3",
+     "ding"
+    ],
+    [
+     "#không có mùi+0.3",
+     "ding"
+    ]
+   ],
+   "loi": [
+    [
+     "N",
+     "Muốn biết tươi: vỏ bóng, đầu dính chắc vô mình, không có mùi lạ."
+    ],
+    [
+     "T",
+     "Còn muốn tui vui, thì tắt bếp giùm!"
+    ]
+   ]
+  }
+ ],
+ "ket": {
+  "hoi": "Tôm nhà mình luộc lên đỏ cỡ nào?",
+  "xin": "Cho tui một tim đỏ đi, đỏ vầy tui mới chịu!",
+  "moi": "Kể tui nghe dưới bình luận",
+  "mau": [
+   "#ff7a5a",
+   "#d8285a",
+   "#5a1493"
+  ],
+  "vat": [
+   {
+    "v": "tom",
+    "x": 1290,
+    "y": 600,
+    "s": 1.05,
+    "mat": "cuoi",
+    "tay": "chao",
+    "luc": 0.4,
+    "vao": "duoi"
+   },
+   {
+    "v": "sacdo",
+    "x": 1690,
+    "y": 790,
+    "s": 0.62,
+    "luc": 0.8,
+    "mat": "cuoi"
+   }
+  ]
+ },
+ "bia": {
+  "nen": "tia",
+  "nenO": {
+   "a": "#ffb45c",
+   "b": "#b01e2a",
+   "n": 18
+  },
+  "vat": [
+   {
+    "v": "noi",
+    "x": 1330,
+    "y": 840,
+    "s": 1.25
+   },
+   {
+    "v": "tom",
+    "x": 1330,
+    "y": 480,
+    "s": 1.2,
+    "mau": "do",
+    "mat": "hot",
+    "tay": "gio"
+   },
+   {
+    "v": "noi",
+    "x": 1330,
+    "y": 900,
+    "s": 1.25
+   },
+   {
+    "v": "chu_to",
+    "x": 540,
+    "y": 200,
+    "s": 1,
+    "chu": "AI SƠN",
+    "co": 200,
+    "mau": "#ffe45c",
+    "vien": "#a0101e",
+    "r": -0.04
+   },
+   {
+    "v": "chu_to",
+    "x": 540,
+    "y": 440,
+    "s": 1,
+    "chu": "TÔM ĐỎ?!",
+    "co": 180,
+    "mau": "#fff",
+    "vien": "#a0101e",
+    "r": -0.04
+   },
+   {
+    "v": "coson",
+    "x": 420,
+    "y": 800,
+    "s": 1
+   }
+  ]
+ }
+}

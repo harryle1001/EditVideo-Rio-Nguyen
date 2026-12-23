@@ -1,0 +1,408 @@
+# 2|5|MauXanh|Máu tôm màu xanh|https://www.vin.com/doc/?id=3863975 ; https://www.Wikipedia.com/wiki/Hemocyanin
+N Con tôm mà đứt tay, máu nó chảy ra không có đỏ đâu.
+T Ủa chớ màu gì? Tui sợ máu nghen!
+/
+N Máu người đỏ, vì trong máu có sắt. Còn máu tôm thì xài đồng.
+N Ở lại chút, máu này còn biết đánh nhau nữa!
+/
+N Đồng gặp oxy là ngả xanh. Nên máu tôm chở nhiều oxy sẽ có màu xanh lơ, nhạt thôi.
+T Trời đất, tui là quý tộc hả?
+/
+N Chất chở oxy đó tên dài lắm, bà con cứ gọi là xe ôm oxy.
+A Oxy lên xe, đi liền!
+/
+N Xe nhận khách ở mang, chạy khắp mình, thả oxy cho từng miếng thịt. Trả khách xong, máu lại trong veo.
+/
+N Vậy nên nhìn máu tôm trong hay xanh, là chuyện oxy nhiều hay ít, chưa chắc là máu loãng.
+/
+N Mà xe đông cỡ nào, bến không có khách thì cũng chạy không. Nước ao thiếu oxy, máu tốt mấy cũng bó tay.
+T Bến vắng hoe, tui xỉu á!
+/
+N Còn chuyện này hay hơn: chính chất xanh đó còn phụ tôm chống lại vi khuẩn. Vừa chở khách, vừa làm bảo vệ!
+/
+N Tóm lại: máu tôm xanh vì có đồng, và ao đủ oxy thì xe ôm mới có khách.
+T Từ nay kêu tui là hoàng tử nha!
+? Bà con thấy máu tôm xanh bao giờ chưa?
+! Cho tui xin một tim đi, tim đỏ hay tim xanh tui cũng nhận!
+# 3|6|TroiLanh|Trời lạnh, tôm bỏ ăn|https://www.globalseafood.org/advocate/rainy-season-effects-on-shrimp-grow-out-ponds/ ; https://thefishsite.com/articles/temperature-effects-feeding-behaviour-of-pacific-white-shrimp
+N Gió bấc về. Bà con mặc áo ấm. Còn con tôm, nó mặc cái gì?
+T Có cái khăn rằn thôi hà. Lạnh teo râu!
+/
+N Tôm là loài máu lạnh. Nước bao nhiêu độ, mình nó bấy nhiêu độ.
+N Coi hết đi, tui chỉ cách khỏi mất tiền mồi.
+/
+N Nước ấm, bụng nó làm việc lẹ. Ba mươi bốn độ, hai mươi phút là đầy ruột. Hai mươi bốn độ, phải gần một tiếng.
+/
+N Bởi vậy trời lạnh, nó không có làm biếng. Cái bụng nó chạy chậm lại.
+T Tui no hồi sáng tới giờ chưa tiêu!
+/
+N Người ta tính, nước lạnh đi một độ, tôm ăn bớt chừng một phần mười. Lạnh ba độ, là bớt gần một phần ba.
+/
+N Mà mình vẫn rải y như cũ, thì ai ăn?
+B Để đó cho tụi tao, dưới đáy nè!
+/
+N Đồ ăn dư chìm xuống, thúi đáy, hút luôn oxy. Mất tiền mồi, còn rước thêm nợ.
+/
+N Vậy bữa nào lạnh, bà con làm ba chuyện.
+N Một, đo nhiệt độ nước, đừng đoán theo cái áo ấm.
+N Hai, coi nhá trước rồi mới rải.
+N Ba, dời cữ ăn qua lúc nắng lên, nước ấm hơn.
+/
+N Trời ấm lại, tôm đói bụng, tự nó kêu.
+T Bà con ơi, cho xin thêm dĩa!
+? Lạnh vầy, tôm nhà mình ăn được mấy phần?
+! Lạnh quá, cho tui xin một tim sưởi ấm nghen!
+# 4|7|TimTrongDau|Trái tim nằm trong đầu|https://lanwebs.lander.edu/faculty/rsfox/invertebrates/farfantepenaeus.html
+N Đố bà con: trái tim con tôm nằm ở đâu? Ngực? Bụng?
+T Đừng nhìn, mắc cỡ!
+/
+N Sai hết. Nó nằm ngay sau gáy, dưới lớp vỏ đầu!
+N Cuối clip, tui chỉ cách coi tôm khỏe trong một phút.
+/
+N Mà đâu phải mỗi trái tim. Bao tử, lá gan, bộ mang, nó nhét hết vô cái đầu đó.
+T Nhà chật, ở chung cho vui.
+/
+N Bao tử tôm có luôn cái cối xay. Đồ ăn nuốt vô, xay thêm một lần nữa.
+/
+N Kế bên là lá gan, to nhất nhà, màu vàng nâu. Chỗ này vừa tiêu hóa, vừa cất đồ dự trữ.
+/
+N Rồi sợi ruột, chạy một đường dọc sống lưng ra tới đuôi. Sợi chỉ đen bà con hay rút lúc nấu, là nó đó.
+T Ê, đang ăn cơm mà!
+/
+N Vậy cái mình bự phía sau để làm gì? Toàn là thịt, để bơi, để búng.
+/
+N Hiểu vậy rồi, coi tôm khỏe hay yếu, bà con coi cái đầu trước.
+N Gan rõ nét, có màu. Bao tử có đồ ăn. Ruột đầy, liền một đường.
+/
+N Coi một phút mỗi ngày, đỡ hơn đoán cả tháng.
+T Coi đi, tui đứng yên nè!
+? Bà con hay coi gì trước: gan hay ruột?
+! Tim tui nằm trong đầu, còn tim bà con cho tui xin một cái!
+# 5|8|TomDo|Luộc tôm sao hóa đỏ?|https://www.scientificamerican.com/article/lobster-shell-color-shift/
+N Con tôm sống màu xám xanh. Bỏ vô nồi, vài phút sau đỏ rực. Ai sơn nó vậy?
+T Đừng có dắt tui đi ngang cái nồi!
+/
+N Không ai sơn hết. Màu đỏ, nó có sẵn trong vỏ từ đầu.
+N Khoan lướt, cuối clip có cách coi tôm tươi.
+/
+N Chỉ là bị nhốt. Có một chất đạm ôm chặt lấy màu đỏ, ép nó hóa ra màu xanh.
+A Thả em ra!
+/
+N Lửa nóng lên, chất đạm đó rã tay. Màu đỏ được thả, bung ra khắp mình.
+A Tự do rồi!
+/
+N Vậy sao phải nhốt? Người ta nghĩ, dưới nước, mặc đồ đỏ chói thì dễ bị cá thấy. Mặc xám xanh, trốn mới kỹ.
+/
+N Màu đỏ đó từ đâu ra? Tôm không tự làm được. Nó ăn vô, mà gốc là từ tảo.
+/
+N Cho nên tôm nuôi ao thiếu tảo, thiếu chất màu trong đồ ăn, luộc lên nhìn nhợt nhạt.
+T Tại tui xanh xao thiệt chớ bộ!
+/
+N Có điều, bà con đừng lấy màu đỏ mà đo tươi hay không. Tôm ươn luộc lên cũng đỏ như thường.
+/
+N Muốn biết tươi: vỏ bóng, đầu dính chắc vô mình, không có mùi lạ.
+T Còn muốn tui vui, thì tắt bếp giùm!
+? Tôm nhà mình luộc lên đỏ cỡ nào?
+! Cho tui một tim đỏ đi, đỏ vầy tui mới chịu!
+# 6|9|NemBangChan|Tôm nếm đồ ăn bằng chân|https://sicb.org/?p=43869 ; https://www.journals.uchicago.edu/doi/10.1086/710337
+N Tưởng tượng bà con bước vô quán, đạp lên tô phở là biết ngon hay dở.
+T Ủa, ở nhà tui vẫn vậy mà!
+/
+N Thiệt. Con tôm có chỗ nếm mùi vị nằm ngay trên chân, và quanh miệng.
+N Chờ chút, cuối clip có trò thử mồi bằng ly nước.
+/
+N Còn ngửi thì nó dùng cặp râu nhỏ gần mắt. Râu này chuyên dò mùi trong nước.
+/
+N Bữa ăn của nó là vầy. Mồi rớt xuống, mùi tan ra. Râu quơ quơ, dò hướng.
+T Có mùi bên này!
+/
+N Tới nơi, chân gắp lên, nếm thử. Chịu thì ăn. Không chịu, quăng!
+T Dở ẹt! Đổi món!
+/
+N Cho nên mồi để ẩm, để lâu, bay hết mùi, là nó đi ngang không thèm ghé.
+/
+N Mà nước đục, đêm tối nó vẫn kiếm được mồi. Vì nó đâu có cần nhìn, nó ngửi.
+/
+N Còn một chuyện: nó ăn chậm, vừa ôm vừa gặm. Viên mồi rã lẹ quá, là tan vô nước hết.
+/
+N Vậy bà con nhớ:
+N Cất mồi chỗ khô, mát.
+N Mở bao rồi thì xài cho lẹ.
+N Thử bỏ vài viên vô ly nước, coi bao lâu nó rã.
+/
+N Con tôm khó tính lắm. Mà khó tính bằng chân!
+T Rửa chân trước khi ăn nha bà con!
+? Tôm nhà mình có kén ăn không?
+! Nút tim này tui nếm rồi, ngon lắm, bấm thử đi bà con!
+# 7|10|MuaLon|Mưa lớn một đêm, ao đổi tính|https://www.globalseafood.org/advocate/rainy-season-effects-on-shrimp-grow-out-ponds/
+N Một đêm mưa lớn. Sáng ra, vẫn cái ao đó, mà như ao nhà ai.
+T Ai đổi nước tui vậy trời?
+/
+N Nước mưa thì lạnh, thì ngọt, lại hơi chua. Ba thứ đó, tôm đều không ưa.
+N Coi tới cuối, có chuyện nhiều người hay quên.
+/
+N Nước ngọt nhẹ hơn, nằm nổi ở trên. Nước mặn nặng, nằm dưới. Cái ao bị chia làm hai tầng.
+/
+N Tầng dưới bị đậy nắp, oxy khó xuống. Mà tôm lại trốn xuống đó cho ấm.
+T Dưới này ngộp quá!
+/
+N Không chạy quạt, có ao chưa đầy nửa tiếng oxy đã tụt xuống mức nguy.
+/
+N Nước còn lạnh đi ba tới năm độ. Bụng tôm chạy chậm, nó bớt ăn.
+/
+N Khoáng trong nước cũng bị pha loãng. Con nào lột vỏ đúng đêm đó, cứng lại rất cực.
+T Đang thay đồ mà mưa!
+/
+N Vậy lúc trời kéo mây, bà con làm liền:
+N Mở cống mặt, cho lớp nước mưa chảy ra.
+N Quạt chạy hết công suất, trộn hai tầng lại.
+N Bớt mồi, tạnh rồi tăng lên từ từ.
+/
+N Và đừng ngủ quên mấy bữa sau. Hai, ba ngày sau mưa, khí độc dưới đáy mới bắt đầu lên.
+B Tụi tao tới trễ, mà tới chắc!
+/
+N Mưa thì mình cản không được. Mà cái cống, cái quạt, là mình nắm.
+T Ai cho tui mượn cái áo mưa!
+? Đêm mưa, bà con làm gì trước tiên?
+! Mưa gió vầy, cho tui xin một tim che đầu nghen!
+# 8|11|KhongGiongMe|Tôm con không giống mẹ|https://fao.org/fishery/docs/CDrom/aquaculture/I1129m/file/en/en_whitelegshrimp.htm
+N Một đêm, tôm mẹ đẻ từ một trăm tới hai trăm rưỡi ngàn trứng. Mà con nở ra, không đứa nào giống mẹ!
+T Coi chừng lộn nhà!
+/
+N Trứng nhỏ xíu, chừng hai phần mười li. Khoảng mười sáu tiếng sau là nở.
+N Coi tiếp đi, coi nó biến hình mấy lần.
+/
+N Đời thứ nhất, nhìn y con rận nước. Không ăn gì hết, sống bằng cục lòng đỏ mang theo.
+A Con có cơm hộp nè!
+/
+N Hết cơm hộp, nó biến hình. Mình dài ra, bắt đầu ăn tảo.
+A Măm măm!
+/
+N Biến hình lần nữa. Bây giờ nó giống con tôm, mà lại bơi lộn đầu xuống.
+T Hồi đó tui vậy hả?
+/
+N Thêm một lần nữa, mới ra dáng con tôm bột. Từ trứng tới lúc xuống ao, chừng ba tuần, nó lột vỏ hơn chục lần.
+/
+N Ngoài biển, cả trăm ngàn đứa, ít đứa tới được ngày lớn. Cá ăn, sóng cuốn, lạc đường.
+/
+N Còn trong ao, đứa nào sống được là nhờ tay bà con.
+/
+N Cho nên ngày thả giống, đừng gấp.
+N Ngâm bọc giống cho quen nhiệt độ.
+N Cho nước ao vô từ từ, để nó quen độ mặn.
+/
+N Nó mới đi qua ba đời người có ba tuần. Cho nó thở một chút.
+T Mẹ ơi, con giống mẹ rồi nè!
+? Bà con thả giống lúc mấy giờ?
+! Tui lớn rồi đó, thưởng cho tui một tim nha!
+# 9|12|TrungThoi|Đáy ao có mùi trứng thối|https://www.globalseafood.org/advocate/hydrogen-sulfide-toxic-but-manageable/
+N Bà con thò tay xuống đáy ao, bốc lên nắm bùn đen, nghe mùi trứng thối. Chạy liền!
+T Tui ở đây nè, chạy đi đâu?!
+/
+N Mùi đó là khí độc. Người ta gọi nó là hát hai ét.
+B Kêu tao là anh Hai Thúi!
+N Đừng bịt mũi vội, cuối clip có cách đuổi nó.
+/
+N Nó sinh ra ở chỗ không có oxy. Đồ ăn dư, phân, xác tảo chìm xuống, đóng thành lớp bùn đen.
+/
+N Trong bùn có loại vi khuẩn không cần oxy để thở. Nó thở bằng thứ khác, rồi thải ra khí trứng thối.
+B Ợ! Xin lỗi nghen!
+/
+N Khí này lọt vô mình tôm, nó khóa luôn cái chỗ dùng oxy. Nước có oxy, mà tôm vẫn ngộp.
+T Thở hoài mà không thấy đã!
+/
+N Cần nhiều không? Năm phần tỷ thôi, là người ta đã khuyên đừng để vượt.
+/
+N Mà nó có một điểm yếu. Nó sợ oxy. Mặt bùn còn oxy, là nó không ngoi lên nổi.
+B Đừng! Đừng mở quạt!
+/
+N Vậy muốn đuổi anh Hai Thúi:
+N Cho ăn vừa đủ, đừng để dư chìm xuống.
+N Quạt đẩy nước sạch chạy sát mặt đáy.
+N Xi phông bớt bùn, hết vụ thì phơi ao cho khô.
+/
+N Và nhớ, đừng khuấy bùn đen lên lúc tôm còn trong ao.
+T Đáy sạch, tui nằm ngủ mới ngon!
+? Đáy ao nhà mình bữa nay màu gì?
+! Thúi vậy mà coi tới đây, thương tui thêm một tim đi!
+# 10|13|PhSangChieu|pH sáng một kiểu, chiều một kiểu|https://www.globalseafood.org/advocate/the-inevitable-ph-fluctuations-of-aquaculture-pond-water/ ; https://www.globalseafood.org/advocate/ammonia-toxicity-degrades-animal-health-growth/
+N Sáng đo pH bảy rưỡi. Chiều đo lại, tám rưỡi. Máy hư hả?
+T Máy không hư, ao nó đỏng đảnh!
+/
+N Thủ phạm là người quen: cây tảo.
+A Lại là em!
+N Coi tiếp đi, buổi chiều có thứ ghê hơn.
+/
+N Ban ngày, tảo hít khí các bô ních. Khí đó vốn hơi chua. Hít hết chua, thì pH leo lên.
+/
+N Ban đêm, tảo nghỉ, cả ao cùng thở ra khí đó. Nước chua lại, pH tụt xuống.
+/
+N Một ngày một vòng, như cái võng đưa. Đưa nhẹ thì không sao. Đưa mạnh, là tôm chóng mặt.
+T Dừng, dừng, ói bây giờ!
+/
+N Còn một chuyện ít ai để ý. pH buổi chiều cao, khí độc amoniac trong nước cũng dữ lên theo.
+/
+N Người ta đo rồi. Cũng cái ao đó, cũng chừng đó chất thải, mà buổi chiều có lúc độc gấp hai chục lần buổi sáng.
+B Chiều chiều, tao mới tỉnh ngủ!
+/
+N Cái gì giữ võng cho êm? Đó là độ kiềm. Kiềm đủ, giống như có người vịn.
+/
+N Vậy bà con nhớ:
+N Đo pH hai lần, sáng sớm và xế chiều.
+N Đo luôn độ kiềm, thấp thì nâng lên từ từ.
+N Đừng để tảo dày quá.
+/
+N Đo có một lần, là mới coi nửa cuốn phim.
+T Mà nửa sau mới gay cấn!
+? Sáng với chiều, pH ao mình chênh bao nhiêu?
+! Sáng một tim, chiều khỏi cần, một cái là đủ rồi!
+# 11|14|CucPhanBietNoi|Cục phân biết nói|https://www.woah.org/app/uploads/2022/11/a-woah-ehp-disease-card-sept-2025.pdf ; https://mdpi.com/2410-3888/7/6/339
+N Bác sĩ hỏi thăm, còn người nuôi tôm giỏi thì đi coi phân.
+T Trời ơi, riêng tư của người ta!
+/
+N Phân tôm dài như sợi chỉ. Nó kể cho mình nghe hồi nãy con tôm ăn gì.
+N Khoan chê, có một sợi thấy là phải lo liền.
+/
+N Sợi dài, chắc, màu giống viên mồi: nó ăn mồi, bụng làm việc tốt.
+T Mười điểm!
+/
+N Sợi màu đen, màu nâu sậm: nó đang ăn bùn, ăn mùn đáy. Có khi mồi rải không tới chỗ nó.
+/
+N Sợi đứt khúc, lỏng, ruột chỗ có chỗ không: coi chừng, bụng nó không ổn.
+/
+N Còn sợi trắng, nổi lềnh bềnh trên mặt nước, đó là báo động đỏ!
+/
+N Phân trắng có khi do ký sinh trong gan, có khi do vi khuẩn. Nhìn bằng mắt không đủ, phải đem mẫu đi xét nghiệm.
+T Đừng đoán, tội tui!
+/
+N Muốn đọc cho đúng, bà con coi trong nhá, sau cữ ăn chừng một, hai tiếng.
+N Coi cuối gió, chỗ phân trắng hay dồn lại.
+N Chụp hình mỗi ngày, so với hôm qua.
+/
+N Một sợi thì chưa nói lên gì. Cả nhá đều vậy, là nó đang kêu mình đó.
+T Coi xong nhớ rửa tay!
+? Sáng nay nhá nhà mình có sợi màu gì?
+! Coi phân tới giây cuối luôn, bà con cho tui xin một tim!
+# 12|15|HoaiKhongLon|Con tôm hoài không lớn|https://www.woah.org/app/uploads/2022/11/a-woah-ehp-disease-card-sept-2025.pdf ; https://pmc.ncbi.nlm.nih.gov/articles/PMC8614486
+N Cùng một bầy, thả cùng một ngày. Đứa này lớn, đứa kia hai tháng vẫn vậy.
+T Tui ăn dữ lắm mà!
+/
+N Nó không chết. Nó vẫn bơi. Chỉ là hoài không lớn. Vì trong gan nó, có kẻ ở ké.
+B Suỵt! Nhỏ nhỏ thôi!
+N Coi tiếp, tui lôi mặt nó ra cho coi.
+/
+N Kẻ đó tên là E H P. Nhỏ xíu, chui vô từng căn phòng trong lá gan.
+/
+N Con tôm ăn bao nhiêu, nó xơi trước. Tôm chỉ còn đồ thừa.
+B Ngon! Thêm dĩa nữa!
+/
+N Ghê nhất là nó im re. Tôm không chết hàng loạt, nên nhiều người đổ thừa con giống, đổ thừa mồi.
+/
+N Tới lúc kéo lưới, bầy tôm lớn nhỏ lộn xộn, tiền mồi thì đội lên.
+/
+N Nó lây bằng cách nào? Tôm bệnh thải ra bào tử. Con khác ăn trúng, hoặc ăn xác con bệnh, là dính.
+T Hèn chi mẹ dặn đừng ăn bậy!
+/
+N Chuyện bà con an tâm: nó không lây qua người.
+/
+N Muốn né nó, thì né từ đầu:
+N Giống phải xét nghiệm trước khi thả.
+N Ao từng bị, phải xử lý đáy cho kỹ rồi mới thả lại.
+N Tôm lớn không đều, đem mẫu đi thử liền, đừng chờ.
+/
+N Kẻ ở ké, lúc nó vô rồi mới đuổi thì khó lắm. Khóa cửa sớm vẫn hơn.
+T Nhà này, không cho mướn phòng!
+? Ao mình có bị tôm lớn không đều chưa?
+! Tui không lớn được, thì cho số tim nó lớn giùm!
+# 13|16|AoTuNauAn|Ao tự nấu thêm đồ ăn|https://bvbvf1.bib-bvb.de/vufind/PrimoRecord/cdi_proquest_miscellaneous_17973195
+N Có cái ao, tôm đi ị xong, sáng ra thành đồ ăn!
+T Khoan! Nói lại coi?!
+/
+N Nghe ghê, mà thiệt. Người ta gọi là bi ô phờ lóc.
+N Khoan chạy, cuối clip có cái giá phải trả.
+/
+N Nước thải của tôm có đạm. Bỏ thêm chút đường mật, vi khuẩn có lợi nhào vô ăn cả hai.
+A Tiệc tới rồi bà con ơi!
+/
+N Ăn no, tụi nó sinh sôi, dính chùm lại với nhau thành cục bông nhỏ xíu, trôi lơ lửng.
+/
+N Con tôm bơi ngang, gắp cục bông đó ăn. Trong đó có đạm.
+T Ủa, ngon mà!
+/
+N Người ta tính thử ở tôm nhỏ: gần một phần năm tới hơn một phần tư chất đạm nó giữ lại, là từ mấy cục bông này.
+/
+N Lại được thêm cái lợi, chất thải bị ăn bớt, nước đỡ độc.
+/
+N Nghe ngon vậy, sao không phải ai cũng làm? Vì tụi vi khuẩn này thở dữ lắm.
+A Cho em xin oxy!
+/
+N Cúp điện một chút, là cả ao ngộp. Nên làm kiểu này:
+N Quạt phải chạy suốt ngày đêm.
+N Phải có máy phát dự phòng.
+N Bông dày quá, phải rút bớt.
+/
+N Không có ao nào tự nuôi mình hết. Chỉ có ao được chăm đúng cách.
+T Đầu bếp ơi, thêm một cục bông!
+? Bà con có dám thử kiểu ao này không?
+! Đầu bếp nấu cực lắm, cho xin một tim tiền công nha!
+# 14|17|BungDuoi|Cú búng đuôi chạy lùi|https://en.wikipedia.org/wiki/Caridoid_escape_reaction ; https://peerj.com/articles/1112
+N Bà con chớp mắt một cái. Con tôm đã biến mất rồi!
+T Tui ở đây nè!
+/
+N Chớp mắt mất chừng một phần ba giây. Mà cú búng của họ nhà tôm, có khi chưa tới hai phần trăm giây là đã bắt đầu.
+N Chờ chút, tui chỉ bí mật của nó cho coi.
+/
+N Sao lẹ vậy? Vì nó có sợi dây thần kinh khổng lồ, chạy thẳng một đường từ đầu tới đuôi.
+/
+N Tín hiệu đi đường cao tốc, khỏi dừng đèn đỏ. Khỏi hỏi ý kiến cái đầu luôn!
+T Tui búng rồi mới biết là tui búng!
+/
+N Cái đuôi xòe ra như cây quạt, gập mạnh xuống bụng, đẩy nước tới trước. Mình nó văng ra sau.
+/
+N Cho nên tôm chạy trốn, là chạy lùi!
+T Chạy mà vẫn nhìn được mặt kẻ thù!
+/
+N Phần thịt mà mình khoái ăn nhất, chính là bộ máy búng này. Cả cái mình, sinh ra là để chạy trốn.
+/
+N Nhưng búng hoài thì mệt. Mỗi cú là một lần xài hết sức.
+/
+N Tôm trong nhá búng tanh tách, là tôm khỏe. Chạm vô mà nằm im, coi chừng.
+/
+N Còn lúc chài, lúc sang ao, làm nhẹ tay thôi. Nó búng cả buổi, là đuối luôn.
+T Nhẹ tay, tui nhột!
+? Tôm nhà mình búng mạnh cỡ nào?
+! Búng cho tui một tim, nhẹ tay thôi nghen!
+# 15|18|ThaiDiDau|Tôm đi tiểu ở đâu?|https://www.globalseafood.org/advocate/ammonia-toxicity-degrades-animal-health-growth/ ; https://www.globalseafood.org/advocate/ammonia-nitrogen-dynamics-in-aquaculture/
+N Con tôm ở trong ao cả đời. Vậy nó đi tiểu ở đâu?
+T Hỏi gì kỳ vậy?
+/
+N Câu trả lời là: ngay chỗ nó thở!
+T Suỵt, đừng nói ai nghe!
+N Đoán đúng chưa, coi tiếp là biết.
+/
+N Tôm ăn đạm. Xài không hết, phần dư hóa thành amoniac. Máu chở tới mang, rồi thả thẳng ra nước.
+/
+N Cái mang của nó, vừa là lỗ mũi, vừa là nhà vệ sinh.
+/
+N Một con thì có bao nhiêu. Mà cả ao, cả triệu con, ngày nào cũng ăn.
+B Đông vui ghê!
+/
+N Trong nước nhiều quá rồi, nó thải ra không nổi. Chất độc dội ngược, nằm lại trong máu.
+T Nghẹt cầu rồi!
+/
+N Tôm sẽ chậm lớn, mang bị hư, dễ bệnh. Nhiều quá thì chết.
+/
+N Vậy ai dọn? Có hai đội. Đội tảo hút amoniac làm phân bón. Đội vi khuẩn thì đổi nó thành chất ít độc hơn.
+A Tụi em dọn cho!
+/
+N Mà hai đội này cũng có giới hạn. Cho ăn quá tay, dọn không kịp.
+/
+N Vậy bà con nhớ:
+N Rải mồi vừa đủ, dư là thành chất độc.
+N Đo amoniac vào buổi chiều, lúc nó dữ nhất.
+N Thấy cao, bớt mồi, thay bớt nước, chạy thêm quạt.
+/
+N Cái ao không có cống xả riêng cho tôm đâu. Người dọn cuối cùng, vẫn là bà con.
+T Cảm ơn nha, mà gõ cửa trước khi vô!
+? Bà con đo amoniac mấy ngày một lần?
+! Bí mật tui kể hết rồi, trả công tui một tim đi!
