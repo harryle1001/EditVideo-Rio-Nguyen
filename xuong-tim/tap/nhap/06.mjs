@@ -1,13 +1,13 @@
 const V='#ffe45c',H='#b01e6a',L='#bfefff';
 export default {tag:'#thoitietnuoitom',nhac:{giong:-1,nhip:104,kieu:1},canh:[
 {nen:'ao',nenO:{buoi:.95,am:.8,y:470,bot:0,sd:5},nhac:'dau',may:[[0,620,600,1.35],['#còn con tôm',1240,620,1.3],['@2',1240,600,1.42]],vat:[
- ['chu',560,560,.95,{mat:'lo'}],['mulen',556,330,.72,{mau:'#ff9f1c'}],['tom',1260,700,1.0,{mat:'buc',tay:'om',rung:5}],
- ['gio',960,520,1,{n:10}],['chu_to',1260,370,1,{chu:'LẠNH!',co:120,mau:L,luc:'#nó mặc',het:'@2',rung:3}],['dau',1560,470,1,{chu:'Brrr',co:90,mau:L,luc:'@2'}]],tieng:[[0.05,'gio'],['#còn con','gio']]},
+ ['chu',560,560,.95,{mat:'lo',non:0}],['mulen',556,330,.72,{mau:'#ff9f1c'}],['tom',1260,700,1.0,{mat:'buc',tay:'om',rung:5}],
+ ['gio',960,520,1,{n:10}],['chu_to',1260,370,1,{chu:'LẠNH!',co:120,mau:L,luc:'#còn con',het:'@2',rung:3}],['dau',1560,470,1,{chu:'Brrr',co:90,mau:L,luc:'@2'}]],tieng:[[0.05,'gio'],['#còn con','gio']]},
 {nen:'luoi',nenO:{a:'#6fc8ff',b:'#20308e'},noi:'d',may:[[0,960,540,1.04],['cuoi',960,540,1]],vat:[
  ['cot',560,510,1,{tu:32,den:24,max:40,dv:'°C',nhan:'nước ao',chay:2.4,cho:'#nước',mau:'#4ac8ff'}],['cot',1400,510,1,{tu:32,den:24,max:40,dv:'°C',nhan:'mình tôm',chay:2.4,cho:'#nước',mau:'#ff9a5a'}],
  ['tom',980,640,.95,{mat:'tinh',tay:'vay',het:'@2',cat:1}],['chu_to',980,220,1,{chu:'=',co:260,mau:V,luc:'#mình nó'}],['tom',980,640,.95,{mat:'hot',tay:'gio',luc:'@2',cat:1}],['tien',980,420,1,{n:5,w:500,h:500,luc:'#mất tiền',vao:'mo',tieng:'rac'}]]},
 {nen:'tia',nenO:{a:'#ffcf7a',b:'#d8486a',n:16},noi:'s',may:[[0,960,400,1.08],['#hai mươi bốn',960,620,1.08],['cuoi',960,540,1]],vat:[
- ['nhan',330,300,1,{chu:'34°C',co:90,mau:'#e0304a',luc:'#ba mươi'}],['ruot',1060,300,1.0,{w:1000,chay:1.5,luc:'#ba mươi',tieng:'khong'}],['so',1060,440,1,{tu:0,den:20,dv:' phút',co:100,luc:'#hai mươi phút'}],
+ ['tom',960,620,1.1,{mat:'vui',tay:'om',het:'#ba mươi'}],['nhan',330,300,1,{chu:'34°C',co:90,mau:'#e0304a',luc:'#ba mươi'}],['ruot',1060,300,1.0,{w:1000,chay:1.5,luc:'#ba mươi',tieng:'khong'}],['so',1060,440,1,{tu:0,den:20,dv:' phút',co:100,luc:'#hai mươi phút'}],
  ['nhan',330,700,1,{chu:'24°C',co:90,mau:'#2468d8',luc:'#hai mươi bốn'}],['ruot',1060,700,1.0,{w:1000,chay:4.4,den:1,luc:'#hai mươi bốn',tieng:'khong'}],['so',1060,850,1,{tu:0,den:55,dv:' phút',co:100,mau:L,luc:'#gần một tiếng'}]],tieng:[['#ba mươi','len'],['#hai mươi bốn','xuong']]},
 {nen:'nuoc',nenO:{a:'#c89aff',b:'#3a1a9a',bot:4},noi:'o',may:[[0,960,520,1.12],['@2',960,540,1]],vat:[
  ['nhamay',960,480,1.05,{toc:1.6,mat:'vui',het:'#chạy chậm',cat:1}],['nhamay',960,480,1.05,{toc:.22,mat:'buon',luc:'#chạy chậm',cat:1,het:'@2'}],['chu_to',960,150,1,{chu:'LÀM BIẾNG?',co:120,luc:'#làm biếng',het:'#chạy chậm'}],['tich',1420,150,1.1,{sai:1,luc:'#làm biếng+0.4',het:'#chạy chậm',tieng:'rac'}],['chu_to',960,150,1,{chu:'CHẠY CHẬM',co:120,mau:L,luc:'#chạy chậm',het:'@2',tieng:'xuong'}],
