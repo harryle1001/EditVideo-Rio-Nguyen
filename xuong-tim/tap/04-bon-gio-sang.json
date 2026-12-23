@@ -1,0 +1,1403 @@
+{
+ "so": 4,
+ "ten": "BonGioSang",
+ "tieuDe": "4 giờ sáng, ao tôm tranh nhau thở",
+ "hashtag": [
+  "#thuysantim",
+  "#nuoitom",
+  "#tomthe",
+  "#kienthucnuoitom",
+  "#oxyaotom"
+ ],
+ "nguon": [
+  "https://www.globalseafood.org/advocate/dissolved-oxygen-dynamics/",
+  "https://www.globalseafood.org/advocate/water-quality-standards-dissolved-oxygen/"
+ ],
+ "nhac": {
+  "giong": -2,
+  "nhip": 108,
+  "kieu": 1
+ },
+ "canh": [
+  {
+   "nen": "ao",
+   "nenO": {
+    "buoi": 0,
+    "y": 330,
+    "tx": 300,
+    "ty": 150,
+    "bot": 3
+   },
+   "nhac": "bi",
+   "may": [
+    [
+     0,
+     960,
+     540,
+     1.08
+    ],
+    [
+     "cuoi",
+     960,
+     540,
+     1
+    ]
+   ],
+   "loi": [
+    [
+     "N",
+     "Bốn giờ sáng. Cả ao tôm trồi lên sát mặt nước."
+    ],
+    [
+     "T",
+     "Không khí đâu hết trơn rồi?!"
+    ]
+   ],
+   "vat": [
+    {
+     "v": "dan",
+     "y": 640,
+     "n": 9,
+     "h": 200,
+     "mat": "hot",
+     "tay": "omdau",
+     "di": [
+      [
+       0,
+       null,
+       860
+      ],
+      [
+       "#trồi",
+       null,
+       860
+      ],
+      [
+       "#trồi+1.2",
+       null,
+       440
+      ]
+     ]
+    },
+    {
+     "v": "dongho",
+     "x": 1500,
+     "y": 190,
+     "s": 0.85,
+     "tu": 3.9,
+     "den": 4,
+     "so": 0,
+     "reo": 1,
+     "het": "@2-0.1"
+    },
+    {
+     "v": "chu_to",
+     "chu": "4 GIỜ SÁNG",
+     "x": 960,
+     "y": 170,
+     "co": 150,
+     "mau": "#ffe45c",
+     "r": -0.03,
+     "vien": "#b01e6a",
+     "luc": 0.15,
+     "het": "@2-0.1"
+    },
+    {
+     "v": "tom",
+     "x": 960,
+     "y": 640,
+     "s": 1.35,
+     "mat": "hot",
+     "tay": "omdau",
+     "luc": "@2-0.15",
+     "vao": "duoi",
+     "rung": 3,
+     "tieng": "len"
+    }
+   ],
+   "tieng": [
+    [
+     0.1,
+     "tictac"
+    ],
+    [
+     "#trồi",
+     "len"
+    ],
+    [
+     "#trồi+0.9",
+     "bong"
+    ],
+    [
+     "#trồi+1.1",
+     "bong"
+    ]
+   ]
+  },
+  {
+   "nen": "nuoc",
+   "nenO": {
+    "a": "#5b2fd6",
+    "b": "#1b0f6e",
+    "d1": "#4a2fb0",
+    "d2": "#1c1068",
+    "bot": 4
+   },
+   "nhac": "bi",
+   "noi": "d",
+   "may": [
+    [
+     0,
+     960,
+     540,
+     1
+    ],
+    [
+     "#ân nhân",
+     1000,
+     540,
+     1.2
+    ]
+   ],
+   "loi": [
+    [
+     "N",
+     "Có kẻ đang hút cạn oxy của tụi nó. Lạ cái là, ban ngày nó lại là ân nhân!"
+    ],
+    [
+     "N",
+     "Coi tới cuối, tui chỉ ba chuyện cứu cả ao."
+    ]
+   ],
+   "vat": [
+    {
+     "v": "no",
+     "x": 960,
+     "y": 520,
+     "mau": "#ff5f8f",
+     "dam": 0.22
+    },
+    {
+     "v": "tao",
+     "x": 960,
+     "y": 540,
+     "s": 1.7,
+     "mau": "#2a1a6e",
+     "mat": "gian",
+     "hut": 1,
+     "het": "#ân nhân",
+     "cat": 1
+    },
+    {
+     "v": "khi",
+     "x": 960,
+     "y": 540,
+     "n": 16,
+     "r": 1100,
+     "huong": "vao",
+     "toc": 0.55,
+     "het": "#ân nhân"
+    },
+    {
+     "v": "dau",
+     "chu": "AI?",
+     "x": 370,
+     "y": 260,
+     "co": 190,
+     "luc": "#hút",
+     "het": "#ân nhân"
+    },
+    {
+     "v": "no",
+     "x": 960,
+     "y": 540,
+     "mau": "#ffe45c",
+     "dam": 0.5,
+     "luc": "#ân nhân",
+     "vao": "mo",
+     "tieng": "tada"
+    },
+    {
+     "v": "tao",
+     "x": 960,
+     "y": 560,
+     "s": 1.75,
+     "luc": "#ân nhân",
+     "tieng": "khong",
+     "cat": 0
+    },
+    {
+     "v": "tim",
+     "x": 1420,
+     "y": 300,
+     "s": 0.8,
+     "luc": "#ân nhân+0.2"
+    },
+    {
+     "v": "tim",
+     "x": 500,
+     "y": 760,
+     "s": 0.55,
+     "luc": "#ân nhân+0.35"
+    }
+   ],
+   "tieng": [
+    [
+     "#hút",
+     "hut"
+    ],
+    [
+     "#cạn",
+     "hut"
+    ],
+    [
+     "#lạ",
+     "hut"
+    ]
+   ]
+  },
+  {
+   "nen": "tia",
+   "nenO": {
+    "a": "#b6ff7a",
+    "b": "#0d9a78",
+    "n": 18,
+    "bot": 16
+   },
+   "noi": "o",
+   "may": [
+    [
+     0,
+     960,
+     540,
+     1.04
+    ],
+    [
+     "cuoi",
+     960,
+     540,
+     1
+    ]
+   ],
+   "loi": [
+    [
+     "N",
+     "Nó đây, cây tảo. Nhỏ xíu, mà đông tới nỗi nước ao xanh lè."
+    ],
+    [
+     "A",
+     "Dạ, em chào bà con!"
+    ]
+   ],
+   "vat": [
+    {
+     "v": "kinhlup",
+     "x": 900,
+     "y": 500,
+     "s": 1.45,
+     "luc": 0.25,
+     "vao": "phai",
+     "trong": [
+      {
+       "v": "tao",
+       "s": 0.95
+      }
+     ]
+    },
+    {
+     "v": "chu_to",
+     "chu": "TẢO",
+     "x": 340,
+     "y": 240,
+     "co": 190,
+     "mau": "#ffe45c",
+     "vien": "#0d6a4a",
+     "r": -0.06,
+     "luc": "#tảo"
+    },
+    {
+     "v": "taodan",
+     "x": 960,
+     "y": 540,
+     "n": 30,
+     "co": 0.42,
+     "luc": "#đông",
+     "het": "@2-0.1"
+    },
+    {
+     "v": "loa",
+     "chu": "Dạ, em nè!",
+     "x": 1480,
+     "y": 230,
+     "co": 64,
+     "luc": "@2",
+     "duoi": -1
+    }
+   ]
+  },
+  {
+   "nen": "ao",
+   "nenO": {
+    "y": 360,
+    "bot": 2,
+    "nuoc": "#6ff0b0",
+    "sd": 2
+   },
+   "buoi": [
+    [
+     0,
+     1
+    ]
+   ],
+   "noi": "s",
+   "may": [
+    [
+     0,
+     760,
+     480,
+     1.08
+    ],
+    [
+     "cuoi",
+     1100,
+     560,
+     1.08
+    ]
+   ],
+   "loi": [
+    [
+     "N",
+     "Ban ngày có nắng, tảo làm ra oxy. Cả ao thở phà phà."
+    ],
+    [
+     "T",
+     "Đã quá, đã quá!"
+    ]
+   ],
+   "vat": [
+    {
+     "v": "mattroi",
+     "x": 1560,
+     "y": 170,
+     "r": 110,
+     "mat": "vui"
+    },
+    {
+     "v": "tao",
+     "x": 420,
+     "y": 640,
+     "s": 0.95
+    },
+    {
+     "v": "tao",
+     "x": 760,
+     "y": 820,
+     "s": 0.6,
+     "mau": "#7fdc4a",
+     "lech": 2
+    },
+    {
+     "v": "khi",
+     "x": 640,
+     "y": 700,
+     "n": 16,
+     "r": 620,
+     "w": 900,
+     "huong": "len",
+     "toc": 0.35,
+     "luc": "#tảo",
+     "vao": "mo",
+     "co": 46,
+     "tieng": "bong"
+    },
+    {
+     "v": "tom",
+     "x": 1380,
+     "y": 690,
+     "s": 0.95,
+     "mat": "cuoi",
+     "tay": "vay",
+     "nhun": 16
+    },
+    {
+     "v": "nhan",
+     "chu": "tảo + nắng = oxy",
+     "x": 760,
+     "y": 250,
+     "co": 76,
+     "luc": "#làm"
+    }
+   ],
+   "tieng": [
+    [
+     "#oxy",
+     "bong"
+    ],
+    [
+     "#cả ao",
+     "bong"
+    ],
+    [
+     "#thở",
+     "gio"
+    ]
+   ]
+  },
+  {
+   "nen": "ao",
+   "nenO": {
+    "y": 400,
+    "tx": 1500,
+    "ty": 160,
+    "bot": 2,
+    "sd": 5
+   },
+   "buoi": [
+    [
+     0,
+     0.75
+    ],
+    [
+     "#lặn+0.5",
+     0
+    ]
+   ],
+   "noi": "d",
+   "may": [
+    [
+     0,
+     960,
+     540,
+     1
+    ],
+    [
+     "@2",
+     780,
+     620,
+     1.3
+    ]
+   ],
+   "loi": [
+    [
+     "N",
+     "Nhưng mặt trời vừa lặn, tảo nghỉ làm. Mà nó thì vẫn phải thở."
+    ],
+    [
+     "A",
+     "Tới phiên em hít!"
+    ]
+   ],
+   "vat": [
+    {
+     "v": "tao",
+     "x": 600,
+     "y": 700,
+     "s": 1.15,
+     "ngu": 1,
+     "het": "#mà nó",
+     "cat": 1
+    },
+    {
+     "v": "zzz",
+     "x": 770,
+     "y": 560,
+     "luc": "#nghỉ",
+     "het": "#mà nó",
+     "tieng": "xuong"
+    },
+    {
+     "v": "tao",
+     "x": 600,
+     "y": 700,
+     "s": 1.25,
+     "hut": 1,
+     "luc": "#mà nó",
+     "tieng": "hut",
+     "cat": 1
+    },
+    {
+     "v": "khi",
+     "x": 600,
+     "y": 700,
+     "n": 14,
+     "r": 900,
+     "huong": "vao",
+     "toc": 0.6,
+     "luc": "#mà nó",
+     "vao": "mo",
+     "tieng": "khong"
+    },
+    {
+     "v": "tom",
+     "x": 1420,
+     "y": 720,
+     "s": 0.8,
+     "mat": "tinh",
+     "tay": "chong",
+     "nhin": [
+      -0.9,
+      0
+     ]
+    },
+    {
+     "v": "dau",
+     "chu": "?!",
+     "x": 1640,
+     "y": 470,
+     "co": 130,
+     "luc": "@2+0.1"
+    }
+   ],
+   "tieng": [
+    [
+     "#lặn",
+     "de"
+    ],
+    [
+     "#nghỉ",
+     "de"
+    ],
+    [
+     "@2",
+     "hut"
+    ]
+   ]
+  },
+  {
+   "nen": "luoi",
+   "nenO": {
+    "a": "#6a5cff",
+    "b": "#22106e"
+   },
+   "noi": "o",
+   "nhac": "bi",
+   "loi": [
+    [
+     "N",
+     "Có ao cá người ta đo rồi. Suốt một đêm, tảo với đám sinh vật li ti hít hết hơn một nửa oxy. Đàn cá, chừng một phần tư. Còn lại, là đáy ao."
+    ]
+   ],
+   "vat": [
+    {
+     "v": "chu_to",
+     "chu": "AI HÍT NHIỀU NHẤT?",
+     "x": 960,
+     "y": 180,
+     "co": 110,
+     "mau": "#ffe45c",
+     "vien": "#b01e6a"
+    },
+    {
+     "v": "phan",
+     "x": 960,
+     "y": 560,
+     "h": 210,
+     "w": 1560,
+     "phan": [
+      [
+       54,
+       "tảo, sinh vật li ti",
+       "#2ec487",
+       "54%"
+      ],
+      [
+       27,
+       "cá",
+       "#ff8a3c",
+       "27%"
+      ],
+      [
+       19,
+       "đáy ao",
+       "#9a5a8a",
+       "19%"
+      ]
+     ],
+     "moc": [
+      "#tảo",
+      "#đàn cá",
+      "#còn lại"
+     ]
+    },
+    {
+     "v": "tao",
+     "x": 330,
+     "y": 385,
+     "s": 0.55,
+     "luc": "#tảo",
+     "hut": 1
+    },
+    {
+     "v": "taodan",
+     "x": 640,
+     "y": 366,
+     "n": 9,
+     "w": 640,
+     "h": 90,
+     "co": 0.34,
+     "luc": "#sinh vật",
+     "tieng": "pop"
+    },
+    {
+     "v": "tom",
+     "x": 180,
+     "y": 880,
+     "s": 0.4,
+     "mat": "tinh"
+    },
+    {
+     "v": "bun",
+     "x": 1590,
+     "y": 400,
+     "s": 0.42,
+     "w": 560,
+     "luc": "#đáy",
+     "tieng": "boing"
+    },
+    {
+     "v": "nhan",
+     "chu": "ao nuôi cá, đo trong 12 giờ đêm",
+     "x": 960,
+     "y": 820,
+     "co": 46,
+     "luc": "#suốt+0.4"
+    }
+   ]
+  },
+  {
+   "nen": "nuoc",
+   "nenO": {
+    "a": "#7a4cff",
+    "b": "#1a0f70",
+    "d1": "#4a2fb0",
+    "d2": "#1c1068",
+    "bot": 6,
+    "sd": 4
+   },
+   "noi": "s",
+   "nhac": "bi",
+   "may": [
+    [
+     0,
+     960,
+     540,
+     1.02
+    ],
+    [
+     "cuoi",
+     1080,
+     560,
+     1.12
+    ]
+   ],
+   "loi": [
+    [
+     "N",
+     "Nên càng về khuya, oxy càng tụt. Thấp nhất, là lúc trời gần sáng."
+    ]
+   ],
+   "vat": [
+    {
+     "v": "duong",
+     "x": 960,
+     "y": 520,
+     "w": 1320,
+     "h": 500,
+     "diem": [
+      0.8,
+      0.92,
+      0.72,
+      0.5,
+      0.3,
+      0.12
+     ],
+     "nguong": 0.3,
+     "nhan": [
+      "15h",
+      "18h",
+      "21h",
+      "0h",
+      "3h",
+      "5h"
+     ],
+     "chay": 3.2,
+     "cho": "#càng"
+    },
+    {
+     "v": "chu_to",
+     "chu": "OXY TRONG AO",
+     "x": 620,
+     "y": 170,
+     "co": 84,
+     "mau": "#2ee6d0"
+    },
+    {
+     "v": "chu_to",
+     "chu": "THẤP NHẤT!",
+     "x": 1420,
+     "y": 330,
+     "co": 110,
+     "mau": "#ff8fa2",
+     "r": 0.05,
+     "luc": "#thấp",
+     "tieng": "thum"
+    }
+   ],
+   "tieng": [
+    [
+     "#tụt",
+     "xuong"
+    ],
+    [
+     "#thấp",
+     "rac"
+    ]
+   ]
+  },
+  {
+   "nen": "tia",
+   "nenO": {
+    "a": "#ff7f6a",
+    "b": "#8a1050",
+    "n": 20
+   },
+   "noi": "o",
+   "nhac": "bi",
+   "may": [
+    [
+     0,
+     960,
+     540,
+     1
+    ],
+    [
+     "#xuống",
+     960,
+     540,
+     1.08
+    ]
+   ],
+   "loi": [
+    [
+     "N",
+     "Dưới ba miligam mỗi lít là tôm đã mệt. Xuống quanh mức một, kéo dài vài giờ, là có thể chết."
+    ]
+   ],
+   "vat": [
+    {
+     "v": "cot",
+     "x": 480,
+     "y": 500,
+     "s": 1.05,
+     "tu": 5,
+     "den": 2.7,
+     "max": 6,
+     "nguong": 3,
+     "chuNguong": "3",
+     "dv": "mg/L",
+     "nhan": "oxy",
+     "chay": 1.6,
+     "cho": "#dưới",
+     "het": "#xuống",
+     "cat": 1
+    },
+    {
+     "v": "cot",
+     "x": 480,
+     "y": 500,
+     "s": 1.05,
+     "tu": 2.7,
+     "den": 1,
+     "max": 6,
+     "nguong": 3,
+     "chuNguong": "3",
+     "dv": "mg/L",
+     "nhan": "oxy",
+     "chay": 0.9,
+     "luc": "#xuống",
+     "vao": "mo",
+     "tieng": "xuong",
+     "cat": 1
+    },
+    {
+     "v": "tom",
+     "x": 1290,
+     "y": 560,
+     "s": 1.25,
+     "mat": "buon",
+     "tay": "om",
+     "benh": 0.35,
+     "het": "#xuống",
+     "cat": 1
+    },
+    {
+     "v": "mohoi",
+     "x": 1290,
+     "y": 360,
+     "luc": "#mệt",
+     "het": "#xuống"
+    },
+    {
+     "v": "chu_to",
+     "chu": "MỆT",
+     "x": 1620,
+     "y": 250,
+     "co": 150,
+     "luc": "#mệt",
+     "het": "#xuống",
+     "mau": "#ffe45c",
+     "r": 0.06
+    },
+    {
+     "v": "tom",
+     "x": 1290,
+     "y": 640,
+     "s": 1.25,
+     "mat": "hot",
+     "tay": "omdau",
+     "benh": 0.8,
+     "rung": 4,
+     "r": 0.16,
+     "luc": "#xuống",
+     "tieng": "thum",
+     "cat": 1
+    },
+    {
+     "v": "chu_to",
+     "chu": "NGUY!",
+     "x": 1530,
+     "y": 170,
+     "co": 170,
+     "mau": "#fff",
+     "vien": "#c0103c",
+     "r": 0.07,
+     "luc": "#kéo",
+     "rung": 4,
+     "tieng": "coi"
+    }
+   ]
+  },
+  {
+   "nen": "ao",
+   "nenO": {
+    "y": 400,
+    "am": 1,
+    "bot": 2,
+    "sd": 3
+   },
+   "buoi": [
+    [
+     0,
+     0.9
+    ]
+   ],
+   "noi": "d",
+   "may": [
+    [
+     0,
+     960,
+     480,
+     1.1
+    ],
+    [
+     "cuoi",
+     960,
+     560,
+     1
+    ]
+   ],
+   "loi": [
+    [
+     "N",
+     "Ngộ hơn nữa nè: ngày âm u thì đêm đó càng dễ ngộp. Vì ban ngày thiếu nắng, tảo đâu có làm được bao nhiêu."
+    ],
+    [
+     "A",
+     "Hôm nay em ế!"
+    ]
+   ],
+   "vat": [
+    {
+     "v": "mattroi",
+     "x": 980,
+     "y": 210,
+     "r": 120,
+     "mat": "buon"
+    },
+    {
+     "v": "may",
+     "x": 760,
+     "y": 230,
+     "s": 1.35,
+     "toi": 1,
+     "mat": "gian",
+     "luc": "#âm u-0.3",
+     "vao": "trai"
+    },
+    {
+     "v": "may",
+     "x": 1220,
+     "y": 190,
+     "s": 1.5,
+     "toi": 1,
+     "luc": "#âm u",
+     "vao": "phai"
+    },
+    {
+     "v": "tao",
+     "x": 620,
+     "y": 730,
+     "s": 1.05,
+     "mat": "buon"
+    },
+    {
+     "v": "khi",
+     "x": 640,
+     "y": 640,
+     "n": 3,
+     "r": 420,
+     "w": 300,
+     "huong": "len",
+     "co": 34,
+     "toc": 0.3,
+     "luc": "#tảo",
+     "vao": "mo"
+    },
+    {
+     "v": "tom",
+     "x": 1330,
+     "y": 740,
+     "s": 0.85,
+     "mat": "hot",
+     "tay": "om",
+     "nhin": [
+      -0.6,
+      -0.8
+     ]
+    },
+    {
+     "v": "nhan",
+     "chu": "ít nắng, ít oxy",
+     "x": 960,
+     "y": 520,
+     "co": 76,
+     "luc": "#thiếu",
+     "het": "@2-0.1"
+    },
+    {
+     "v": "loa",
+     "chu": "0 đồng",
+     "x": 900,
+     "y": 520,
+     "co": 56,
+     "luc": "@2",
+     "duoi": -1
+    }
+   ],
+   "tieng": [
+    [
+     "#âm u",
+     "sam"
+    ]
+   ]
+  },
+  {
+   "nen": "tia",
+   "nenO": {
+    "a": "#8a5cff",
+    "b": "#2a0f7e",
+    "n": 16
+   },
+   "noi": "s",
+   "nhac": "cu",
+   "may": [
+    [
+     0,
+     960,
+     540,
+     1
+    ],
+    [
+     "cuoi",
+     960,
+     540,
+     1.03
+    ]
+   ],
+   "nghi": 0.4,
+   "loi": [
+    [
+     "N",
+     "Vậy nên bà con nhớ ba chuyện."
+    ],
+    [
+     "N",
+     "Một, quạt chạy mạnh từ khuya tới sáng."
+    ],
+    [
+     "N",
+     "Hai, bữa nào âm u thì bật sớm hơn."
+    ],
+    [
+     "N",
+     "Ba, đo oxy lúc gần sáng. Chớ đo buổi trưa thì số nào cũng đẹp!"
+    ]
+   ],
+   "vat": [
+    {
+     "v": "the",
+     "x": 360,
+     "y": 520,
+     "so": 1,
+     "chu": "QUẠT KHUYA",
+     "mau": "#2ec4ff",
+     "luc": "@2-0.1",
+     "trong": [
+      {
+       "v": "trang",
+       "x": 150,
+       "y": -120,
+       "r": 60
+      },
+      {
+       "v": "quat",
+       "y": 130,
+       "s": 0.62,
+       "nhanh": 7
+      }
+     ]
+    },
+    {
+     "v": "the",
+     "x": 960,
+     "y": 520,
+     "so": 2,
+     "chu": "BẬT SỚM",
+     "mau": "#ff9f1c",
+     "luc": "@3-0.1",
+     "trong": [
+      {
+       "v": "may",
+       "y": -60,
+       "s": 0.8,
+       "toi": 1,
+       "mat": "buon"
+      },
+      {
+       "v": "dongho",
+       "y": 170,
+       "s": 0.8,
+       "tu": 23,
+       "den": 21,
+       "chay": 1.8
+      }
+     ]
+    },
+    {
+     "v": "the",
+     "x": 1560,
+     "y": 520,
+     "so": 3,
+     "chu": "ĐO GẦN SÁNG",
+     "co": 58,
+     "mau": "#2ec487",
+     "luc": "@4-0.1",
+     "trong": [
+      {
+       "v": "cot",
+       "x": -110,
+       "y": 50,
+       "s": 0.62,
+       "tu": 6,
+       "den": 3.4,
+       "max": 8,
+       "nguong": 3,
+       "chay": 2,
+       "dv": ""
+      },
+      {
+       "v": "tom",
+       "x": 120,
+       "y": 150,
+       "s": 0.55,
+       "kinh": 1,
+       "mat": "tinh"
+      }
+     ]
+    },
+    {
+     "v": "tom",
+     "x": 960,
+     "y": 600,
+     "s": 1.1,
+     "mat": "vui",
+     "tay": "gio",
+     "het": "@2-0.1"
+    },
+    {
+     "v": "chu_to",
+     "chu": "3 CHUYỆN",
+     "x": 960,
+     "y": 190,
+     "co": 150,
+     "mau": "#ffe45c",
+     "luc": "#ba",
+     "het": "@2-0.1"
+    },
+    {
+     "v": "tich",
+     "x": 560,
+     "y": 820,
+     "luc": "@3-0.4"
+    },
+    {
+     "v": "tich",
+     "x": 1160,
+     "y": 820,
+     "luc": "@4-0.4"
+    },
+    {
+     "v": "tich",
+     "x": 1760,
+     "y": 820,
+     "luc": "#gần sáng"
+    },
+    {
+     "v": "tom",
+     "x": 1270,
+     "y": 560,
+     "s": 1.05,
+     "mat": "vui",
+     "tay": "trai",
+     "luc": "@2",
+     "het": "@3-0.1",
+     "tieng": "khong"
+    },
+    {
+     "v": "tom",
+     "x": 1590,
+     "y": 600,
+     "s": 0.9,
+     "mat": "tinh",
+     "tay": "trai",
+     "luc": "@3",
+     "het": "@4-0.1",
+     "tieng": "khong"
+    }
+   ],
+   "tieng": [
+    [
+     "@2+0.4",
+     "quat"
+    ]
+   ]
+  },
+  {
+   "nen": "ao",
+   "nenO": {
+    "y": 380,
+    "bot": 18,
+    "tx": 1560,
+    "ty": 180,
+    "sd": 6
+   },
+   "buoi": [
+    [
+     0,
+     0.2
+    ],
+    [
+     "cuoi",
+     0.85
+    ]
+   ],
+   "noi": "o",
+   "nhac": "cu",
+   "may": [
+    [
+     0,
+     960,
+     560,
+     1.1
+    ],
+    [
+     "cuoi",
+     960,
+     540,
+     1
+    ]
+   ],
+   "nghi": 0.5,
+   "loi": [
+    [
+     "N",
+     "Có oxy trở lại, cả ao êm ru."
+    ],
+    [
+     "T",
+     "Thở được rồi! Giờ ai cho tui ngủ miếng?"
+    ],
+    [
+     "A",
+     "Xin lỗi nha, sáng em trả!"
+    ]
+   ],
+   "vat": [
+    {
+     "v": "quat",
+     "x": 480,
+     "y": 370,
+     "s": 0.8,
+     "nhanh": 8
+    },
+    {
+     "v": "khi",
+     "x": 900,
+     "y": 760,
+     "n": 14,
+     "r": 560,
+     "w": 1500,
+     "huong": "len",
+     "co": 32,
+     "toc": 0.35
+    },
+    {
+     "v": "giuong",
+     "x": 1080,
+     "y": 760,
+     "s": 1.0,
+     "trong": [
+      {
+       "v": "tom",
+       "x": -130,
+       "y": -20,
+       "s": 0.66,
+       "mat": "cuoi",
+       "tay": "xuoi",
+       "r": -1.15,
+       "non": 0
+      }
+     ]
+    },
+    {
+     "v": "zzz",
+     "x": 1130,
+     "y": 560,
+     "het": "@2"
+    },
+    {
+     "v": "tao",
+     "x": 420,
+     "y": 740,
+     "s": 0.85,
+     "mat": "vui"
+    },
+    {
+     "v": "tim",
+     "x": 590,
+     "y": 590,
+     "s": 0.5,
+     "luc": "@3+0.2"
+    }
+   ],
+   "tieng": [
+    [
+     0.2,
+     "quat"
+    ]
+   ]
+  }
+ ],
+ "ket": {
+  "hoi": "Ao bà con bật quạt mấy giờ?",
+  "moi": "Kể tui nghe dưới bình luận",
+  "mau": [
+   "#1fa8a0",
+   "#1266b8",
+   "#1c1280"
+  ],
+  "vat": [
+   {
+    "v": "tom",
+    "x": 1290,
+    "y": 600,
+    "s": 1.05,
+    "mat": "vui",
+    "tay": "chao",
+    "luc": 0.4,
+    "vao": "duoi"
+   },
+   {
+    "v": "tao",
+    "x": 1690,
+    "y": 760,
+    "s": 0.75,
+    "luc": 0.8
+   }
+  ],
+  "xin": "Cho tui xin một tim, coi như cho tui miếng oxy!"
+ },
+ "bia": {
+  "nen": "ao",
+  "nenO": {
+   "buoi": 0,
+   "y": 300,
+   "tx": 1680,
+   "ty": 130
+  },
+  "vat": [
+   {
+    "v": "no",
+    "x": 1300,
+    "y": 640,
+    "mau": "#ff5f8f",
+    "dam": 0.4
+   },
+   {
+    "v": "tom",
+    "x": 1330,
+    "y": 650,
+    "s": 1.5,
+    "mat": "hot",
+    "tay": "omdau"
+   },
+   {
+    "v": "tao",
+    "x": 420,
+    "y": 790,
+    "s": 1.0,
+    "mat": "gian",
+    "hut": 1,
+    "mau": "#2ec46a"
+   },
+   {
+    "v": "khi",
+    "x": 420,
+    "y": 790,
+    "n": 7,
+    "r": 520,
+    "huong": "vao"
+   },
+   {
+    "v": "chu_to",
+    "chu": "4 GIỜ SÁNG",
+    "x": 560,
+    "y": 190,
+    "co": 165,
+    "mau": "#ffe45c",
+    "vien": "#b01e6a",
+    "r": -0.04
+   },
+   {
+    "v": "chu_to",
+    "chu": "AI HÚT OXY?",
+    "x": 560,
+    "y": 410,
+    "co": 145,
+    "mau": "#fff",
+    "vien": "#b01e6a",
+    "r": -0.04
+   }
+  ]
+ }
+}
