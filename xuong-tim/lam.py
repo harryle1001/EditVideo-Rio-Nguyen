@@ -6,7 +6,7 @@
   python lam.py --tu-goi goi/MauXanh --50           xuất từ gói (không cần model giọng, không cần numpy)
   python lam.py --kiem tap/x.json                   chỉ kiểm kịch bản có đúng khuôn không
 """
-import json,sys,os,re,subprocess as sp,wave,hashlib,difflib,time,math,shutil,urllib.request
+import threading,json,sys,os,re,subprocess as sp,wave,hashlib,difflib,time,math,shutil,urllib.request
 from concurrent.futures import ThreadPoolExecutor
 try: import numpy as np
 except ImportError: np=None # máy chỉ xuất hình (--tu-goi) không cần numpy
@@ -35,6 +35,30 @@ for f,g,x in V:
     for r in range(4):
         if os.path.exists(f[:-4]+f"_{r}.wav"): os.remove(f[:-4]+f"_{r}.wav")
 '''
+NV=bool(os.environ.get('NVENC'));KHOA=threading.Semaphore(2) # chỉ 2 phiên NVENC 4K cùng lúc cho vừa VRAM
+def commit_gb():
+    if os.name!='nt': return 99
+    import ctypes
+    class M(ctypes.Structure): _fields_=[('n',ctypes.c_ulong),('l',ctypes.c_ulong)]+[(x,ctypes.c_ulonglong) for x in 'abcdefg']
+    m=M();m.n=ctypes.sizeof(M);ctypes.windll.kernel32.GlobalMemoryStatusEx(ctypes.byref(m));return m.d/2**30
+MO=threading.Lock()
+def doi_ram(can=5): # mở lần lượt, chỉ mở thêm Chromium khi bộ nhớ ảo còn trên 5 GB để không làm sập việc khác
+    with MO:
+        while commit_gb()<can: time.sleep(5)
+        time.sleep(1.5)
+def quay(q):
+    a,b,o=q
+    if not NV: return chay('node','quay.js',CONG,a,b,o)
+    t=o[:-4]+'.nut' # khung JPEG chép thẳng, card nén sau
+    for lan in range(6): # trang sập vì thiếu bộ nhớ thì chờ rồi làm lại đúng đoạn đó
+        doi_ram()
+        r=sp.run(['node','quay.js',str(CONG),str(a),str(b),t]).returncode
+        so=sp.run(['ffprobe','-v','error','-count_packets','-show_entries','stream=nb_read_packets','-of','csv=p=0',t],capture_output=True,text=True).stdout.strip() if r==0 else ''
+        if so==str(b-a): break
+        print(f'  làm lại đoạn {a}-{b}, lần {lan+2} (mã {r}, {so or 0} khung)',flush=True);time.sleep(5*(lan+1))
+    else: sys.exit(f'LỖI: đoạn {a}-{b} hỏng 6 lần')
+    with KHOA: chay('ffmpeg','-v','error','-y','-i',t,'-vf','scale=out_color_matrix=bt709:out_range=tv,format=yuv420p','-c:v','h264_nvenc','-preset','p5','-rc','vbr','-cq','17','-b:v','0','-bf','2','-colorspace','bt709','-color_primaries','bt709','-color_trc','bt709',o)
+    os.remove(t)
 def chay(*a,**k): return sp.run([str(x) for x in a],check=True,**k)
 def loi(s): sys.exit('LỖI KỊCH BẢN: '+s)
 def kho():
@@ -195,14 +219,15 @@ def main():
         if '--soi' in sys.argv: return print('Bảng ảnh:',soi(T,ra),f'{time.time()-B0:.0f}s')
         if not tg: import am;am.tron(T,ra+'/g',ra+'/am.wav')
         n=round(T['end']*60);k=TIENTRINH*2;P=[(round(n*i/k),round(n*(i+1)/k),f'{ra}/d{i}.mp4') for i in range(k)]
-        with ThreadPoolExecutor(TIENTRINH) as e: list(e.map(lambda q:chay('node','quay.js',CONG,*q),P))
+        with ThreadPoolExecutor(TIENTRINH) as e: list(e.map(quay,P))
         sp.run(['node','anh.js',str(CONG),ra,'99999'],check=True);ten=f"Tim_Tap{J['so']}_{J['ten']}";O=CH.get('ra','ra')+'/'+ten;os.makedirs(CH.get('ra','ra'),exist_ok=True)
         open(ra+'/l.txt','w').write(''.join(f"file 'd{i}.mp4'\n" for i in range(k)));M=f'{ra}/{ten}'
         chay('ffmpeg','-v','error','-y','-f','concat','-i',ra+'/l.txt','-i',ra+'/am.wav','-c:v','copy','-c:a','aac','-b:a','320k','-t',T['end'],'-movflags','+faststart',M+'_4K60.mp4')
-        chay('ffmpeg','-v','error','-y','-i',M+'_4K60.mp4','-vf','scale=1280:-2,fps=30','-crf','22','-c:a','aac','-b:a','160k','-movflags','+faststart',M+'_xem.mp4')
+        chay('ffmpeg','-v','error','-y','-i',M+'_4K60.mp4','-vf','scale=1280:-2,fps=30',*(['-c:v','h264_nvenc','-preset','p6','-rc','vbr','-cq','23','-b:v','0'] if NV else ['-crf','22']),'-c:a','aac','-b:a','160k','-movflags','+faststart',M+'_xem.mp4')
         if '--50' in sys.argv:
             br=int(48e6*8/T['end']/1000-200)
-            for p in(1,2): chay('ffmpeg','-v','error','-y','-i',M+'_4K60.mp4','-c:v','libx264','-preset','medium','-b:v',f'{br}k','-pass',p,'-passlogfile',ra+'/p2',*(['-an','-f','null',os.devnull] if p==1 else ['-c:a','aac','-b:a','160k','-movflags','+faststart',M+'_50MB.mp4']))
+            if NV: chay('ffmpeg','-v','error','-y','-i',M+'_4K60.mp4','-c:v','h264_nvenc','-preset','p7','-rc','vbr','-multipass','fullres','-spatial-aq','1','-temporal-aq','1','-bf','3','-b:v',f'{br}k','-maxrate',f'{br*2}k','-bufsize',f'{br*4}k','-c:a','aac','-b:a','160k','-movflags','+faststart',M+'_50MB.mp4')
+            for p in() if NV else(1,2): chay('ffmpeg','-v','error','-y','-i',M+'_4K60.mp4','-c:v','libx264','-preset','medium','-b:v',f'{br}k','-pass',p,'-passlogfile',ra+'/p2',*(['-an','-f','null',os.devnull] if p==1 else ['-c:a','aac','-b:a','160k','-movflags','+faststart',M+'_50MB.mp4']))
         chay('ffmpeg','-v','error','-y','-i',f'{ra}/99999.jpg','-q:v','2',M+'_bia.jpg');srt(T,M+'_phu-de.srt')
         # tự kiểm
         q=json.loads(sp.run(['ffprobe','-v','error','-count_packets','-show_entries','stream=codec_type,width,height,avg_frame_rate,nb_read_packets,duration','-of','json',M+'_4K60.mp4'],capture_output=True,text=True).stdout)['streams'];v=[s for s in q if s['codec_type']=='video'][0]
