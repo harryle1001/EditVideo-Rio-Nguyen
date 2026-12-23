@@ -27,5 +27,5 @@ function draw(T){const L=J.canh;let i=L.length-1;while(L[i].t0>T)i--;const q=L[i
  dua(X,T);cap(X,T)}
 // thanh tiến độ: con tôm nhỏ bơi dần tới trái tim cuối clip, cho người xem biết sắp tới đích
 function dua(c,T){const k=cl(T/J.end),x0=40,x1=1880,y=1066,x=lerp(x0,x1,k);c.fillStyle='rgba(255,255,255,.28)';rr(c,x0,y-4,x1-x0,8,4);c.fill();c.fillStyle='#ffe45c';rr(c,x0,y-4,Math.max(8,x-x0),8,4);c.fill();at(c,x1,y-8,1,0,()=>traiTim(c,'#ff3d6e',.42));if(k<.985)at(c,x,y-16+S(T*7)*2,.1,.12,()=>nl(c,0,0,1,T,{m:0,walk:1}))}
-window.frame=i=>{X.setTransform(K,0,0,K,0,0);X.globalAlpha=1;if(i==99999)canh(X,J.bia,1);else draw(i/60);return cv.toDataURL('image/jpeg',.95)};
+window.frame=i=>{X.setTransform(K,0,0,K,0,0);X.globalAlpha=1;if(i==99999||i<12)canh(X,J.bia,1);else draw(i/60);return cv.toDataURL('image/jpeg',.95)};
 (async()=>{await Promise.all(['700 40px BV','800 40px BV'].map(f=>document.fonts.load(f,'Tôm ệ')));logo=new Image();logo.src='logo.svg';await logo.decode();J=await (await fetch('ra/tl.json')).json();if(J.rieng)rieng=await import(J.rieng);window.ready=1})();
